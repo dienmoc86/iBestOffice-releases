@@ -1,0 +1,121 @@
+# iBest Office
+
+**Bộ văn phòng miễn phí cho người Việt** trên Windows: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
+Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
+
+Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
+sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm vào là có chữ, đọc
+chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt.
+
+![Trang chủ iBest Office](anh/trang-chu.jpg)
+
+## ⬇️ Tải về
+
+| Máy của bạn | Tải bộ cài |
+|---|---|
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 127 MB |
+
+Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
+
+**Bản hiện có:** **1.6.0** (03/12/2026) — bản đầu tiên. Đã cài rồi thì iBest Office tự báo khi có bản mới.
+
+**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
+đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
+AI ~80 MB.
+
+### Cài đặt trên Windows
+
+1. Chạy file `iBestOffice-Setup.exe`, đọc **Thoả thuận sử dụng** và bấm **Đồng ý**, bấm **Tiếp tục** qua các trang rồi bấm **Cài đặt**.
+   Cài cho riêng tài khoản Windows đang dùng, không cần quyền quản trị.
+2. Nếu Windows hiện bảng xanh *"Windows đã bảo vệ máy tính của bạn"*: bấm **Thông tin bổ sung** → **Vẫn chạy**.
+3. Mở **iBest Office** ở màn hình nền hoặc menu Start (gõ **iDoc**, **iSheet**, **iSlide** để mở ngay một tài liệu trống).
+
+Cài iBest Office **không giành quyền mở tệp** của Microsoft Office: bấm đúp tệp vẫn mở bằng Office như cũ, iBest Office có thêm trong
+**Mở bằng**. Muốn bấm đúp luôn mở bằng iBest Office: trang chủ → **Đặt làm mặc định…**
+
+### Kích hoạt (một lần cho mỗi máy — miễn phí)
+
+iBest Office miễn phí, key kích hoạt cũng miễn phí. Nếu có ai thu tiền bạn để cài hay kích hoạt iBest Office thì đó không phải là tác giả.
+
+1. Lần đầu mở, iBest Office hiện màn hình **Kích hoạt iBest Office** có **mã máy** (32 ký tự) của bạn. Bấm **Nhận key qua
+   @Kichhoatkey_bot**: Telegram mở bot với mã máy điền sẵn. (Hoặc bấm **Chép** rồi tự gửi mã máy cho
+   [@Kichhoatkey_bot](https://t.me/Kichhoatkey_bot).)
+2. Trong Telegram, xem mã máy bot hiện có đúng với mã trên màn hình iBest Office không, rồi bấm **📨 Yêu cầu kích hoạt**.
+3. Bot gửi **key kích hoạt** ngay trong Telegram — chép key, dán vào ô *Dán key kích hoạt* trong iBest Office rồi bấm **Kích hoạt**.
+
+Key dùng **365 ngày**, mỗi tài khoản Telegram được cấp key ngay cho **2 máy**; máy thứ 3 trở lên hoặc gia hạn thì chờ tác giả duyệt.
+Kích hoạt xong dùng được khi **không có mạng**. Cài lại hay cập nhật trên cùng máy **không cần** key mới. iBest Office báo *"Key này đã
+cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích hoạt của **chính máy này**.
+
+**Cập nhật:** iBest Office tự báo khi có bản mới — bấm cài là xong (hoặc tải bộ cài ở trên rồi cài đè). Tài liệu, bản sao lưu và kích
+hoạt được giữ nguyên.
+
+## iBest Office làm được gì
+
+### iDoc — soạn văn bản như Word
+
+Chia trang thật như Word, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang, trộn thư, bảng (tự lặp hàng
+tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi và bình luận có
+trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
+báo cáo, biên bản… và *biên bản họp từ ghi âm*).
+
+![iDoc soạn văn bản](anh/idoc.jpg)
+
+### iSheet — bảng tính như Excel
+
+428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
+tổng hợp **PivotTable** kéo thả, lọc dữ liệu, định dạng có điều kiện, danh sách thả xuống, ẩn hàng / cột, tên vùng, biểu đồ, thiết
+lập in. Mượt với sổ tính hàng chục nghìn dòng.
+
+![iSheet bảng tính](anh/isheet.jpg)
+
+### iSlide — trình chiếu như PowerPoint
+
+6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, xoay / lật / nhóm đối tượng, hiệu ứng chuyển trang và hiệu ứng xuất hiện từng đối tượng /
+từng dòng, ghi chú. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình.
+
+### iPDF — xem, sửa, chuyển đổi PDF
+
+Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
+sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan — tất cả chạy ngay
+trên máy.
+
+### AI giọng nói chạy ngay trên máy
+
+Biên bản họp, phỏng vấn, bài giảng: thả tệp ghi âm vào là có chữ kèm mốc thời gian, bấm mốc để nghe lại khi soát. Đọc chính tả bằng
+micro, đọc to văn bản bằng giọng AI tiếng Việt, xuất giọng đọc thành tệp âm thanh. Không cần tài khoản, không gửi tệp đi đâu.
+
+### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
+
+Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
+**F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 468 tệp Word, Excel, PowerPoint thật: phông chữ,
+giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gốc; gặp nội dung chưa giữ được thì báo trước khi lưu đè.
+
+### An toàn dữ liệu
+
+Bản gốc tự sao lưu 30 ngày trước khi ghi đè. Ghi tệp an toàn, mất điện giữa chừng không hỏng tệp cũ. Ứng dụng bị tắt ngang thì lần mở
+sau vẫn lấy lại phần chưa lưu.
+
+## Mẹo
+
+- Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
+- Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` — cập nhật hay gỡ cài đặt
+  đều không mất.
+- Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ, hoặc thả tệp ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
+  trên mọi máy; bản *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
+- Giao diện sáng / tối và tìm kiếm không dấu ở trang chủ.
+
+## Tác giả
+
+**Mr. Điện** — góp ý, báo lỗi, muốn thêm tính năng: nhắn qua [Facebook](https://www.facebook.com/dienmoc86) ·
+Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
+
+Thấy iBest Office hữu ích thì bấm **Mời cà phê** ở đầu trang chủ trong app để ủng hộ tác giả.
+
+---
+
+Repo này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn. Microsoft, Word, Excel, PowerPoint là nhãn hiệu của Microsoft Corporation;
+iBest Office là phần mềm độc lập, không liên kết với Microsoft. Thoả thuận sử dụng và thông báo giấy phép phần mềm bên thứ ba
+(`THIRD-PARTY-NOTICES.md`) đi kèm trong thư mục cài. Nhận dạng giọng nói dùng mô hình Whisper (OpenAI, giấy phép MIT) và PhoWhisper
+(VinAI, giấy phép BSD-3). Giọng đọc AI chỉ tải về khi bạn bật: mô hình giọng VAIS-1000 (CC BY 4.0) và bộ phát âm
+[espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0).
