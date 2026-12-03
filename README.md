@@ -5,7 +5,8 @@ Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả
 
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
 sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm vào là có chữ, đọc
-chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt.
+chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt — hay **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
+ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 ![Trang chủ iBest Office](anh/trang-chu.jpg)
 
@@ -13,17 +14,29 @@ chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt.
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 127 MB |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 130 MB |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 136 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.6.0** (03/12/2026) — bản đầu tiên. Đã cài rồi thì iBest Office tự báo khi có bản mới.
+**Bản hiện có:** **1.7.0** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+
+**Mới ở bản 1.7:**
+- 🎙️ **Giọng của tôi** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn; xuất thành sách nói (.wav) để nghe trên
+  điện thoại, gửi cho học sinh. Bản thu và giọng đã tạo chỉ nằm trong máy của bạn.
+- ➗ **iMath** — gõ công thức toán như MathType ngay trong iDoc (Alt+=): phân số, căn, tích phân, giới hạn, vectơ, ma trận, hệ
+  phương trình, mũi tên phản ứng hoá học… Công thức có sẵn trong tệp Word hiện đúng và giữ nguyên khi lưu.
+- ✍️ **Viết, vẽ, ghi chú lên PDF** — bút, dạ quang, tẩy, chữ, ghi chú dán, mũi tên, khung, tô sáng / gạch chân chữ; lưu thành ghi
+  chú PDF chuẩn (Foxit, Adobe xem được). Trình chiếu PDF (F5) có thanh bút để vừa giảng vừa viết.
+- 🌏 **Giao diện 5 ngôn ngữ** — Tiếng Việt, English, 한국어, 日本語, 中文: bấm nút ngôn ngữ ở trang chủ.
+- 📝 Mở đề thi Word chuẩn hơn: hình vẽ WMF, phương án A, B, C, D thẳng đúng điểm dừng tab như Word.
+
+Mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
 **Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac chip Apple (M1 trở lên) chạy macOS 12 trở lên — máy Mac chip Intel
 chưa dùng được; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
-AI ~80 MB.
+AI ~80 MB; Giọng của tôi ~330 MB.
 
 ### Cài đặt trên Windows
 
@@ -71,7 +84,7 @@ hoạt được giữ nguyên. Bản Mac chưa tự cập nhật: tải `iBestOf
 
 Chia trang thật như Word, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang, trộn thư, bảng (tự lặp hàng
 tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi và bình luận có
-trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
+trả lời — giữ nguyên khi mở và lưu tệp `.docx`. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 
 ![iDoc soạn văn bản](anh/idoc.jpg)
@@ -91,19 +104,21 @@ từng dòng, ghi chú. Trình chiếu toàn màn hình kèm cửa sổ người
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
-Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
+**Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
+PDF. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
 sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan — tất cả chạy ngay
 trên máy.
 
 ### AI giọng nói chạy ngay trên máy
 
-Biên bản họp, phỏng vấn, bài giảng: thả tệp ghi âm vào là có chữ kèm mốc thời gian, bấm mốc để nghe lại khi soát. Đọc chính tả bằng
+**Giọng của tôi:** thu giọng khoảng 10 giây (Chèn → *Giọng đọc của tôi…*), iBest Office đọc tài liệu bằng chính giọng bạn và xuất sách
+nói. Biên bản họp, phỏng vấn, bài giảng: thả tệp ghi âm vào là có chữ kèm mốc thời gian, bấm mốc để nghe lại khi soát. Đọc chính tả bằng
 micro, đọc to văn bản bằng giọng AI tiếng Việt, xuất giọng đọc thành tệp âm thanh. Không cần tài khoản, không gửi tệp đi đâu.
 
 ### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
 
 Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
-**F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 468 tệp Word, Excel, PowerPoint thật: phông chữ,
+**F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 469 tệp Word, Excel, PowerPoint thật: phông chữ,
 giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gốc; gặp nội dung chưa giữ được thì báo trước khi lưu đè.
 
 ### An toàn dữ liệu
@@ -119,6 +134,7 @@ sau vẫn lấy lại phần chưa lưu.
 - Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ, hoặc thả tệp ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
   trên mọi máy; bản *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
 - Giao diện sáng / tối và tìm kiếm không dấu ở trang chủ.
+- Đổi ngôn ngữ giao diện: bấm nút **Tiếng Việt** ở trang chủ → chọn English, 한국어, 日本語 hoặc 中文. Chữ trong tài liệu giữ nguyên.
 
 ## Tác giả
 
@@ -133,4 +149,5 @@ Repo này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn. Mic
 iBest Office là phần mềm độc lập, không liên kết với Microsoft. Thoả thuận sử dụng và thông báo giấy phép phần mềm bên thứ ba
 (`THIRD-PARTY-NOTICES.md`) đi kèm trong thư mục cài. Nhận dạng giọng nói dùng mô hình Whisper (OpenAI, giấy phép MIT) và PhoWhisper
 (VinAI, giấy phép BSD-3). Giọng đọc AI chỉ tải về khi bạn bật: mô hình giọng VAIS-1000 (CC BY 4.0) và bộ phát âm
-[espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0).
+[espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0). Giọng của tôi chỉ tải về khi bạn dùng: VieNeu-TTS và MOSS Audio Tokenizer
+(Apache-2.0). Gõ công thức: MathLive (MIT).
