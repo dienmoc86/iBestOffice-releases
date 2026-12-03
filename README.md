@@ -1,6 +1,6 @@
 # iBest Office
 
-**Bộ văn phòng miễn phí cho người Việt** trên Windows: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
+**Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
@@ -14,12 +14,14 @@ chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt.
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 127 MB |
+| 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 136 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
 **Bản hiện có:** **1.6.0** (03/12/2026) — bản đầu tiên. Đã cài rồi thì iBest Office tự báo khi có bản mới.
 
-**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
+**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac chip Apple (M1 trở lên) chạy macOS 12 trở lên — máy Mac chip Intel
+chưa dùng được; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
 AI ~80 MB.
 
@@ -32,6 +34,19 @@ AI ~80 MB.
 
 Cài iBest Office **không giành quyền mở tệp** của Microsoft Office: bấm đúp tệp vẫn mở bằng Office như cũ, iBest Office có thêm trong
 **Mở bằng**. Muốn bấm đúp luôn mở bằng iBest Office: trang chủ → **Đặt làm mặc định…**
+
+### Cài đặt trên Mac
+
+1. Mở file `iBestOffice-Mac.dmg` vừa tải, kéo biểu tượng **iBest Office** vào thư mục **Applications**.
+2. Mở **iBest Office** trong Launchpad hoặc thư mục Applications. Lần đầu, macOS báo *không mở được vì Apple không thể kiểm tra…*:
+   bấm **Xong**, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng, bấm **Vẫn mở** rồi nhập mật khẩu máy. Chỉ
+   cần làm một lần. Nếu macOS báo ứng dụng *bị hỏng*: mở **Terminal**, chạy
+   `xattr -dr com.apple.quarantine "/Applications/iBest Office.app"` rồi mở lại.
+3. Bấm đúp tệp `.docx` `.xlsx` `.pptx` trong Finder, hoặc chuột phải → **Mở bằng → iBest Office**. Muốn bấm đúp luôn mở bằng iBest
+   Office: chọn tệp → **Lấy thông tin** (Cmd+I) → **Mở bằng** → iBest Office → **Thay đổi tất cả…**
+
+Trên Mac, phím tắt dùng **Cmd** thay cho Ctrl (Cmd+S lưu, Cmd+N tài liệu mới, Cmd+W đóng cửa sổ). Máy Mac có mã máy riêng nên cần key
+kích hoạt riêng — cách nhận key như dưới đây.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
@@ -48,7 +63,7 @@ Kích hoạt xong dùng được khi **không có mạng**. Cài lại hay cập
 cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích hoạt của **chính máy này**.
 
 **Cập nhật:** iBest Office tự báo khi có bản mới — bấm cài là xong (hoặc tải bộ cài ở trên rồi cài đè). Tài liệu, bản sao lưu và kích
-hoạt được giữ nguyên.
+hoạt được giữ nguyên. Bản Mac chưa tự cập nhật: tải `iBestOffice-Mac.dmg` mới ở trên rồi kéo đè vào Applications.
 
 ## iBest Office làm được gì
 
@@ -99,7 +114,7 @@ sau vẫn lấy lại phần chưa lưu.
 ## Mẹo
 
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
-- Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` — cập nhật hay gỡ cài đặt
+- Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` (Mac: `~/Library/Application Support/iBest Office`) — cập nhật hay gỡ cài đặt
   đều không mất.
 - Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ, hoặc thả tệp ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
   trên mọi máy; bản *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
