@@ -19,9 +19,16 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.1** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+**Bản hiện có:** **1.7.2** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
 
-**Bản 1.7.1** sửa lỗi của 1.7.0: 5 thẻ «Công cụ PDF» ở trang chủ bị bóp nhỏ, mất hình và chữ — nay hiện đủ như cũ.
+**Mới ở bản 1.7.2:**
+- 🖨️ **In có xem trước** — bấm Ctrl+P là thấy từng trang đúng như khi in; chọn khổ giấy (A4, A5, A3, Letter…), giấy dọc / ngang,
+  lề, trang cần in, số bản, in hai mặt, đen trắng. iDoc in sang khổ khác (dàn lại chữ hoặc thu nhỏ cả trang), iSheet co cho vừa
+  trang, iSlide in bản phát tay 2–9 trang chiếu một tờ, iPDF in nhiều trang một tờ.
+- ➗ **Công thức toán trong iSlide** — bài giảng PowerPoint có công thức hiện đúng chỗ, đúng cỡ, cả khi trình chiếu; bấm đúp để sửa
+  bằng iMath. Mở được bài giảng có ảnh nền dùng chung nhiều trang (trước báo không mở được).
+- iMath trong iDoc: gõ 1/2+2/3 ra đúng hai phân số như Word; công thức dài giữa đoạn văn tự xuống dòng, không tách riêng một dòng.
+- Sửa lỗi của 1.7.0: thẻ «Ghi âm thành văn bản» hiện sai chữ, 5 thẻ «Công cụ PDF» ở trang chủ bị bóp nhỏ.
 
 **Mới ở bản 1.7:**
 - 🎙️ **Giọng của tôi** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn; xuất thành sách nói (.wav) để nghe trên
