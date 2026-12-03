@@ -19,7 +19,9 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.0** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+**Bản hiện có:** **1.7.1** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+
+**Bản 1.7.1** sửa lỗi của 1.7.0: 5 thẻ «Công cụ PDF» ở trang chủ bị bóp nhỏ, mất hình và chữ — nay hiện đủ như cũ.
 
 **Mới ở bản 1.7:**
 - 🎙️ **Giọng của tôi** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn; xuất thành sách nói (.wav) để nghe trên
