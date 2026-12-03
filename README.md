@@ -15,7 +15,7 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 130 MB |
-| 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 136 MB |
+| 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 140 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
