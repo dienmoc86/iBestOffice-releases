@@ -9,7 +9,8 @@
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.3; bản 1.7.4 cho Mac sẽ có ở cùng nút tải.
+> - **Máy Mac:** bản 1.7.4 cho Mac đã có ở nút tải Mac. Đã cài bản cũ: tải về, mở ra rồi kéo **iBest Office** đè vào
+>   **Applications**. Từ bản 1.7.4, iBest Office trên Mac **tự báo khi có bản mới**.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -30,7 +31,8 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.4** (05/12/2026; máy Mac: 1.7.3). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+**Bản hiện có:** **1.7.4** (05/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+báo khi có bản mới.
 
 **Mới ở bản 1.7.4:**
 - 🖼️ **iSlide hiện đủ ảnh trong tệp PowerPoint làm bằng Canva** — trước đây mất gần hết ảnh (lá cây, logo, biểu tượng, ảnh nền);
@@ -122,8 +124,15 @@ cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích ho�
    [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi chạy,
    cài đè lên bản cũ.
 
-**Mac** — chưa tự cập nhật: tải `iBestOffice-Mac.dmg` mới ở mục Tải về, mở ra rồi kéo **iBest Office** đè vào **Applications**
-(chọn **Thay thế**).
+**Mac** — từ bản 1.7.4, iBest Office tự kiểm bản mới vài tiếng một lần (khi có mạng):
+
+1. Phía dưới cửa sổ hiện *«Có bản mới iBest Office …»*. Bấm **Có gì mới** để xem bản mới sửa những gì.
+2. Bấm **Tải về**: trình duyệt tải `iBestOffice-Mac.dmg` về thư mục Tải về.
+3. Tải xong: thoát iBest Office (**Cmd+Q**), mở tệp `iBestOffice-Mac.dmg` rồi kéo **iBest Office** đè vào **Applications** (chọn
+   **Thay thế**).
+
+Bản 1.7.3 trở về trước không tự báo: tải `iBestOffice-Mac.dmg` mới ở mục Tải về rồi kéo đè vào **Applications** như trên (một lần,
+từ đó về sau iBest Office tự báo).
 
 Cập nhật không mất gì: tài liệu, bản sao lưu và kích hoạt được giữ nguyên, không cần key mới.
 
