@@ -19,7 +19,14 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.2** (03/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+**Bản hiện có:** **1.7.3** (04/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+
+**Mới ở bản 1.7.3** (sửa theo góp ý của người dùng):
+- 🔢 **iSheet hiện số đúng như Excel** — theo đúng định dạng của tệp: mã số thuế, số tài khoản không còn bị chèn dấu phẩy; ngày
+  kèm giờ, giờ:phút, tổng số giờ; định dạng kế toán (số 0 hiện «-», số âm trong ngoặc); đơn vị «kg», «tr», ký hiệu tiền.
+- 📝 **iDoc: danh sách trong tệp Word đúng lề** như Word (trước có tệp bị nhảy lề); Tab / Shift+Tab đổi cấp vẫn thẳng hàng.
+- 🖼️ **iSlide: hình và chữ không còn chồng nhau** — hiện đúng hình vẽ tự do, lề chữ trong hộp, giãn dòng, khoảng cách đoạn như
+  PowerPoint; ảnh đã cắt hiện đúng phần được giữ.
 
 **Mới ở bản 1.7.2:**
 - 🖨️ **In có xem trước** — bấm Ctrl+P là thấy từng trang đúng như khi in; chọn khổ giấy (A4, A5, A3, Letter…), giấy dọc / ngang,
