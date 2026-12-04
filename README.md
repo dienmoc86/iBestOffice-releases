@@ -1,5 +1,15 @@
 # iBest Office
 
+> 📢 **Thông báo 04/12/2026 — đã có bản 1.7.3**, sửa theo góp ý của người dùng: **Excel** hiện số đúng định dạng của tệp (mã số
+> thuế, số tài khoản, ngày giờ, kế toán…), **Word** danh sách đúng lề — hết nhảy lề, **PowerPoint** hình và chữ không còn chồng nhau.
+>
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.3 đã sẵn
+>   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
+>   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
+>   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
+> - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.2; bản 1.7.3 cho Mac sẽ có ở cùng nút tải.
+
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
@@ -91,8 +101,22 @@ Key dùng **365 ngày**, mỗi tài khoản Telegram được cấp key ngay cho
 Kích hoạt xong dùng được khi **không có mạng**. Cài lại hay cập nhật trên cùng máy **không cần** key mới. iBest Office báo *"Key này đã
 cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích hoạt của **chính máy này**.
 
-**Cập nhật:** iBest Office tự báo khi có bản mới — bấm cài là xong (hoặc tải bộ cài ở trên rồi cài đè). Tài liệu, bản sao lưu và kích
-hoạt được giữ nguyên. Bản Mac chưa tự cập nhật: tải `iBestOffice-Mac.dmg` mới ở trên rồi kéo đè vào Applications.
+### Cập nhật lên bản mới
+
+**Windows** — iBest Office tự kiểm bản mới vài tiếng một lần (khi có mạng) và tự tải về sẵn:
+
+1. Phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office …»* rồi *«Đang tải bản mới…»*. Bấm **Có gì mới** để xem bản mới
+   sửa những gì.
+2. Tải xong hiện *«Bản mới iBest Office … đã sẵn sàng»*: bấm **Cập nhật ngay**. iBest Office hỏi lưu tài liệu đang mở (như khi
+   đóng), cài bản mới rồi tự mở lại.
+3. Chưa thấy thông báo mà muốn cập nhật ngay:
+   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi chạy,
+   cài đè lên bản cũ.
+
+**Mac** — chưa tự cập nhật: tải `iBestOffice-Mac.dmg` mới ở mục Tải về, mở ra rồi kéo **iBest Office** đè vào **Applications**
+(chọn **Thay thế**).
+
+Cập nhật không mất gì: tài liệu, bản sao lưu và kích hoạt được giữ nguyên, không cần key mới.
 
 ## iBest Office làm được gì
 
