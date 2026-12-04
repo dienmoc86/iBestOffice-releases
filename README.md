@@ -1,15 +1,15 @@
 # iBest Office
 
-> 📢 **Thông báo 04/12/2026 — đã có bản 1.7.3**, sửa theo góp ý của người dùng: **Excel** hiện số đúng định dạng của tệp (mã số
-> thuế, số tài khoản, ngày giờ, kế toán…), **Word** danh sách đúng lề — hết nhảy lề, **PowerPoint** hình và chữ không còn chồng nhau.
+> 📢 **Thông báo 05/12/2026 — đã có bản 1.7.4**: **PowerPoint làm bằng Canva** hiện đủ ảnh (trước mất gần hết ảnh, logo, biểu
+> tượng), ảnh khung tròn, ảnh mờ, biểu tượng nét như bản gốc; gạch đầu dòng thụt cấp lưu đúng; bớt cảnh báo nhầm khi mở tệp
+> PowerPoint, Excel.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.3 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.4 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** đã có bản 1.7.3 — tải `iBestOffice-Mac.dmg` ở mục **Tải về**, mở ra rồi kéo **iBest Office** đè vào
->   **Applications**. Tài liệu và kích hoạt giữ nguyên.
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.3; bản 1.7.4 cho Mac sẽ có ở cùng nút tải.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -30,7 +30,15 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.3** (04/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+**Bản hiện có:** **1.7.4** (05/12/2026; máy Mac: 1.7.3). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới.
+
+**Mới ở bản 1.7.4:**
+- 🖼️ **iSlide hiện đủ ảnh trong tệp PowerPoint làm bằng Canva** — trước đây mất gần hết ảnh (lá cây, logo, biểu tượng, ảnh nền);
+  nay ảnh khung tròn được cắt tròn, ảnh làm mờ đúng độ mờ, biểu tượng vẽ nét (SVG) không vỡ hạt. Lưu lại vẫn giữ nguyên.
+- 📋 **iSlide: gạch đầu dòng thụt cấp bằng Tab lưu ra PowerPoint đúng cấp**, không còn thừa dòng trống làm chữ tụt xuống; viền
+  chuyển màu của hình không bị mất.
+- ✅ **Bớt cảnh báo nhầm** khi mở tệp PowerPoint, Excel: ảnh cắt, giãn dòng, hình vẽ tự do, vùng lọc, vùng in đã giữ được khi lưu
+  nên không còn bị báo.
 
 **Mới ở bản 1.7.3** (sửa theo góp ý của người dùng):
 - 🔢 **iSheet hiện số đúng như Excel** — theo đúng định dạng của tệp: mã số thuế, số tài khoản không còn bị chèn dấu phẩy; ngày
