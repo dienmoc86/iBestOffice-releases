@@ -1,16 +1,16 @@
 # iBest Office
 
-> 📢 **Thông báo 05/12/2026 — đã có bản 1.7.4**: **PowerPoint làm bằng Canva** hiện đủ ảnh (trước mất gần hết ảnh, logo, biểu
-> tượng), ảnh khung tròn, ảnh mờ, biểu tượng nét như bản gốc; gạch đầu dòng thụt cấp lưu đúng; bớt cảnh báo nhầm khi mở tệp
-> PowerPoint, Excel.
+> 📢 **Thông báo 06/12/2026 — đã có bản 1.7.5**: **PowerPoint** hiện đủ **logo, đường kẻ, hình trang trí đặt trên trang cái**
+> (slide master — trước bị mất trên mọi trang); thêm **hiệu ứng nhấn mạnh và biến mất** như PowerPoint; ảnh nền trang chiếu lưu ra
+> PowerPoint không còn bị mất.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.4 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.5 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** bản 1.7.4 cho Mac đã có ở nút tải Mac. Đã cài bản cũ: tải về, mở ra rồi kéo **iBest Office** đè vào
->   **Applications**. Từ bản 1.7.4, iBest Office trên Mac **tự báo khi có bản mới**.
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.4; bản 1.7.5 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
+>   khi bản mới sẵn sàng.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -31,8 +31,15 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.4** (05/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+**Bản hiện có:** **1.7.5** (06/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
 báo khi có bản mới.
+
+**Mới ở bản 1.7.5:**
+- 🏷️ **iSlide hiện logo, đường kẻ, hình trang trí trên trang cái (slide master)** của tệp PowerPoint — trước đây logo công ty,
+  trường học đặt ở trang cái bị mất trên mọi trang; trang mới thêm vào cũng có. Lưu lại vẫn giữ nguyên.
+- ✨ **Hiệu ứng nhấn mạnh và biến mất** như PowerPoint: nhấp nháy, xoay một vòng, phóng to rồi giữ, lắc lư; biến mất ngay, mờ dần,
+  bay ra, thu nhỏ, ẩn dần. Tệp PowerPoint có các hiệu ứng này trình chiếu đúng thứ tự bấm, lưu lại giữ nguyên.
+- 🛠️ Sửa: ảnh nền trang chiếu lưu ra PowerPoint bị thành nền trắng; dòng trống trong danh sách hiện dấu đầu dòng thừa.
 
 **Mới ở bản 1.7.4:**
 - 🖼️ **iSlide hiện đủ ảnh trong tệp PowerPoint làm bằng Canva** — trước đây mất gần hết ảnh (lá cây, logo, biểu tượng, ảnh nền);
@@ -157,8 +164,8 @@ lập in. Mượt với sổ tính hàng chục nghìn dòng.
 
 ### iSlide — trình chiếu như PowerPoint
 
-6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, xoay / lật / nhóm đối tượng, hiệu ứng chuyển trang và hiệu ứng xuất hiện từng đối tượng /
-từng dòng, ghi chú. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình.
+6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, xoay / lật / nhóm đối tượng, hiệu ứng chuyển trang, hiệu ứng xuất hiện / nhấn mạnh /
+biến mất từng đối tượng, từng dòng, ghi chú; giữ logo trên trang cái của tệp PowerPoint. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình.
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
