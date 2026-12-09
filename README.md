@@ -1,17 +1,16 @@
 # iBest Office
 
-> 📢 **Thông báo 09/12/2026 — đã có bản 1.7.6**: **trang chủ mới dễ nhìn, dễ quản lý** — thanh bên trái chia nhóm Văn bản,
-> Bảng tính, Trình chiếu, PDF kèm số tài liệu, mỗi loại một trang riêng; nút **«Lưu vào máy»** luôn hiện ở góc trên khi soạn, tài liệu
-> chưa lưu ra máy được ghi rõ và lưu được ngay từ danh sách.
+> 📢 **Thông báo 10/12/2026 — đã có bản 1.7.7**: mục mới **Thiệp mời** — 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng cho ngày lễ,
+> trường học, cơ quan; tự điền tên đơn vị, logo và tên từng khách mời; in nhiều tấm trên một tờ A4 hoặc tải ảnh gửi Zalo. Sửa lỗi
+> không tải được tệp giọng đọc `.wav` và gói ảnh `.zip`.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.6 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.7 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** bản 1.7.6 cho Mac đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office
->   hiện *«Có bản mới iBest Office 1.7.6»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3
->   trở về trước: tải ở nút tải Mac rồi kéo đè vào **Applications**.
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.6; bản 1.7.7 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
+>   khi bản mới sẵn sàng.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -19,7 +18,7 @@ Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
 sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm vào là có chữ, đọc
 chính tả bằng micro, đọc to văn bản bằng giọng AI tiếng Việt — hay **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
-ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
+ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 ![Trang chủ iBest Office](anh/trang-chu.jpg)
 
@@ -34,8 +33,17 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.6** (09/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+**Bản hiện có:** **1.7.7** (10/12/2026; nút tải Mac hiện là bản 1.7.6, bản 1.7.7 cho Mac sắp có). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
 báo khi có bản mới.
+
+**Mới ở bản 1.7.7:**
+- 💌 **Thiệp mời** — mục mới ở thanh bên trái: 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng cho ngày lễ, trường học, cơ quan, cả
+  giấy mời hành chính theo Nghị định 30; 12 phong cách, 6 khổ từ A5 đến ảnh đăng điện thoại. Tự điền tên đơn vị, logo, người ký,
+  tự tính số năm kỷ niệm, năm học, can chi. Xem [hướng dẫn](#7-thiệp-mời-giấy-mời).
+- 👥 Dán **danh sách khách mời** từ Excel, Word là mỗi khách một tấm có tên riêng; in 2 tấm A5 trên một tờ A4 có dấu cắt, lưu PDF,
+  hoặc tải ảnh 300 dpi gửi Zalo.
+- 🛠️ Sửa: tải giọng đọc `.wav` ở AI giọng nói, tải gói ảnh `.zip` khi tách trang hay chuyển PDF thành ảnh bị báo «tên hoặc loại
+  tệp không hợp lệ».
 
 **Mới ở bản 1.7.6:**
 - 🗂️ **Trang chủ mới dễ nhìn, dễ quản lý** — thanh bên trái chia nhóm Văn bản, Bảng tính, Trình chiếu, PDF, Văn bản hành chính,
@@ -46,13 +54,6 @@ báo khi có bản mới.
   **Lưu vào máy** ngay trên danh sách.
 - 🛠️ Lưu tệp không được thì hộp báo ghi rõ lỗi gì (tài liệu vẫn giữ nguyên trong iBest Office); lỗi được ghi vào **Cài đặt → Nhật
   ký lỗi** để gửi tác giả sửa nhanh.
-
-**Mới ở bản 1.7.5:**
-- 🏷️ **iSlide hiện logo, đường kẻ, hình trang trí trên trang cái (slide master)** của tệp PowerPoint — trước đây logo công ty,
-  trường học đặt ở trang cái bị mất trên mọi trang; trang mới thêm vào cũng có. Lưu lại vẫn giữ nguyên.
-- ✨ **Hiệu ứng nhấn mạnh và biến mất** như PowerPoint: nhấp nháy, xoay một vòng, phóng to rồi giữ, lắc lư; biến mất ngay, mờ dần,
-  bay ra, thu nhỏ, ẩn dần. Tệp PowerPoint có các hiệu ứng này trình chiếu đúng thứ tự bấm, lưu lại giữ nguyên.
-- 🛠️ Sửa: ảnh nền trang chiếu lưu ra PowerPoint bị thành nền trắng; dòng trống trong danh sách hiện dấu đầu dòng thừa.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -134,6 +135,7 @@ Mở iBest Office là thấy **trang chủ** như ảnh ở đầu trang. Bên t
 | **Tài liệu của tôi** | Xem, tìm, lọc mọi tài liệu đã mở hoặc tạo trong iBest Office |
 | **Văn bản** · **Bảng tính** · **Trình chiếu** · **PDF** | Mỗi loại một trang riêng: mẫu có sẵn để tạo mới và danh sách tài liệu loại đó |
 | **Văn bản hành chính** | Mẫu công văn, quyết định, tờ trình… đúng thể thức Nghị định 30 |
+| **Thiệp mời** | 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng — in đẹp, lưu PDF, tải ảnh gửi Zalo |
 | **AI giọng nói** | Chuyển ghi âm thành văn bản, đọc chính tả, đọc to, Giọng của tôi |
 | **Cài đặt** | Ngôn ngữ, giao diện sáng / tối, mở tệp Office mặc định, bản sao lưu, nhật ký lỗi |
 | **Hướng dẫn** | Mở trang hướng dẫn này |
@@ -157,7 +159,7 @@ nút **ngôn ngữ** và nút **sáng / tối**.
 Chọn một trong ba cách:
 
 - **Bấm đúp tệp** trong máy — nếu tệp vẫn mở bằng Microsoft Office: chuột phải vào tệp → **Mở bằng** → **iBest Office**
-  (muốn bấm đúp luôn mở bằng iBest Office: xem mục 8).
+  (muốn bấm đúp luôn mở bằng iBest Office: xem mục 9).
 - Trong iBest Office bấm **Mở tệp** (góc trên bên phải) → chọn tệp → **Mở**.
 - **Kéo thả** tệp vào cửa sổ iBest Office.
 
@@ -199,7 +201,27 @@ lại nhanh.
 3. Bấm mẫu cần dùng: *Công văn*, *Quyết định*, *Tờ trình*, *Báo cáo*, *Kế hoạch*, *Thông báo*, *Giấy mời*, *Giấy giới thiệu*,
    *Biên bản cuộc họp*… Khổ A4, lề, phông, cỡ chữ, vị trí từng phần đúng Nghị định 30/2020/NĐ-CP.
 
-### 7. AI giọng nói (chạy ngay trên máy)
+### 7. Thiệp mời, giấy mời
+
+![Thiệp mời: 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng](anh/thiep-moi.jpg)
+
+1. Bấm **Thiệp mời** ở thanh bên trái (hoặc thẻ **Thiệp mời, giấy mời** ở Trang chủ).
+2. Lần đầu: bấm **Thông tin đơn vị & logo…**, điền tên đơn vị, địa danh, người ký, chọn ảnh logo rồi bấm **Lưu** — thiệp mới tự
+   điền sẵn.
+3. Chọn mẫu: mục **Sắp diễn ra** gợi ý ngày lễ sắp tới; mục **Mẫu thiệp** lọc theo *Ngày lễ, kỷ niệm*, *Trường học*, *Cơ quan, đơn
+   vị*, *Giấy mời hành chính*, *Thiệp chúc mừng*, hoặc gõ tên vào ô **Tìm mẫu thiệp…**.
+4. Sửa chữ ở cột bên trái, thiệp ở giữa đổi theo ngay. Chọn khổ ở hàng trên (**A5 ngang**, **A5 dọc**, **A4 dọc**, **Điện thoại
+   9:16**…) và phong cách ở hàng **Đổi phong cách** phía dưới — nội dung giữ nguyên.
+
+![Xưởng thiệp: sửa chữ bên trái, xem thiệp ở giữa, đổi khổ và phong cách](anh/thiep-xuong.jpg)
+
+5. Mời nhiều người: bấm **Khách mời**, dán danh sách từ Excel hoặc Word (mỗi dòng một người) — mỗi khách một tấm có tên riêng.
+6. Bấm **In / Lưu PDF** để in (2 tấm A5 trên một tờ A4, có dấu cắt) hoặc lưu PDF; bấm **Tải ảnh** để lưu ảnh 300 dpi gửi Zalo,
+   Facebook (nhiều khách thì tải một gói `.zip`, mỗi khách một ảnh).
+
+Thiệp đã làm tự lưu ở mục **Thiệp của bạn** trên trang Thiệp mời.
+
+### 8. AI giọng nói (chạy ngay trên máy)
 
 ![AI giọng nói: ghi âm thành văn bản, đọc chính tả, đọc to, Giọng của tôi](anh/ai-giong-noi.jpg)
 
@@ -210,7 +232,7 @@ lại nhanh.
 - Trong văn bản, menu **Chèn**: **Đọc chính tả bằng micro** (Alt+\`), **Đọc to văn bản** (Ctrl+Alt+Space), **Giọng đọc của
   tôi…** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn, xuất sách nói.
 
-### 8. Cài đặt
+### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
 
@@ -218,14 +240,14 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 
 - **Ngôn ngữ giao diện:** Tiếng Việt, English, 한국어, 日本語, 中文 — chữ trong tài liệu giữ nguyên.
 - **Giao diện:** **Sáng**, **Tối** hoặc **Theo máy**.
-- **Thông tin cơ quan:** tên cơ quan, người ký… dùng cho văn bản hành chính.
+- **Thông tin cơ quan:** tên cơ quan, người ký… dùng cho văn bản hành chính và thiệp mời.
 - **Mở tệp Office bằng iBest Office:** bấm **Đặt làm mặc định…**, Windows mở trang *Ứng dụng mặc định* — chọn iBest Office cho
   `.docx`, `.xlsx`, `.pptx`. Từ đó bấm đúp tệp là mở bằng iBest Office.
 - **Bản sao lưu:** bấm **Mở thư mục sao lưu** để lấy lại bản cũ của tệp (giữ 30 ngày).
-- **Nhật ký lỗi:** bấm **Mở nhật ký lỗi** khi cần gửi lỗi cho tác giả (mục 9).
+- **Nhật ký lỗi:** bấm **Mở nhật ký lỗi** khi cần gửi lỗi cho tác giả (mục 10).
 - **Phiên bản:** bấm **Kiểm tra bản mới** để xem đã có bản mới chưa.
 
-### 9. Khi lưu bị lỗi
+### 10. Khi lưu bị lỗi
 
 1. Hộp báo lỗi ghi rõ lỗi gì. **Tài liệu vẫn giữ nguyên trong iBest Office**, không mất.
 2. Thử lưu vào chỗ khác: menu **Tệp** → **Lưu thành…** → chọn *Documents* hoặc *Desktop* → **Lưu**.
