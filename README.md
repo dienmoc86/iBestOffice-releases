@@ -9,8 +9,9 @@
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.5; bản 1.7.6 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
->   khi bản mới sẵn sàng.
+> - **Máy Mac:** bản 1.7.6 cho Mac đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office
+>   hiện *«Có bản mới iBest Office 1.7.6»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3
+>   trở về trước: tải ở nút tải Mac rồi kéo đè vào **Applications**.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
