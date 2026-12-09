@@ -207,17 +207,20 @@ sau vẫn lấy lại phần chưa lưu.
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
 - Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` (Mac: `~/Library/Application Support/iBest Office`) — cập nhật hay gỡ cài đặt
   đều không mất.
-- Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ, hoặc thả tệp ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
+- Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ (hoặc mục **AI giọng nói** ở thanh bên trái), hoặc thả tệp
+  ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
   trên mọi máy; bản *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
-- Giao diện sáng / tối và tìm kiếm không dấu ở trang chủ.
-- Đổi ngôn ngữ giao diện: bấm nút **Tiếng Việt** ở trang chủ → chọn English, 한국어, 日本語 hoặc 中文. Chữ trong tài liệu giữ nguyên.
+- Giao diện sáng / tối / theo máy: **Cài đặt** (thanh bên trái) → **Giao diện**, hoặc nút mặt trăng ở góc trên trang chủ. Tìm tài
+  liệu không cần gõ dấu: ô **Tìm tài liệu…** ở đầu trang chủ.
+- Đổi ngôn ngữ giao diện: bấm nút **Tiếng Việt** ở góc trên trang chủ (hoặc **Cài đặt → Ngôn ngữ giao diện**) → chọn English,
+  한국어, 日本語 hoặc 中文. Chữ trong tài liệu giữ nguyên.
 
 ## Tác giả
 
 **Mr. Điện** — góp ý, báo lỗi, muốn thêm tính năng: nhắn qua [Facebook](https://www.facebook.com/dienmoc86) ·
 Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
 
-Thấy iBest Office hữu ích thì bấm **Mời cà phê** ở đầu trang chủ trong app để ủng hộ tác giả.
+Thấy iBest Office hữu ích thì bấm **Mời cà phê** ở thanh bên trái trang chủ trong app để ủng hộ tác giả.
 
 ---
 
