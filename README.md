@@ -1,15 +1,15 @@
 # iBest Office
 
-> 📢 **Thông báo 06/12/2026 — đã có bản 1.7.5**: **PowerPoint** hiện đủ **logo, đường kẻ, hình trang trí đặt trên trang cái**
-> (slide master — trước bị mất trên mọi trang); thêm **hiệu ứng nhấn mạnh và biến mất** như PowerPoint; ảnh nền trang chiếu lưu ra
-> PowerPoint không còn bị mất.
+> 📢 **Thông báo 09/12/2026 — đã có bản 1.7.6**: **trang chủ mới dễ nhìn, dễ quản lý** — thanh bên trái chia nhóm Văn bản,
+> Bảng tính, Trình chiếu, PDF kèm số tài liệu, mỗi loại một trang riêng; nút **«Lưu vào máy»** luôn hiện ở góc trên khi soạn, tài liệu
+> chưa lưu ra máy được ghi rõ và lưu được ngay từ danh sách.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.5 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.6 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.4; bản 1.7.5 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.5; bản 1.7.6 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
 >   khi bản mới sẵn sàng.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -31,8 +31,18 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.5** (06/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+**Bản hiện có:** **1.7.6** (09/12/2026). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
 báo khi có bản mới.
+
+**Mới ở bản 1.7.6:**
+- 🗂️ **Trang chủ mới dễ nhìn, dễ quản lý** — thanh bên trái chia nhóm Văn bản, Bảng tính, Trình chiếu, PDF, Văn bản hành chính,
+  AI giọng nói, kèm số tài liệu từng loại; mỗi loại có trang riêng gồm mẫu và danh sách tài liệu; «Tài liệu của tôi» lọc nhanh
+  theo loại; **Cài đặt** (ngôn ngữ, giao diện sáng / tối, mở tệp Office mặc định, bản sao lưu) gom về một chỗ.
+- 💾 **Nút «Lưu vào máy» luôn hiện** ở góc trên khi soạn: tài liệu chưa có tệp trên máy thì bấm là chọn thư mục và lưu thành tệp
+  Word, Excel, PowerPoint, PDF; đã có tệp thì bấm là lưu đè như Ctrl+S. Tài liệu chỉ nằm trong iBest Office được ghi rõ, có nút
+  **Lưu vào máy** ngay trên danh sách.
+- 🛠️ Lưu tệp không được thì hộp báo ghi rõ lỗi gì (tài liệu vẫn giữ nguyên trong iBest Office); lỗi được ghi vào **Cài đặt → Nhật
+  ký lỗi** để gửi tác giả sửa nhanh.
 
 **Mới ở bản 1.7.5:**
 - 🏷️ **iSlide hiện logo, đường kẻ, hình trang trí trên trang cái (slide master)** của tệp PowerPoint — trước đây logo công ty,
@@ -90,7 +100,7 @@ AI ~80 MB; Giọng của tôi ~330 MB.
 3. Mở **iBest Office** ở màn hình nền hoặc menu Start (gõ **iDoc**, **iSheet**, **iSlide** để mở ngay một tài liệu trống).
 
 Cài iBest Office **không giành quyền mở tệp** của Microsoft Office: bấm đúp tệp vẫn mở bằng Office như cũ, iBest Office có thêm trong
-**Mở bằng**. Muốn bấm đúp luôn mở bằng iBest Office: trang chủ → **Đặt làm mặc định…**
+**Mở bằng**. Muốn bấm đúp luôn mở bằng iBest Office: **Cài đặt** (thanh bên trái) → **Đặt làm mặc định…**
 
 ### Cài đặt trên Mac
 
