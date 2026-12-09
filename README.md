@@ -23,6 +23,8 @@ ghi chú lên PDF, giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
 
 ![Trang chủ iBest Office](anh/trang-chu.jpg)
 
+👉 **Mới dùng?** Xem [Hướng dẫn sử dụng](#hướng-dẫn-sử-dụng) — từng bước bấm, có ảnh minh hoạ.
+
 ## ⬇️ Tải về
 
 | Máy của bạn | Tải bộ cài |
@@ -52,41 +54,7 @@ báo khi có bản mới.
   bay ra, thu nhỏ, ẩn dần. Tệp PowerPoint có các hiệu ứng này trình chiếu đúng thứ tự bấm, lưu lại giữ nguyên.
 - 🛠️ Sửa: ảnh nền trang chiếu lưu ra PowerPoint bị thành nền trắng; dòng trống trong danh sách hiện dấu đầu dòng thừa.
 
-**Mới ở bản 1.7.4:**
-- 🖼️ **iSlide hiện đủ ảnh trong tệp PowerPoint làm bằng Canva** — trước đây mất gần hết ảnh (lá cây, logo, biểu tượng, ảnh nền);
-  nay ảnh khung tròn được cắt tròn, ảnh làm mờ đúng độ mờ, biểu tượng vẽ nét (SVG) không vỡ hạt. Lưu lại vẫn giữ nguyên.
-- 📋 **iSlide: gạch đầu dòng thụt cấp bằng Tab lưu ra PowerPoint đúng cấp**, không còn thừa dòng trống làm chữ tụt xuống; viền
-  chuyển màu của hình không bị mất.
-- ✅ **Bớt cảnh báo nhầm** khi mở tệp PowerPoint, Excel: ảnh cắt, giãn dòng, hình vẽ tự do, vùng lọc, vùng in đã giữ được khi lưu
-  nên không còn bị báo.
-
-**Mới ở bản 1.7.3** (sửa theo góp ý của người dùng):
-- 🔢 **iSheet hiện số đúng như Excel** — theo đúng định dạng của tệp: mã số thuế, số tài khoản không còn bị chèn dấu phẩy; ngày
-  kèm giờ, giờ:phút, tổng số giờ; định dạng kế toán (số 0 hiện «-», số âm trong ngoặc); đơn vị «kg», «tr», ký hiệu tiền.
-- 📝 **iDoc: danh sách trong tệp Word đúng lề** như Word (trước có tệp bị nhảy lề); Tab / Shift+Tab đổi cấp vẫn thẳng hàng.
-- 🖼️ **iSlide: hình và chữ không còn chồng nhau** — hiện đúng hình vẽ tự do, lề chữ trong hộp, giãn dòng, khoảng cách đoạn như
-  PowerPoint; ảnh đã cắt hiện đúng phần được giữ.
-
-**Mới ở bản 1.7.2:**
-- 🖨️ **In có xem trước** — bấm Ctrl+P là thấy từng trang đúng như khi in; chọn khổ giấy (A4, A5, A3, Letter…), giấy dọc / ngang,
-  lề, trang cần in, số bản, in hai mặt, đen trắng. iDoc in sang khổ khác (dàn lại chữ hoặc thu nhỏ cả trang), iSheet co cho vừa
-  trang, iSlide in bản phát tay 2–9 trang chiếu một tờ, iPDF in nhiều trang một tờ.
-- ➗ **Công thức toán trong iSlide** — bài giảng PowerPoint có công thức hiện đúng chỗ, đúng cỡ, cả khi trình chiếu; bấm đúp để sửa
-  bằng iMath. Mở được bài giảng có ảnh nền dùng chung nhiều trang (trước báo không mở được).
-- iMath trong iDoc: gõ 1/2+2/3 ra đúng hai phân số như Word; công thức dài giữa đoạn văn tự xuống dòng, không tách riêng một dòng.
-- Sửa lỗi của 1.7.0: thẻ «Ghi âm thành văn bản» hiện sai chữ, 5 thẻ «Công cụ PDF» ở trang chủ bị bóp nhỏ.
-
-**Mới ở bản 1.7:**
-- 🎙️ **Giọng của tôi** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn; xuất thành sách nói (.wav) để nghe trên
-  điện thoại, gửi cho học sinh. Bản thu và giọng đã tạo chỉ nằm trong máy của bạn.
-- ➗ **iMath** — gõ công thức toán như MathType ngay trong iDoc (Alt+=): phân số, căn, tích phân, giới hạn, vectơ, ma trận, hệ
-  phương trình, mũi tên phản ứng hoá học… Công thức có sẵn trong tệp Word hiện đúng và giữ nguyên khi lưu.
-- ✍️ **Viết, vẽ, ghi chú lên PDF** — bút, dạ quang, tẩy, chữ, ghi chú dán, mũi tên, khung, tô sáng / gạch chân chữ; lưu thành ghi
-  chú PDF chuẩn (Foxit, Adobe xem được). Trình chiếu PDF (F5) có thanh bút để vừa giảng vừa viết.
-- 🌏 **Giao diện 5 ngôn ngữ** — Tiếng Việt, English, 한국어, 日本語, 中文: bấm nút ngôn ngữ ở trang chủ.
-- 📝 Mở đề thi Word chuẩn hơn: hình vẽ WMF, phương án A, B, C, D thẳng đúng điểm dừng tab như Word.
-
-Mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
+Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
 **Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac chip Apple (M1 trở lên) chạy macOS 12 trở lên — máy Mac chip Intel
 chưa dùng được; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
@@ -154,6 +122,117 @@ từ đó về sau iBest Office tự báo).
 
 Cập nhật không mất gì: tài liệu, bản sao lưu và kích hoạt được giữ nguyên, không cần key mới.
 
+## Hướng dẫn sử dụng
+
+### 1. Màn hình chính
+
+Mở iBest Office là thấy **trang chủ** như ảnh ở đầu trang. Bên trái là **thanh bên**, bấm vào mục nào thì mở trang của mục đó:
+
+| Mục trên thanh bên | Dùng để |
+|---|---|
+| **Trang chủ** | Tạo tài liệu mới, xem số tài liệu từng loại (*Tổng quan*) và các tài liệu vừa làm |
+| **Tài liệu của tôi** | Xem, tìm, lọc mọi tài liệu đã mở hoặc tạo trong iBest Office |
+| **Văn bản** · **Bảng tính** · **Trình chiếu** · **PDF** | Mỗi loại một trang riêng: mẫu có sẵn để tạo mới và danh sách tài liệu loại đó |
+| **Văn bản hành chính** | Mẫu công văn, quyết định, tờ trình… đúng thể thức Nghị định 30 |
+| **AI giọng nói** | Chuyển ghi âm thành văn bản, đọc chính tả, đọc to, Giọng của tôi |
+| **Cài đặt** | Ngôn ngữ, giao diện sáng / tối, mở tệp Office mặc định, bản sao lưu, nhật ký lỗi |
+| **Hướng dẫn** | Mở trang hướng dẫn này |
+| **Mời cà phê** | Ủng hộ tác giả (quét mã QR chuyển khoản) |
+| **Thu gọn** | Thu thanh bên chỉ còn biểu tượng cho rộng chỗ (bấm lần nữa để mở lại) |
+
+Con số cạnh mỗi mục là số tài liệu loại đó. Phía trên có ô **Tìm tài liệu…** (gõ không dấu cũng tìm được), nút **Mở tệp**,
+nút **ngôn ngữ** và nút **sáng / tối**.
+
+### 2. Tạo tài liệu mới
+
+1. Bấm **Văn bản** (hoặc **Bảng tính**, **Trình chiếu**) ở thanh bên trái.
+2. Ở mục **Tạo mới**, bấm **Văn bản trống** hoặc một mẫu có sẵn: *Đơn đề nghị*, *Báo cáo công việc*, *Bảng điểm lớp học*,
+   *Hoá đơn bán hàng*, *Bài giảng*…
+3. Tài liệu mở ra, soạn như Word, Excel, PowerPoint. Xong thì **lưu vào máy** (mục 4 dưới đây).
+
+![Trang Văn bản: mẫu có sẵn và danh sách văn bản](anh/trang-van-ban.jpg)
+
+### 3. Mở tệp Word, Excel, PowerPoint, PDF có sẵn
+
+Chọn một trong ba cách:
+
+- **Bấm đúp tệp** trong máy — nếu tệp vẫn mở bằng Microsoft Office: chuột phải vào tệp → **Mở bằng** → **iBest Office**
+  (muốn bấm đúp luôn mở bằng iBest Office: xem mục 8).
+- Trong iBest Office bấm **Mở tệp** (góc trên bên phải) → chọn tệp → **Mở**.
+- **Kéo thả** tệp vào cửa sổ iBest Office.
+
+Mở được `.docx` `.xlsx` `.pptx` `.pdf` `.csv`, cả `.doc` `.xls` đời cũ. Mở xong, tệp nằm sẵn trong **Tài liệu của tôi** để lần sau mở
+lại nhanh.
+
+### 4. Lưu tài liệu vào máy
+
+![Nút «Lưu vào máy» ở góc trên bên phải khi soạn](anh/idoc.jpg)
+
+1. Bấm nút xanh **Lưu vào máy** ở góc trên bên phải (hoặc bấm **Ctrl+S**).
+2. Lần đầu lưu: chọn thư mục (ví dụ *Documents* hoặc *Desktop*), gõ tên tệp, bấm **Lưu**. Văn bản lưu thành tệp Word `.docx`,
+   bảng tính thành Excel `.xlsx`, trình chiếu thành PowerPoint `.pptx`, PDF thành `.pdf` — gửi cho người khác mở bằng Microsoft
+   Office bình thường.
+3. Từ lần sau, nút đổi thành **Lưu**: bấm là lưu đè vào đúng tệp đó. Cạnh tên tài liệu ghi *Đã lưu* hoặc *Chưa lưu*; nút sáng
+   xanh nghĩa là còn thay đổi chưa lưu.
+4. Muốn lưu thành tệp khác (tên khác, thư mục khác): menu **Tệp** → **Lưu thành…** (**F12**). Xuất PDF: **Tệp** → **Xuất** →
+   **PDF**.
+
+Đóng cửa sổ khi chưa lưu thì iBest Office hỏi lại. Trước khi ghi đè, bản cũ tự được sao lưu 30 ngày.
+
+### 5. Tìm và quản lý tài liệu
+
+![Tài liệu của tôi: lọc theo loại, nút «Lưu vào máy» trên danh sách](anh/tai-lieu-cua-toi.jpg)
+
+1. Bấm **Tài liệu của tôi** ở thanh bên trái: mọi tài liệu, kèm thư mục chứa tệp ở dòng chữ nhỏ dưới tên.
+2. Bấm các nút **Văn bản**, **Bảng tính**, **Trình chiếu**, **PDF** để lọc theo loại; **Chưa lưu vào máy** để xem tài liệu chưa có tệp
+   trên máy.
+3. Tài liệu ghi *Chỉ có trong iBest Office*: bấm **Lưu vào máy** ngay trên dòng đó, chọn thư mục là có tệp.
+4. Biểu tượng **thư mục** cuối dòng: mở thư mục chứa tệp. Nút **⋯**: mở, mở thư mục chứa tệp, tạo bản sao, xoá khỏi danh sách
+   (tệp trên máy vẫn còn nguyên). Đổi tên tệp: mở tài liệu, bấm vào tên ở góc trên bên trái rồi gõ tên mới.
+
+### 6. Văn bản hành chính theo Nghị định 30
+
+![Văn bản hành chính: mẫu đúng thể thức Nghị định 30](anh/van-ban-hanh-chinh.jpg)
+
+1. Bấm **Văn bản hành chính** ở thanh bên trái.
+2. Lần đầu, bấm **Thông tin cơ quan…**, điền tên cơ quan, chữ viết tắt, địa danh, người ký — các mẫu sau tự điền sẵn.
+3. Bấm mẫu cần dùng: *Công văn*, *Quyết định*, *Tờ trình*, *Báo cáo*, *Kế hoạch*, *Thông báo*, *Giấy mời*, *Giấy giới thiệu*,
+   *Biên bản cuộc họp*… Khổ A4, lề, phông, cỡ chữ, vị trí từng phần đúng Nghị định 30/2020/NĐ-CP.
+
+### 7. AI giọng nói (chạy ngay trên máy)
+
+![AI giọng nói: ghi âm thành văn bản, đọc chính tả, đọc to, Giọng của tôi](anh/ai-giong-noi.jpg)
+
+- **Ghi âm thành văn bản:** bấm **AI giọng nói** → **Chọn tệp ghi âm…** (mp3, m4a, wav, mp4…), hoặc kéo thả tệp ghi âm vào cửa sổ.
+  Chữ chạy vào văn bản kèm mốc thời gian — bấm mốc để nghe lại đúng đoạn đó. Lần dùng đầu cần mạng để tải mô hình AI.
+- **Biên bản họp từ ghi âm:** bấm mẫu **Biên bản họp từ ghi âm**, chọn tệp ghi âm cuộc họp — nội dung chạy vào biên bản đúng
+  mẫu Nghị định 30.
+- Trong văn bản, menu **Chèn**: **Đọc chính tả bằng micro** (Alt+\`), **Đọc to văn bản** (Ctrl+Alt+Space), **Giọng đọc của
+  tôi…** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn, xuất sách nói.
+
+### 8. Cài đặt
+
+![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
+
+Bấm **Cài đặt** (dưới cùng thanh bên trái):
+
+- **Ngôn ngữ giao diện:** Tiếng Việt, English, 한국어, 日本語, 中文 — chữ trong tài liệu giữ nguyên.
+- **Giao diện:** **Sáng**, **Tối** hoặc **Theo máy**.
+- **Thông tin cơ quan:** tên cơ quan, người ký… dùng cho văn bản hành chính.
+- **Mở tệp Office bằng iBest Office:** bấm **Đặt làm mặc định…**, Windows mở trang *Ứng dụng mặc định* — chọn iBest Office cho
+  `.docx`, `.xlsx`, `.pptx`. Từ đó bấm đúp tệp là mở bằng iBest Office.
+- **Bản sao lưu:** bấm **Mở thư mục sao lưu** để lấy lại bản cũ của tệp (giữ 30 ngày).
+- **Nhật ký lỗi:** bấm **Mở nhật ký lỗi** khi cần gửi lỗi cho tác giả (mục 9).
+- **Phiên bản:** bấm **Kiểm tra bản mới** để xem đã có bản mới chưa.
+
+### 9. Khi lưu bị lỗi
+
+1. Hộp báo lỗi ghi rõ lỗi gì. **Tài liệu vẫn giữ nguyên trong iBest Office**, không mất.
+2. Thử lưu vào chỗ khác: menu **Tệp** → **Lưu thành…** → chọn *Documents* hoặc *Desktop* → **Lưu**.
+3. Vẫn lỗi: chụp màn hình hộp báo lỗi (Windows: **Windows + Shift + S**; Mac: **Cmd + Shift + 4**), hoặc bấm **Mở nhật ký lỗi**
+   trong hộp báo lỗi (hay **Cài đặt** → **Nhật ký lỗi**) rồi gửi tệp `nhat-ky-loi.txt` cho tác giả qua Facebook ở cuối trang. Tệp
+   này không chứa nội dung tài liệu của bạn.
+
 ## iBest Office làm được gì
 
 ### iDoc — soạn văn bản như Word
@@ -162,8 +241,6 @@ Chia trang thật như Word, đầu trang và chân trang, mục lục tự đ�
 tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi và bình luận có
 trả lời — giữ nguyên khi mở và lưu tệp `.docx`. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
-
-![iDoc soạn văn bản](anh/idoc.jpg)
 
 ### iSheet — bảng tính như Excel
 
@@ -177,6 +254,8 @@ lập in. Mượt với sổ tính hàng chục nghìn dòng.
 
 6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, xoay / lật / nhóm đối tượng, hiệu ứng chuyển trang, hiệu ứng xuất hiện / nhấn mạnh /
 biến mất từng đối tượng, từng dòng, ghi chú; giữ logo trên trang cái của tệp PowerPoint. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình.
+
+![iSlide trình chiếu](anh/islide.jpg)
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
@@ -202,25 +281,31 @@ giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gố
 Bản gốc tự sao lưu 30 ngày trước khi ghi đè. Ghi tệp an toàn, mất điện giữa chừng không hỏng tệp cũ. Ứng dụng bị tắt ngang thì lần mở
 sau vẫn lấy lại phần chưa lưu.
 
-## Mẹo
+## Phím tắt và mẹo
+
+Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
+
+| Phím | Việc |
+|---|---|
+| **Ctrl+S** | Lưu (lần đầu: chọn chỗ lưu vào máy) |
+| **F12** | Lưu thành tệp khác |
+| **Ctrl+O** | Mở tệp |
+| **Ctrl+P** | In, có xem trước từng trang |
+| **Ctrl+Z** | Hoàn tác |
+| **F5** | Trình chiếu (iSlide, iPDF) |
+| **Alt+=** | Gõ công thức toán iMath (iDoc) |
 
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
-- Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` (Mac: `~/Library/Application Support/iBest Office`) — cập nhật hay gỡ cài đặt
-  đều không mất.
-- Chuyển ghi âm thành văn bản: thẻ **Ghi âm thành văn bản** ở trang chủ (hoặc mục **AI giọng nói** ở thanh bên trái), hoặc thả tệp
-  ghi âm vào cửa sổ iBest Office. Bản *Nhẹ* chạy
-  trên mọi máy; bản *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
-- Giao diện sáng / tối / theo máy: **Cài đặt** (thanh bên trái) → **Giao diện**, hoặc nút mặt trăng ở góc trên trang chủ. Tìm tài
-  liệu không cần gõ dấu: ô **Tìm tài liệu…** ở đầu trang chủ.
-- Đổi ngôn ngữ giao diện: bấm nút **Tiếng Việt** ở góc trên trang chủ (hoặc **Cài đặt → Ngôn ngữ giao diện**) → chọn English,
-  한국어, 日本語 hoặc 中文. Chữ trong tài liệu giữ nguyên.
+- Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` (Mac:
+  `~/Library/Application Support/iBest Office`) — cập nhật hay gỡ cài đặt đều không mất.
+- Chuyển ghi âm thành văn bản có hai bản: *Nhẹ* chạy trên mọi máy; *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
 
 ## Tác giả
 
 **Mr. Điện** — góp ý, báo lỗi, muốn thêm tính năng: nhắn qua [Facebook](https://www.facebook.com/dienmoc86) ·
 Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
 
-Thấy iBest Office hữu ích thì bấm **Mời cà phê** ở thanh bên trái trang chủ trong app để ủng hộ tác giả.
+Thấy iBest Office hữu ích thì bấm **Mời cà phê** ở thanh bên trái trong iBest Office để ủng hộ tác giả.
 
 ---
 
