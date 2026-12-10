@@ -1,16 +1,16 @@
 # iBest Office
 
-> 📢 **Thông báo 10/12/2026 — đã có bản 1.7.7**: mục mới **Thiệp mời** — 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng cho ngày lễ,
-> trường học, cơ quan; tự điền tên đơn vị, logo và tên từng khách mời; in nhiều tấm trên một tờ A4 hoặc tải ảnh gửi Zalo. Sửa lỗi
-> không tải được tệp giọng đọc `.wav` và gói ảnh `.zip`.
+> 📢 **Thông báo 10/12/2026 — đã có bản 1.7.8**: **Thiệp mời** kéo thả như Canva — kéo chữ, logo, chữ ký, mã QR trên thiệp để dời
+> chỗ, kéo góc để phóng to, thu nhỏ; kéo ảnh logo thả lên thiệp là thành logo; kéo tệp Excel, `.csv` danh sách khách mời thả vào là
+> điền sẵn từng người.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.7 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.8 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.7.6; bản 1.7.7 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac (từ 1.7.4) tự báo
->   khi bản mới sẵn sàng.
+> - **Máy Mac:** nút tải Mac hiện cho bản 1.7.7 (đã có Thiệp mời); bản 1.7.8 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac
+>   (từ 1.7.4) tự báo khi bản mới sẵn sàng.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -33,8 +33,16 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.7** (10/12/2026; nút tải Mac hiện là bản 1.7.6, bản 1.7.7 cho Mac sắp có). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+**Bản hiện có:** **1.7.8** (10/12/2026; nút tải Mac hiện là bản 1.7.7, bản 1.7.8 cho Mac sắp có). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
 báo khi có bản mới.
+
+**Mới ở bản 1.7.8:**
+- ✋ **Thiệp mời kéo thả như Canva** — kéo chữ, logo, chữ ký, mã QR trên thiệp để dời chỗ; kéo góc khung chọn để phóng to, thu nhỏ;
+  đường gióng tự hít vào giữa thiệp; phím mũi tên nhích từng chút, **Ctrl+Z** hoàn tác, nút **Về bố cục mẫu** để xếp lại như cũ.
+  Vị trí lưu riêng từng khổ thiệp, in và xuất ảnh đúng như trên màn hình. Bấm đúp vào chữ để sửa.
+- 🖼️ Kéo **ảnh logo** thả lên thiệp là thành logo; kéo **tệp Excel** (`.xlsx`, `.xls`) hoặc `.csv` danh sách khách mời thả vào là
+  điền sẵn từng người — dòng tên danh sách, dòng tiêu đề tự bỏ qua.
+- 🛠️ Sửa: dán danh sách khách mời từ Excel bị sót người có ô danh xưng để trống.
 
 **Mới ở bản 1.7.7:**
 - 💌 **Thiệp mời** — mục mới ở thanh bên trái: 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng cho ngày lễ, trường học, cơ quan, cả
@@ -44,16 +52,6 @@ báo khi có bản mới.
   hoặc tải ảnh 300 dpi gửi Zalo.
 - 🛠️ Sửa: tải giọng đọc `.wav` ở AI giọng nói, tải gói ảnh `.zip` khi tách trang hay chuyển PDF thành ảnh bị báo «tên hoặc loại
   tệp không hợp lệ».
-
-**Mới ở bản 1.7.6:**
-- 🗂️ **Trang chủ mới dễ nhìn, dễ quản lý** — thanh bên trái chia nhóm Văn bản, Bảng tính, Trình chiếu, PDF, Văn bản hành chính,
-  AI giọng nói, kèm số tài liệu từng loại; mỗi loại có trang riêng gồm mẫu và danh sách tài liệu; «Tài liệu của tôi» lọc nhanh
-  theo loại; **Cài đặt** (ngôn ngữ, giao diện sáng / tối, mở tệp Office mặc định, bản sao lưu) gom về một chỗ.
-- 💾 **Nút «Lưu vào máy» luôn hiện** ở góc trên khi soạn: tài liệu chưa có tệp trên máy thì bấm là chọn thư mục và lưu thành tệp
-  Word, Excel, PowerPoint, PDF; đã có tệp thì bấm là lưu đè như Ctrl+S. Tài liệu chỉ nằm trong iBest Office được ghi rõ, có nút
-  **Lưu vào máy** ngay trên danh sách.
-- 🛠️ Lưu tệp không được thì hộp báo ghi rõ lỗi gì (tài liệu vẫn giữ nguyên trong iBest Office); lỗi được ghi vào **Cài đặt → Nhật
-  ký lỗi** để gửi tác giả sửa nhanh.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -212,11 +210,15 @@ lại nhanh.
    vị*, *Giấy mời hành chính*, *Thiệp chúc mừng*, hoặc gõ tên vào ô **Tìm mẫu thiệp…**.
 4. Sửa chữ ở cột bên trái, thiệp ở giữa đổi theo ngay. Chọn khổ ở hàng trên (**A5 ngang**, **A5 dọc**, **A4 dọc**, **Điện thoại
    9:16**…) và phong cách ở hàng **Đổi phong cách** phía dưới — nội dung giữ nguyên.
+5. Muốn đổi chỗ: nhấn giữ chữ, logo trên thiệp rồi kéo đi; kéo góc khung chọn để phóng to, thu nhỏ; bấm đúp vào chữ để sửa. Lỡ tay
+   thì bấm **Ctrl+Z**, hoặc bấm **Về bố cục mẫu** (góc trên bên phải) để xếp lại như cũ. Có sẵn ảnh logo trong máy thì kéo ảnh thả
+   lên thiệp là thành logo.
 
 ![Xưởng thiệp: sửa chữ bên trái, xem thiệp ở giữa, đổi khổ và phong cách](anh/thiep-xuong.jpg)
 
-5. Mời nhiều người: bấm **Khách mời**, dán danh sách từ Excel hoặc Word (mỗi dòng một người) — mỗi khách một tấm có tên riêng.
-6. Bấm **In / Lưu PDF** để in (2 tấm A5 trên một tờ A4, có dấu cắt) hoặc lưu PDF; bấm **Tải ảnh** để lưu ảnh 300 dpi gửi Zalo,
+6. Mời nhiều người: bấm **Khách mời**, dán danh sách từ Excel hoặc Word (mỗi dòng một người) — mỗi khách một tấm có tên riêng.
+   Có sẵn tệp Excel, `.csv` danh sách khách thì kéo tệp thả lên thiệp là xong.
+7. Bấm **In / Lưu PDF** để in (2 tấm A5 trên một tờ A4, có dấu cắt) hoặc lưu PDF; bấm **Tải ảnh** để lưu ảnh 300 dpi gửi Zalo,
    Facebook (nhiều khách thì tải một gói `.zip`, mỗi khách một ảnh).
 
 Thiệp đã làm tự lưu ở mục **Thiệp của bạn** trên trang Thiệp mời.
