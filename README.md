@@ -1,15 +1,15 @@
 # iBest Office
 
-> 📢 **Thông báo 10/12/2026 — đã có bản 1.7.8**: **Thiệp mời** kéo thả như Canva — kéo chữ, logo, chữ ký, mã QR trên thiệp để dời
-> chỗ, kéo góc để phóng to, thu nhỏ; kéo ảnh logo thả lên thiệp là thành logo; kéo tệp Excel, `.csv` danh sách khách mời thả vào là
-> điền sẵn từng người.
+> 📢 **Thông báo 10/12/2026 — đã có bản 1.7.9**: **iDoc bấm chuột phải được như Word** (cắt, chép, dán, chỉnh đoạn văn…),
+> **đủ phông chữ** trên máy cùng 8 phông đẹp đi kèm, thêm **chổi định dạng**, **đổi chữ hoa / thường** (Shift+F3), hộp **Đoạn văn…**,
+> chèn **ký hiệu đặc biệt**.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.8 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.7.9 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện cho bản 1.7.7 (đã có Thiệp mời); bản 1.7.8 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac
+> - **Máy Mac:** nút tải Mac hiện cho bản 1.7.7 (đã có Thiệp mời); bản 1.7.9 cho Mac sẽ có ở cùng nút tải — iBest Office trên Mac
 >   (từ 1.7.4) tự báo khi bản mới sẵn sàng.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -33,8 +33,21 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.7.8** (10/12/2026; nút tải Mac hiện là bản 1.7.7, bản 1.7.8 cho Mac sắp có). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
+**Bản hiện có:** **1.7.9** (10/12/2026; nút tải Mac hiện là bản 1.7.7, bản 1.7.9 cho Mac sắp có). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
 báo khi có bản mới.
+
+**Mới ở bản 1.7.9:**
+- 🖱️ **iDoc bấm chuột phải được như Word**: Cắt, Sao chép, Dán, *Dán chỉ chữ (bỏ định dạng)*, Đậm / Nghiêng / Gạch chân, Kiểu đoạn,
+  Căn lề, Giãn dòng, Danh sách, Đoạn văn…, Đổi chữ hoa / thường, mở / sửa / bỏ liên kết, Bình luận mới. Ô nhập chữ ở mọi nơi bấm chuột
+  phải cũng có Cắt, Sao chép, Dán.
+- 🔤 **Đủ phông chữ**: ô Phông chữ ở iDoc, iSlide và nay cả iSheet liệt kê mọi phông cài trên máy, mỗi tên hiện đúng kiểu chữ của nó;
+  có sẵn 8 phông đẹp đi kèm (Be Vietnam Pro, Tinos, Playfair Display, Cormorant Garamond, Oswald, Exo 2, Dancing Script, Great Vibes),
+  in và xuất PDF đúng phông.
+- 🖌️ **Công cụ như Word**: **Shift+F3** đổi chữ hoa / thường; **Ctrl+]** / **Ctrl+[** tăng, giảm cỡ chữ; **Chổi định dạng** chép
+  kiểu chữ sang chữ khác; hộp **Đoạn văn…** chỉnh thụt lề, thụt dòng đầu, treo, cách đoạn trước / sau; **Chèn → Ký hiệu đặc biệt**
+  (©, ™, →, ✓, ★…). Xem [mẹo dùng](#phím-tắt-và-mẹo).
+- 🛠️ Sửa: bôi đen chữ rồi bấm **Ctrl+K** thì liên kết bị chèn lên đầu văn bản thay vì gắn vào chữ đã chọn; iSlide mở được tệp
+  PowerPoint mẫu chưa có trang chiếu nào; tệp PowerPoint có nhóm hình kèm hiệu ứng không còn bị báo nhầm.
 
 **Mới ở bản 1.7.8:**
 - ✋ **Thiệp mời kéo thả như Canva** — kéo chữ, logo, chữ ký, mã QR trên thiệp để dời chỗ; kéo góc khung chọn để phóng to, thu nhỏ;
@@ -43,15 +56,6 @@ báo khi có bản mới.
 - 🖼️ Kéo **ảnh logo** thả lên thiệp là thành logo; kéo **tệp Excel** (`.xlsx`, `.xls`) hoặc `.csv` danh sách khách mời thả vào là
   điền sẵn từng người — dòng tên danh sách, dòng tiêu đề tự bỏ qua.
 - 🛠️ Sửa: dán danh sách khách mời từ Excel bị sót người có ô danh xưng để trống.
-
-**Mới ở bản 1.7.7:**
-- 💌 **Thiệp mời** — mục mới ở thanh bên trái: 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng cho ngày lễ, trường học, cơ quan, cả
-  giấy mời hành chính theo Nghị định 30; 12 phong cách, 6 khổ từ A5 đến ảnh đăng điện thoại. Tự điền tên đơn vị, logo, người ký,
-  tự tính số năm kỷ niệm, năm học, can chi. Xem [hướng dẫn](#7-thiệp-mời-giấy-mời).
-- 👥 Dán **danh sách khách mời** từ Excel, Word là mỗi khách một tấm có tên riêng; in 2 tấm A5 trên một tờ A4 có dấu cắt, lưu PDF,
-  hoặc tải ảnh 300 dpi gửi Zalo.
-- 🛠️ Sửa: tải giọng đọc `.wav` ở AI giọng nói, tải gói ảnh `.zip` khi tách trang hay chuyển PDF thành ảnh bị báo «tên hoặc loại
-  tệp không hợp lệ».
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -263,7 +267,8 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 
 Chia trang thật như Word, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang, trộn thư, bảng (tự lặp hàng
 tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi và bình luận có
-trả lời — giữ nguyên khi mở và lưu tệp `.docx`. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
+trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
+dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 
 ### iSheet — bảng tính như Excel
@@ -297,7 +302,7 @@ micro, đọc to văn bản bằng giọng AI tiếng Việt, xuất giọng đ�
 ### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
 
 Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
-**F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 469 tệp Word, Excel, PowerPoint thật: phông chữ,
+**F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 470 tệp Word, Excel, PowerPoint thật: phông chữ,
 giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gốc; gặp nội dung chưa giữ được thì báo trước khi lưu đè.
 
 ### An toàn dữ liệu
@@ -318,8 +323,17 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Ctrl+Z** | Hoàn tác |
 | **F5** | Trình chiếu (iSlide, iPDF) |
 | **Alt+=** | Gõ công thức toán iMath (iDoc) |
+| **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
+| **Ctrl+]** / **Ctrl+[** | Tăng / giảm cỡ chữ (iDoc) |
+| **Ctrl+Shift+V** | Dán chỉ chữ, bỏ định dạng |
 
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
+- **Chổi định dạng** (nút cây chổi cạnh nút tô màu chữ trong iDoc): đặt con trỏ vào chữ mẫu → bấm chổi → quét chuột lên chữ cần sửa.
+  Bấm **đúp** vào chổi để quét được nhiều chỗ, xong bấm **Esc**.
+- **Thụt dòng đầu, cách đoạn**: chuột phải vào đoạn → **Đoạn văn…** (hoặc Định dạng → Đoạn văn…). Văn bản hành chính thường dùng
+  dòng đầu thụt vào 1–1,27 cm, cách đoạn trước 6 pt.
+- 8 phông đi kèm iBest Office hiện và in đúng trên máy có iBest Office; gửi tệp Word cho máy không có các phông này thì máy đó hiện
+  phông thay thế — cần giữ nguyên kiểu chữ thì gửi kèm bản PDF.
 - Tài liệu tạo trong iBest Office, bản sao lưu 30 ngày và mô hình AI đã tải nằm ở `%APPDATA%\iBest Office` (Mac:
   `~/Library/Application Support/iBest Office`) — cập nhật hay gỡ cài đặt đều không mất.
 - Chuyển ghi âm thành văn bản có hai bản: *Nhẹ* chạy trên mọi máy; *Chính xác* nhận số và tên riêng tốt hơn nhưng cần card đồ hoạ.
