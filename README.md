@@ -1,17 +1,17 @@
 # iBest Office
 
-> 📢 **Thông báo 10/12/2026 — đã có bản 1.8**: **bảng trong iDoc như Word** — gộp ô, kẻ viền từng ô (nét đậm, nét đôi, nét đứt,
-> đổi màu), tô màu ô, kéo đường kẻ để đổi độ rộng cột, phím Tab đi giữa các ô. Mở tệp Word có bảng **giữ đúng đường kẻ** như Word;
-> mục lục bấm nhảy tới mục không còn mất khi lưu.
+> 📢 **Thông báo 11/12/2026 — đã có bản 1.8.1**: **chuyển ảnh chụp văn bản sang Word** tốt hơn hẳn — ảnh chụp bằng điện
+> thoại tự cắt theo tờ giấy, nắn phẳng, khử bóng, ra đúng một trang Word như bản giấy (tiêu ngữ hai cột, bảng, chữ ký), tự sửa dấu
+> tiếng Việt. **Đầu trang, chân trang như Word** (bấm đúp vào lề trang để sửa, số trang theo Nghị định 30). **Bảng tính phóng to,
+> thu nhỏ bằng Ctrl + lăn chuột** như Excel.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.0 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.1 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** bản 1.8 cho Mac đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office
->   hiện *«Có bản mới iBest Office 1.8.0»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3
->   trở về trước: tải ở nút tải Mac rồi kéo đè vào **Applications**.
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.8; bản 1.8.1 cho Mac sẽ có sau — khi có, máy Mac đã cài 1.7.4 trở lên tự báo ở phía
+>   dưới cửa sổ iBest Office.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -34,8 +34,21 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8** (10/12/2026; Windows và Mac). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật lên bản mới; bản Mac (từ 1.7.4) tự
-báo khi có bản mới.
+**Bản hiện có:** **1.8.1** (11/12/2026) cho Windows; máy Mac: bản 1.8. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.1:**
+- 📷 **Chuyển ảnh chụp văn bản sang Word** (Trang chủ → **Công cụ PDF** → **Nhận dạng chữ (OCR)** → chọn ảnh → **Chuyển**): ảnh chụp
+  bằng điện thoại tự **cắt theo mép tờ giấy, nắn phẳng, khử bóng, xoay thẳng dòng**; ảnh chụp dọc mà máy lưu nằm ngang không còn bị
+  xoay. Ra **đúng một trang A4** như bản giấy: tên cơ quan và quốc hiệu thành hai cột có nét gạch, bảng đủ hàng cột, khối *Nơi nhận*
+  và chữ ký như bản gốc, cỡ chữ và chữ đậm đúng từng dòng. **Tự sửa dấu tiếng Việt** ở các từ ghép hay gặp (*tô chức* → *tổ chức*).
+  Văn bản hành chính chụp bằng điện thoại đọc đúng khoảng 98–100% số từ — vẫn nên soát lại chính tả.
+- 📄 **Đầu trang, chân trang như Word** trong iDoc: **bấm đúp vào lề trên / lề dưới** của trang để sửa (chữ đậm, căn lề, logo, số
+  trang, tổng số trang), trang đầu khác, trang chẵn lẻ khác. **Chèn → Số trang**: giữa lề trên từ trang 2 (Nghị định 30), giữa chân
+  trang, góc phải, «Trang x / y». Tệp Word có đầu trang, chân trang mở ra vẽ đúng từng trang, lưu lại vẫn giữ nguyên.
+- 🔍 **Bảng tính phóng to, thu nhỏ như Excel**: giữ **Ctrl** rồi **lăn chuột** (bàn di chuột: chụm, xoè hai ngón), hoặc nút **−** / **+**
+  và thanh trượt ở góc dưới bên phải; bấm vào số **%** để chọn mức. Mỗi trang tính nhớ mức phóng riêng, lưu theo tệp Excel.
+- 🛠️ Sửa: thẻ *Biên bản họp từ ghi âm* chèn chữ ghi âm lên đầu văn bản thay vì vào dòng «……» của mục Nội dung.
 
 **Mới ở bản 1.8:**
 - 📋 **Bảng như Word trong iDoc** — bấm chuột phải vào ô bảng: **Gộp ô** / **Bỏ gộp ô** (kéo chuột chọn nhiều ô trước), **Viền ô**
@@ -46,19 +59,6 @@ báo khi có bản mới.
   kẻ đôi, không còn báo nhầm «chưa giữ được».
 - 🛠️ Sửa: hàng tiêu đề lặp lại của bảng Word không còn tự in đậm, căn giữa; **mục lục và liên kết nhảy tới mục** trong văn bản không
   còn mất khi lưu; khổ giấy lệch chút so với A4 giữ đúng như tệp gốc.
-
-**Mới ở bản 1.7.9:**
-- 🖱️ **iDoc bấm chuột phải được như Word**: Cắt, Sao chép, Dán, *Dán chỉ chữ (bỏ định dạng)*, Đậm / Nghiêng / Gạch chân, Kiểu đoạn,
-  Căn lề, Giãn dòng, Danh sách, Đoạn văn…, Đổi chữ hoa / thường, mở / sửa / bỏ liên kết, Bình luận mới. Ô nhập chữ ở mọi nơi bấm chuột
-  phải cũng có Cắt, Sao chép, Dán.
-- 🔤 **Đủ phông chữ**: ô Phông chữ ở iDoc, iSlide và nay cả iSheet liệt kê mọi phông cài trên máy, mỗi tên hiện đúng kiểu chữ của nó;
-  có sẵn 8 phông đẹp đi kèm (Be Vietnam Pro, Tinos, Playfair Display, Cormorant Garamond, Oswald, Exo 2, Dancing Script, Great Vibes),
-  in và xuất PDF đúng phông.
-- 🖌️ **Công cụ như Word**: **Shift+F3** đổi chữ hoa / thường; **Ctrl+]** / **Ctrl+[** tăng, giảm cỡ chữ; **Chổi định dạng** chép
-  kiểu chữ sang chữ khác; hộp **Đoạn văn…** chỉnh thụt lề, thụt dòng đầu, treo, cách đoạn trước / sau; **Chèn → Ký hiệu đặc biệt**
-  (©, ™, →, ✓, ★…). Xem [mẹo dùng](#phím-tắt-và-mẹo).
-- 🛠️ Sửa: bôi đen chữ rồi bấm **Ctrl+K** thì liên kết bị chèn lên đầu văn bản thay vì gắn vào chữ đã chọn; iSlide mở được tệp
-  PowerPoint mẫu chưa có trang chiếu nào; tệp PowerPoint có nhóm hình kèm hiệu ứng không còn bị báo nhầm.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -278,7 +278,7 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
 tổng hợp **PivotTable** kéo thả, lọc dữ liệu, định dạng có điều kiện, danh sách thả xuống, ẩn hàng / cột, tên vùng, biểu đồ, thiết
-lập in. Mượt với sổ tính hàng chục nghìn dòng.
+lập in, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
 
@@ -293,8 +293,8 @@ biến mất từng đối tượng, từng dòng, ghi chú; giữ logo trên tr
 
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
 PDF. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
-sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan — tất cả chạy ngay
-trên máy.
+sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
+Word như bản giấy) — tất cả chạy ngay trên máy.
 
 ### AI giọng nói chạy ngay trên máy
 
@@ -329,6 +329,7 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
 | **Ctrl+]** / **Ctrl+[** | Tăng / giảm cỡ chữ (iDoc) |
 | **Ctrl+Shift+V** | Dán chỉ chữ, bỏ định dạng |
+| **Ctrl + lăn chuột** | Phóng to / thu nhỏ (iSheet, iDoc, iPDF) |
 
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
 - **Chổi định dạng** (nút cây chổi cạnh nút tô màu chữ trong iDoc): đặt con trỏ vào chữ mẫu → bấm chổi → quét chuột lên chữ cần sửa.
@@ -336,6 +337,9 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 - **Bảng**: kéo chuột qua các ô để chọn (ô được chọn sáng lên) rồi bấm chuột phải → **Gộp ô**, **Viền ô**, **Tô màu ô…**. Kẻ viền:
   chọn nét trước (Nét đậm, Nét đôi, «Màu nét kẻ…»), rồi bấm kiểu viền. Rê chuột lên đường kẻ dọc đến khi con trỏ đổi hình thì kéo
   để đổi độ rộng cột. **Tab** / **Shift+Tab** đi tới / lùi giữa các ô.
+- **Đầu trang, chân trang**: bấm đúp vào lề trên (hoặc lề dưới) của trang để mở hộp sửa; đánh số trang nhanh ở **Chèn → Số trang**.
+- **Chuyển ảnh sang Word**: chụp thẳng, đủ cả tờ giấy, đủ sáng thì đọc đúng nhất; tờ giấy đặt trên mặt bàn màu tối hơn giấy để iBest
+  Office tự cắt đúng mép.
 - **Thụt dòng đầu, cách đoạn**: chuột phải vào đoạn → **Đoạn văn…** (hoặc Định dạng → Đoạn văn…). Văn bản hành chính thường dùng
   dòng đầu thụt vào 1–1,27 cm, cách đoạn trước 6 pt.
 - 8 phông đi kèm iBest Office hiện và in đúng trên máy có iBest Office; gửi tệp Word cho máy không có các phông này thì máy đó hiện
