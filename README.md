@@ -1,15 +1,15 @@
 # iBest Office
 
-> 📢 **Thông báo 11/12/2026 — đã có bản 1.8.2**: **xem nhiều trang như Word** — thu nhỏ là các trang xếp cạnh nhau thành hàng,
-> bấm vào trang để sửa đúng chỗ. **Điền biểu mẫu PDF** (gõ thẳng vào tờ khai, đơn PDF có ô trống), **nén PDF** để gửi Zalo, email,
-> **PDF tìm được chữ** cho bản scan. Bảng tính có **tổng phụ**, **nhóm hàng / cột** thu gọn được, **xoay chữ trong ô** như Excel.
+> 📢 **Thông báo 12/12/2026 — đã có bản 1.8.3**: **so sánh hai văn bản như Word** — chọn bản cũ và bản mới là thấy ngay chỗ
+> thêm, chỗ bỏ, chấp nhận hoặc từ chối từng chỗ. Bảng tính **gõ nhanh như Excel**: tự hoàn thành theo các mục đã có trong cột,
+> danh sách thả xuống tự lọc theo chữ đang gõ, **Alt+↓** chọn từ các mục đã có.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.2 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.3 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.8; bản 1.8.2 cho Mac sẽ có sau — khi có, máy Mac đã cài 1.7.4 trở lên tự báo ở phía
+> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.8; bản 1.8.3 cho Mac sẽ có sau — khi có, máy Mac đã cài 1.7.4 trở lên tự báo ở phía
 >   dưới cửa sổ iBest Office.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -33,8 +33,18 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.2** (11/12/2026) cho Windows; máy Mac: bản 1.8. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.3** (12/12/2026) cho Windows; máy Mac: bản 1.8. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.3:**
+- 🔀 **So sánh hai văn bản như Word** trong iDoc: mở bản đã sửa → **Xem lại → So sánh hai văn bản…** → ở dòng *Bản gốc* bấm
+  **Chọn tệp…** chọn bản cũ (Word, .doc, .txt…) → **So sánh**. Ra một văn bản mới với mọi chỗ khác nhau được đánh dấu: chữ thêm vào
+  gạch dưới, chữ bỏ đi gạch ngang, đoạn văn và hàng bảng thêm / bỏ nguyên cả cái. Ngăn **Xem lại** liệt kê từng chỗ — bấm ✓ để nhận,
+  ✕ để bỏ, hoặc chấp nhận tất cả. Lưu ra Word vẫn giữ đủ các dấu sửa.
+- ⌨️ **Gõ nhanh trong bảng tính như Excel**: gõ vài chữ đầu mà khớp một mục đã có trong cột thì phần còn lại **hiện mờ**, bấm
+  **Enter** là nhận (gõ Telex bằng Unikey vẫn bình thường). Ô có **danh sách thả xuống** tự lọc theo chữ đang gõ, gõ không dấu vẫn
+  ra (gõ «huy bo» là được «Huỷ bỏ»). **Alt+↓** ở ô thường (hoặc chuột phải → **Chọn từ danh sách thả xuống**) hiện các mục đã có
+  trong cột để chọn, khỏi gõ lại.
 
 **Mới ở bản 1.8.2:**
 - 📑 **Xem nhiều trang như Word** trong iDoc: bấm nút **Nhiều trang** ở góc dưới bên phải (hoặc **Xem → Nhiều trang**) — các trang
@@ -52,19 +62,6 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
   kèm tổng cộng; **Dữ liệu → Nhóm hàng / cột** với nút **−** / **+** và nút cấp **1 2 3** để thu gọn, mở ra; **Hướng chữ** xoay chữ
   trong ô (chéo, dọc, góc tự chọn); bấm chuột phải vào tên trang tính để **ẩn / hiện trang**. Lưu và mở tệp Excel giữ nguyên.
 - 🛠️ Sửa: mở tệp Excel có lọc dữ liệu, các hàng đã ẩn tay trong vùng lọc không còn bị hiện ra.
-
-**Mới ở bản 1.8.1:**
-- 📷 **Chuyển ảnh chụp văn bản sang Word** (Trang chủ → **Công cụ PDF** → **Nhận dạng chữ (OCR)** → chọn ảnh → **Chuyển**): ảnh chụp
-  bằng điện thoại tự **cắt theo mép tờ giấy, nắn phẳng, khử bóng, xoay thẳng dòng**; ảnh chụp dọc mà máy lưu nằm ngang không còn bị
-  xoay. Ra **đúng một trang A4** như bản giấy: tên cơ quan và quốc hiệu thành hai cột có nét gạch, bảng đủ hàng cột, khối *Nơi nhận*
-  và chữ ký như bản gốc, cỡ chữ và chữ đậm đúng từng dòng. **Tự sửa dấu tiếng Việt** ở các từ ghép hay gặp (*tô chức* → *tổ chức*).
-  Văn bản hành chính chụp bằng điện thoại đọc đúng khoảng 98–100% số từ — vẫn nên soát lại chính tả.
-- 📄 **Đầu trang, chân trang như Word** trong iDoc: **bấm đúp vào lề trên / lề dưới** của trang để sửa (chữ đậm, căn lề, logo, số
-  trang, tổng số trang), trang đầu khác, trang chẵn lẻ khác. **Chèn → Số trang**: giữa lề trên từ trang 2 (Nghị định 30), giữa chân
-  trang, góc phải, «Trang x / y». Tệp Word có đầu trang, chân trang mở ra vẽ đúng từng trang, lưu lại vẫn giữ nguyên.
-- 🔍 **Bảng tính phóng to, thu nhỏ như Excel**: giữ **Ctrl** rồi **lăn chuột** (bàn di chuột: chụm, xoè hai ngón), hoặc nút **−** / **+**
-  và thanh trượt ở góc dưới bên phải; bấm vào số **%** để chọn mức. Mỗi trang tính nhớ mức phóng riêng, lưu theo tệp Excel.
-- 🛠️ Sửa: thẻ *Biên bản họp từ ghi âm* chèn chữ ghi âm lên đầu văn bản thay vì vào dòng «……» của mục Nội dung.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -275,7 +272,7 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 ### iDoc — soạn văn bản như Word
 
 Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang, trộn thư, bảng (tự lặp hàng
-tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi và bình luận có
+tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
 trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
 dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
@@ -283,7 +280,7 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 ### iSheet — bảng tính như Excel
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
-tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu, định dạng có điều kiện, danh sách thả xuống, ẩn hàng / cột, tên vùng, biểu đồ, thiết
+tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
 lập in, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
@@ -336,6 +333,7 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Ctrl+]** / **Ctrl+[** | Tăng / giảm cỡ chữ (iDoc) |
 | **Ctrl+Shift+V** | Dán chỉ chữ, bỏ định dạng |
 | **Ctrl + lăn chuột** | Phóng to / thu nhỏ (iSheet, iDoc, iPDF) |
+| **Alt+↓** | Chọn từ các mục đã có trong cột, hoặc mở danh sách thả xuống (iSheet) |
 
 - Mỗi tài liệu một cửa sổ; đóng khi chưa lưu thì được hỏi lại.
 - **Chổi định dạng** (nút cây chổi cạnh nút tô màu chữ trong iDoc): đặt con trỏ vào chữ mẫu → bấm chổi → quét chuột lên chữ cần sửa.
@@ -343,6 +341,9 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 - **Bảng**: kéo chuột qua các ô để chọn (ô được chọn sáng lên) rồi bấm chuột phải → **Gộp ô**, **Viền ô**, **Tô màu ô…**. Kẻ viền:
   chọn nét trước (Nét đậm, Nét đôi, «Màu nét kẻ…»), rồi bấm kiểu viền. Rê chuột lên đường kẻ dọc đến khi con trỏ đổi hình thì kéo
   để đổi độ rộng cột. **Tab** / **Shift+Tab** đi tới / lùi giữa các ô.
+- **So sánh hai văn bản** (iDoc): mở bản mới → **Xem lại → So sánh hai văn bản…** → chọn bản cũ ở dòng *Bản gốc* → **So sánh**.
+  Bấm từng mục trong ngăn Xem lại để tới chỗ sửa. Chọn nhầm chiều thì bấm **⇅ Đổi chỗ hai bản**.
+- **Gõ nhanh** (iSheet): thấy chữ mờ hiện sau chỗ đang gõ thì bấm **Enter** để nhận, **Delete** để bỏ.
 - **Xem nhiều trang** (iDoc): nút **Nhiều trang** ở góc dưới bên phải, hoặc kéo thanh trượt xuống dưới 50% — các trang xếp cạnh
   nhau; bấm vào trang để sửa đúng chỗ đó, **Esc** để về một trang.
 - **Điền biểu mẫu PDF**: bấm vào ô để gõ, **Tab** sang ô kế tiếp; xong bấm **Lưu**. Gửi đi mà không muốn người nhận sửa thì
