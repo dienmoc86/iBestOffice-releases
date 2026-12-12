@@ -9,6 +9,7 @@
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
+> - **Mới: có bản cho máy Mac chip Intel** — tải ở mục **Tải về** bên dưới, chọn đúng dòng **Mac chip Intel**.
 > - **Máy Mac:** bản 1.8.3 cho Mac đã có ở nút tải Mac — phím tắt nay ghi và bấm bằng **⌘** như ứng dụng Mac (⌘S, ⌘Z, ⇧⌘V…).
 >   Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.3»* — bấm
 >   **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3 trở về trước: tải ở nút tải Mac rồi kéo đè
@@ -32,6 +33,10 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 130 MB |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 140 MB |
+| 🍎 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac Intel**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac-Intel.dmg) · iBestOffice-Mac-Intel.dmg · khoảng 150 MB |
+
+**Máy Mac của bạn dùng chip gì?** Bấm biểu tượng quả táo (góc trên bên trái màn hình) → **Giới thiệu về máy Mac này**: dòng **Chip** ghi *Apple M…* là chip
+Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -67,8 +72,7 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac chip Apple (M1 trở lên) chạy macOS 12 trở lên — máy Mac chip Intel
-chưa dùng được; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
+**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
 AI ~80 MB; Giọng của tôi ~330 MB.
 
@@ -84,7 +88,7 @@ Cài iBest Office **không giành quyền mở tệp** của Microsoft Office: b
 
 ### Cài đặt trên Mac
 
-1. Mở file `iBestOffice-Mac.dmg` vừa tải, kéo biểu tượng **iBest Office** vào thư mục **Applications**.
+1. Mở file vừa tải (`iBestOffice-Mac.dmg`, máy chip Intel là `iBestOffice-Mac-Intel.dmg`), kéo biểu tượng **iBest Office** vào thư mục **Applications**.
 2. Mở **iBest Office** trong Launchpad hoặc thư mục Applications. Lần đầu, macOS báo *không mở được vì Apple không thể kiểm tra…*:
    bấm **Xong**, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng, bấm **Vẫn mở** rồi nhập mật khẩu máy. Chỉ
    cần làm một lần. Nếu macOS báo ứng dụng *bị hỏng*: mở **Terminal**, chạy
@@ -124,8 +128,8 @@ cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích ho�
 **Mac** — từ bản 1.7.4, iBest Office tự kiểm bản mới vài tiếng một lần (khi có mạng):
 
 1. Phía dưới cửa sổ hiện *«Có bản mới iBest Office …»*. Bấm **Có gì mới** để xem bản mới sửa những gì.
-2. Bấm **Tải về**: trình duyệt tải `iBestOffice-Mac.dmg` về thư mục Tải về.
-3. Tải xong: thoát iBest Office (**Cmd+Q**), mở tệp `iBestOffice-Mac.dmg` rồi kéo **iBest Office** đè vào **Applications** (chọn
+2. Bấm **Tải về**: trình duyệt tải `iBestOffice-Mac.dmg` (máy chip Intel: `iBestOffice-Mac-Intel.dmg`) về thư mục Tải về.
+3. Tải xong: thoát iBest Office (**Cmd+Q**), mở tệp vừa tải rồi kéo **iBest Office** đè vào **Applications** (chọn
    **Thay thế**).
 
 Bản 1.7.3 trở về trước không tự báo: tải `iBestOffice-Mac.dmg` mới ở mục Tải về rồi kéo đè vào **Applications** như trên (một lần,
