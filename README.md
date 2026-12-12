@@ -9,8 +9,10 @@
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac:** nút tải Mac hiện vẫn cho bản 1.8; bản 1.8.3 cho Mac sẽ có sau — khi có, máy Mac đã cài 1.7.4 trở lên tự báo ở phía
->   dưới cửa sổ iBest Office.
+> - **Máy Mac:** bản 1.8.3 cho Mac đã có ở nút tải Mac — phím tắt nay ghi và bấm bằng **⌘** như ứng dụng Mac (⌘S, ⌘Z, ⇧⌘V…).
+>   Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.3»* — bấm
+>   **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3 trở về trước: tải ở nút tải Mac rồi kéo đè
+>   vào **Applications**.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -33,7 +35,7 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.3** (12/12/2026) cho Windows; máy Mac: bản 1.8. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.3** (12/12/2026; Windows và Mac). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 1.8.3:**
