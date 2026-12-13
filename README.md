@@ -1,19 +1,16 @@
 # iBest Office
 
-> 📢 **Thông báo 12/12/2026 — đã có bản 1.8.3**: **so sánh hai văn bản như Word** — chọn bản cũ và bản mới là thấy ngay chỗ
-> thêm, chỗ bỏ, chấp nhận hoặc từ chối từng chỗ. Bảng tính **gõ nhanh như Excel**: tự hoàn thành theo các mục đã có trong cột,
-> danh sách thả xuống tự lọc theo chữ đang gõ, **Alt+↓** chọn từ các mục đã có.
+> 📢 **Thông báo 14/12/2026 — đã có bản 1.8.4**: **sửa lỗi PDF sang Word ra ô vuông, ký tự lạ**; mở được tệp PowerPoint
+> đời cũ **.ppt**, tệp **.doc** mở đầy đủ hơn; tệp gõ bằng **.VnTime, VNI** chuyển sang Unicode bằng một cái bấm; điền **mẫu đơn Word** có sẵn ô nhập; **biểu đồ như
+> Office** trong cả văn bản, trang chiếu, bảng tính; văn bản **ngắt trang giống Word hơn hẳn**.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.3 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.4 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Mới: có bản cho máy Mac chip Intel** — tải ở mục **Tải về** bên dưới, chọn đúng dòng **Mac chip Intel**.
-> - **Máy Mac:** bản 1.8.3 cho Mac đã có ở nút tải Mac — phím tắt nay ghi và bấm bằng **⌘** như ứng dụng Mac (⌘S, ⌘Z, ⇧⌘V…).
->   Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.3»* — bấm
->   **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**. Bản 1.7.3 trở về trước: tải ở nút tải Mac rồi kéo đè
->   vào **Applications**.
+> - **Máy Mac (chip Apple và chip Intel):** nút tải Mac hiện cho bản 1.8.3; bản 1.8.4 cho Mac sẽ có sau. Máy đã cài 1.7.4 trở lên thì
+>   iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -40,8 +37,38 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.3** (12/12/2026; Windows và Mac). Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.4** cho Windows (14/12/2026), **1.8.3** cho Mac. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.4:**
+- 📕 **Sửa lỗi PDF sang Word ra ô vuông, ký tự lạ**: gặp ở tệp PDF có phông thiếu bảng mã; nay ra đúng tiếng Việt. Tìm chữ, chép
+  chữ trong PDF cũng đúng.
+- 📂 **Mở tệp PowerPoint đời cũ .ppt** (PowerPoint 97–2003): **Mở tệp…** → chọn tệp, khi lưu thành .pptx. Tệp Word đời cũ **.doc** nay mở đầy đủ
+  hơn nhiều: kiểu chữ, bảng, danh sách, ảnh, đầu / chân trang, chú thích.
+- 🔤 **Chuyển phông cũ sang Unicode**: mở tệp Word, Excel, PowerPoint gõ bằng .VnTime (TCVN3) hay VNI-Times thì hiện thanh hỏi → bấm **Chuyển
+  sang Unicode**. Muốn làm lúc khác: **Định dạng → Chuyển phông cũ (.VnTime, VNI) sang Unicode**; bôi đen trước thì chỉ đổi phần bôi đen.
+- 📝 **Điền mẫu đơn Word**: ô nhập chữ, ô chọn trong danh sách, ô chọn ngày, ô đánh dấu bấm vào là điền, **Tab** sang ô kế. Tự làm mẫu:
+  **Chèn → Ô điền biểu mẫu**.
+- 📊 **Biểu đồ như Office** trong cả ba phần mềm:
+  - **iDoc, iSlide**: **Chèn → Biểu đồ…** → chọn kiểu → gõ số liệu vào bảng (hoặc chép bảng từ iSheet, Excel rồi **Ctrl+V**) →
+    **Chèn biểu đồ**. Bấm đúp vào biểu đồ để sửa lại.
+  - **iSheet**: bôi đen vùng số liệu kèm hàng tiêu đề → bấm nút **Biểu đồ** trên thanh công cụ → chọn kiểu. Số trong ô đổi là
+    hình đổi theo.
+  - Có cột, thanh ngang, đường, miền, tròn, vành khuyên, phân tán, mạng nhện; loại **chồng**; loại **cột và đường có trục phụ**.
+    Chỉnh được nhãn số liệu, màu từng chuỗi, tên trục, chú giải.
+  - Chép biểu đồ từ iSheet dán sang iDoc, iSlide vẫn sửa được số liệu. Lưu ra Word, PowerPoint, Excel là biểu đồ thật của Office.
+- 📄 **Ngắt trang giống Word hơn hẳn**: đoạn dài được tách theo dòng ở cuối trang, bảng dài sang trang đúng chỗ, bản in và PDF ngắt
+  trang đúng như trên màn hình. Thêm **Định dạng → Đoạn văn…** chỉnh thụt lề, giãn dòng, giữ các dòng đi cùng nhau.
+- 📏 **Thước kẻ như Word**: **Xem → Thước kẻ**. Kéo các nút trên thước để thụt lề; bấm lên thước để đặt điểm dừng **Tab**; bấm đúp để
+  mở hộp **Tab** có dấu chấm dẫn «……» — tiện làm dòng điền «Họ tên: ……».
+- ⚡ **Điền nhanh Ctrl+E như Excel**: gõ mẫu một hai ô, ví dụ «An» cạnh «Nguyễn Văn An», rồi bấm **Ctrl+E** — cả cột tự điền theo mẫu.
+  Dùng để tách họ tên, ghép email, lấy mã số.
+- 📗 **iSheet**: Bảng **Ctrl+T** (kiểu, hàng tổng, lọc riêng), kiểu ô, hình vẽ và hộp chữ, bảo vệ trang tính có mật khẩu, sửa nhiều trang cùng
+  lúc, mũi tên soi công thức, Tìm mục tiêu, dán từ Excel và Google Trang tính giữ định dạng.
+- 📘 **iDoc**: hình vẽ và hộp chữ đặt tự do, chia cột, nhiều phần khổ giấy khác nhau, đầu / chân trang sửa ngay trên giấy, kiểu đoạn, mục lục
+  và tham chiếu chéo.
+- 📙 **iSlide**: bố cục, chủ đề, kiểu bảng, đường nối, bóng đổ và phản chiếu, khổ trang 4:3, chia phần, chổi định dạng.
+- 🛠️ Sửa: trong bảng tính, bấm chuột phải vào biểu đồ rồi bấm Ctrl+Z không còn làm trống ô đang chọn.
 
 **Mới ở bản 1.8.3:**
 - 🔀 **So sánh hai văn bản như Word** trong iDoc: mở bản đã sửa → **Xem lại → So sánh hai văn bản…** → ở dòng *Bản gốc* bấm
@@ -52,23 +79,6 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
   **Enter** là nhận (gõ Telex bằng Unikey vẫn bình thường). Ô có **danh sách thả xuống** tự lọc theo chữ đang gõ, gõ không dấu vẫn
   ra (gõ «huy bo» là được «Huỷ bỏ»). **Alt+↓** ở ô thường (hoặc chuột phải → **Chọn từ danh sách thả xuống**) hiện các mục đã có
   trong cột để chọn, khỏi gõ lại.
-
-**Mới ở bản 1.8.2:**
-- 📑 **Xem nhiều trang như Word** trong iDoc: bấm nút **Nhiều trang** ở góc dưới bên phải (hoặc **Xem → Nhiều trang**) — các trang
-  thu nhỏ xếp cạnh nhau thành hàng, tự xuống hàng theo bề rộng cửa sổ. Kéo **thanh trượt** (10–200%) hoặc giữ **Ctrl** rồi **lăn
-  chuột** để thấy nhiều trang hơn. **Bấm vào chỗ nào trên trang** là về soạn đúng chỗ đó; **Esc** để về như cũ. Có thêm **Một
-  trang** (thấy trọn trang) và **Vừa bề rộng trang**.
-- 📝 **Điền biểu mẫu PDF** (Trang chủ → **Công cụ PDF** → **Điền biểu mẫu PDF**): mở tờ khai, đơn PDF có ô trống rồi gõ thẳng vào ô
-  (tiếng Việt đủ dấu), **Tab** sang ô kế tiếp, đánh dấu ô chọn, chọn trong danh sách; bấm **Lưu** là chữ ghi vào tệp, mở bằng phần
-  mềm PDF khác vẫn thấy. **Công cụ → Khoá biểu mẫu** để người nhận không sửa được nữa.
-- 🗜️ **Nén PDF** (Trang chủ → **Công cụ PDF** → **Nén PDF**): giảm dung lượng để gửi Zalo, email, nộp hồ sơ trực tuyến — chọn mức
-  **Nhẹ / Vừa / Mạnh**, trang trông như cũ.
-- 🔎 **PDF tìm được chữ** (Trang chủ → **Công cụ PDF** → **PDF tìm được chữ**): PDF scan, ảnh chụp văn bản thành PDF tìm được chữ
-  tiếng Việt (**Ctrl+F**), bôi đen chép được chữ, trang vẫn y như bản gốc.
-- 📊 **Bảng tính như Excel**: **Dữ liệu → Tổng phụ…** tự chèn hàng tổng theo từng nhóm (Tổng, Đếm, Trung bình, Lớn nhất, Nhỏ nhất)
-  kèm tổng cộng; **Dữ liệu → Nhóm hàng / cột** với nút **−** / **+** và nút cấp **1 2 3** để thu gọn, mở ra; **Hướng chữ** xoay chữ
-  trong ô (chéo, dọc, góc tự chọn); bấm chuột phải vào tên trang tính để **ẩn / hiện trang**. Lưu và mở tệp Excel giữ nguyên.
-- 🛠️ Sửa: mở tệp Excel có lọc dữ liệu, các hàng đã ẩn tay trong vùng lọc không còn bị hiện ra.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
@@ -177,7 +187,7 @@ Chọn một trong ba cách:
 - Trong iBest Office bấm **Mở tệp** (góc trên bên phải) → chọn tệp → **Mở**.
 - **Kéo thả** tệp vào cửa sổ iBest Office.
 
-Mở được `.docx` `.xlsx` `.pptx` `.pdf` `.csv`, cả `.doc` `.xls` đời cũ. Mở xong, tệp nằm sẵn trong **Tài liệu của tôi** để lần sau mở
+Mở được `.docx` `.xlsx` `.pptx` `.pdf` `.csv`, cả `.doc` `.xls` `.ppt` đời cũ. Mở xong, tệp nằm sẵn trong **Tài liệu của tôi** để lần sau mở
 lại nhanh.
 
 ### 4. Lưu tài liệu vào máy
@@ -313,7 +323,7 @@ micro, đọc to văn bản bằng giọng AI tiếng Việt, xuất giọng đ�
 
 ### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
 
-Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
+Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` `.ppt` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
 **F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 470 tệp Word, Excel, PowerPoint thật: phông chữ,
 giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gốc; gặp nội dung chưa giữ được thì báo trước khi lưu đè.
 
