@@ -1,18 +1,16 @@
 # iBest Office
 
-> 📢 **Thông báo 15/12/2026 — đã có bản 1.8.6**: **văn bản thành giọng nói 31 thứ tiếng** (10 giọng AI, lưu tệp âm thanh kèm
-> phụ đề), **ghi âm bằng micro** rồi chuyển thành chữ, **chuột phải vào tệp Word, Excel, PowerPoint → Chuyển sang PDF**; iSlide có
-> **hiệu ứng như PowerPoint**, **video và âm thanh**, **bình luận trên trang chiếu**.
+> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.7**: **tách người nói** khi chuyển ghi âm cuộc họp thành văn bản («Người nói 1»,
+> «Người nói 2»… rồi đổi thành tên thật), trang **văn bản thành giọng nói làm mới** — menu chọn giọng có tên, lời tả, nghe thử từng giọng —
+> và đọc **bằng chính giọng của bạn** ngay trên trang đó.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.6 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.7 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
->   Tài liệu và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai cỡ chữ, sai
->   phông ở một số tệp Word của bản 1.8.4).
+>   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
+>   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.8.6 đã có ở nút tải Mac (riêng mục chuột phải chuyển sang PDF chỉ có trên Windows). Máy
->   đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.6»* — bấm **Tải về**, thoát
->   iBest Office rồi kéo bản mới đè vào **Applications**.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.8.6; bản 1.8.7 sẽ có sau, iBest Office trên Mac tự báo khi có.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -40,8 +38,19 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.6** (15/12/2026) cho Windows và Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows; **1.8.6** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.7:**
+- 👥 **Tách người nói** khi chuyển ghi âm thành văn bản: chọn tệp ghi âm cuộc họp, phỏng vấn → ở ô **Tách người nói** chọn **Tự nhận số
+  người** (hoặc đúng số người) → **Bắt đầu**. Mỗi lượt nói thành một đoạn «Người nói 1:», «Người nói 2:»…; xong bấm **Đặt tên người
+  nói…** để nghe thử từng người rồi gõ tên thật — đổi cho cả bài một lần, **Ctrl+Z** hoàn tác được. Lần đầu tải thêm khoảng 28 MB.
+- 🎚️ **Văn bản thành giọng nói làm mới, như phòng thu giọng**: 10 giọng AI có tên và lời tả — **Lan, Mai, Vy, Hà, Thu** (nữ), **Minh,
+  Hùng, Khoa, Bảo, Sơn** (nam), ví dụ Thu «giọng trầm ấm, hợp sách nói, bài giảng». Bấm vào ô giọng để mở menu: tìm giọng (gõ không dấu
+  cũng được), lọc **Nữ** / **Nam**, bấm ▶ để nghe thử từng giọng. Tốc độ chỉnh bằng thanh trượt; **Đọc**, **Dừng**, **Lưu tệp âm
+  thanh…** nằm ngay dưới chữ.
+- 🎤 **Đọc bằng chính giọng của bạn ngay trên trang đó**: cột bên phải → **Tạo giọng của tôi…** → đọc to khoảng 10 giây là có giọng.
+  Nghe thử, đổi tên, xoá giọng ngay tại chỗ; **Lưu tệp âm thanh…** bằng giọng của bạn (tiếng Việt), kèm phụ đề được.
 
 **Mới ở bản 1.8.6:**
 - 🗣️ **Văn bản thành giọng nói — 31 thứ tiếng, 10 giọng AI**: thanh bên trái → **AI giọng nói** → **Văn bản thành giọng nói** → gõ, dán
@@ -83,41 +92,11 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
   → **Bảng so sánh…** để xem kết quả cạnh nhau.
 - 🔢 Danh sách nhiều cấp trong iDoc đánh số giống Word hơn ở chỗ nhảy cấp.
 
-**Mới ở bản 1.8.4:**
-- 📕 **Sửa lỗi PDF sang Word ra ô vuông, ký tự lạ**: gặp ở tệp PDF có phông thiếu bảng mã; nay ra đúng tiếng Việt. Tìm chữ, chép
-  chữ trong PDF cũng đúng.
-- 📂 **Mở tệp PowerPoint đời cũ .ppt** (PowerPoint 97–2003): **Mở tệp…** → chọn tệp, khi lưu thành .pptx. Tệp Word đời cũ **.doc** nay mở đầy đủ
-  hơn nhiều: kiểu chữ, bảng, danh sách, ảnh, đầu / chân trang, chú thích.
-- 🔤 **Chuyển phông cũ sang Unicode**: mở tệp Word, Excel, PowerPoint gõ bằng .VnTime (TCVN3) hay VNI-Times thì hiện thanh hỏi → bấm **Chuyển
-  sang Unicode**. Muốn làm lúc khác: **Định dạng → Chuyển phông cũ (.VnTime, VNI) sang Unicode**; bôi đen trước thì chỉ đổi phần bôi đen.
-- 📝 **Điền mẫu đơn Word**: ô nhập chữ, ô chọn trong danh sách, ô chọn ngày, ô đánh dấu bấm vào là điền, **Tab** sang ô kế. Tự làm mẫu:
-  **Chèn → Ô điền biểu mẫu**.
-- 📊 **Biểu đồ như Office** trong cả ba phần mềm:
-  - **iDoc, iSlide**: **Chèn → Biểu đồ…** → chọn kiểu → gõ số liệu vào bảng (hoặc chép bảng từ iSheet, Excel rồi **Ctrl+V**) →
-    **Chèn biểu đồ**. Bấm đúp vào biểu đồ để sửa lại.
-  - **iSheet**: bôi đen vùng số liệu kèm hàng tiêu đề → bấm nút **Biểu đồ** trên thanh công cụ → chọn kiểu. Số trong ô đổi là
-    hình đổi theo.
-  - Có cột, thanh ngang, đường, miền, tròn, vành khuyên, phân tán, mạng nhện; loại **chồng**; loại **cột và đường có trục phụ**.
-    Chỉnh được nhãn số liệu, màu từng chuỗi, tên trục, chú giải.
-  - Chép biểu đồ từ iSheet dán sang iDoc, iSlide vẫn sửa được số liệu. Lưu ra Word, PowerPoint, Excel là biểu đồ thật của Office.
-- 📄 **Ngắt trang giống Word hơn hẳn**: đoạn dài được tách theo dòng ở cuối trang, bảng dài sang trang đúng chỗ, bản in và PDF ngắt
-  trang đúng như trên màn hình. Thêm **Định dạng → Đoạn văn…** chỉnh thụt lề, giãn dòng, giữ các dòng đi cùng nhau.
-- 📏 **Thước kẻ như Word**: **Xem → Thước kẻ**. Kéo các nút trên thước để thụt lề; bấm lên thước để đặt điểm dừng **Tab**; bấm đúp để
-  mở hộp **Tab** có dấu chấm dẫn «……» — tiện làm dòng điền «Họ tên: ……».
-- ⚡ **Điền nhanh Ctrl+E như Excel**: gõ mẫu một hai ô, ví dụ «An» cạnh «Nguyễn Văn An», rồi bấm **Ctrl+E** — cả cột tự điền theo mẫu.
-  Dùng để tách họ tên, ghép email, lấy mã số.
-- 📗 **iSheet**: Bảng **Ctrl+T** (kiểu, hàng tổng, lọc riêng), kiểu ô, hình vẽ và hộp chữ, bảo vệ trang tính có mật khẩu, sửa nhiều trang cùng
-  lúc, mũi tên soi công thức, Tìm mục tiêu, dán từ Excel và Google Trang tính giữ định dạng.
-- 📘 **iDoc**: hình vẽ và hộp chữ đặt tự do, chia cột, nhiều phần khổ giấy khác nhau, đầu / chân trang sửa ngay trên giấy, kiểu đoạn, mục lục
-  và tham chiếu chéo.
-- 📙 **iSlide**: bố cục, chủ đề, kiểu bảng, đường nối, bóng đổ và phản chiếu, khổ trang 4:3, chia phần, chổi định dạng.
-- 🛠️ Sửa: trong bảng tính, bấm chuột phải vào biểu đồ rồi bấm Ctrl+Z không còn làm trống ô đang chọn.
-
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
 **Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
-AI ~80 MB; văn bản thành giọng nói 31 thứ tiếng ~400 MB; Giọng của tôi ~330 MB.
+AI ~80 MB; văn bản thành giọng nói 31 thứ tiếng ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB.
 
 ### Cài đặt trên Windows
 
@@ -288,11 +267,16 @@ Thiệp đã làm tự lưu ở mục **Thiệp của bạn** trên trang Thiệ
 
 - **Ghi âm thành văn bản:** bấm **AI giọng nói** → **Chọn tệp ghi âm…** (mp3, m4a, wav, mp4…), hoặc kéo thả tệp ghi âm vào cửa sổ.
   Chữ chạy vào văn bản kèm mốc thời gian — bấm mốc để nghe lại đúng đoạn đó. Lần dùng đầu cần mạng để tải mô hình AI.
+  Ghi âm cuộc họp có nhiều người: ở ô **Tách người nói** chọn **Tự nhận số người**; xong bấm **Đặt tên người nói…** để thay «Người nói 1»,
+  «Người nói 2»… bằng tên thật.
 - **Ghi âm bằng micro:** bấm **AI giọng nói** → **Ghi âm bằng micro** → nói (có **Tạm dừng** / **Ghi tiếp**) → **Dừng ghi** → **Bắt đầu**.
   Muốn giữ bản ghi thì bấm **Lưu…** (tệp .m4a). Lần đầu máy hỏi quyền dùng micro: bấm **Cho phép**.
-- **Văn bản thành giọng nói:** bấm **AI giọng nói** → **Văn bản thành giọng nói** → gõ, dán chữ hoặc **Mở tệp chữ…** → chọn thứ tiếng
-  (để **Tự nhận biết từng câu** cũng được), chọn giọng → **Đọc**. Bấm vào câu nào thì đọc từ câu đó. **Lưu tệp âm thanh…** ra tệp .wav,
-  đánh dấu **Kèm phụ đề .srt** để có thêm tệp phụ đề.
+- **Văn bản thành giọng nói:** bấm **AI giọng nói** → **Văn bản thành giọng nói** → gõ, dán chữ hoặc **Mở tệp chữ…** → ở cột bên phải
+  bấm vào ô **Giọng đọc** để mở menu giọng (bấm ▶ nghe thử, gõ để tìm, lọc Nữ / Nam), chọn thứ tiếng (để **Tự nhận biết từng câu** cũng
+  được) → **Đọc**. Bấm vào câu nào thì đọc từ câu đó. **Lưu tệp âm thanh…** ra tệp .wav, đánh dấu **Kèm phụ đề .srt** để có thêm tệp
+  phụ đề. Muốn đọc bằng giọng mình: cột bên phải → **Tạo giọng của tôi…** → đọc to khoảng 10 giây.
+
+  ![Văn bản thành giọng nói: menu chọn giọng có tên, lời tả, nút nghe thử; giọng của bạn nằm đầu danh sách](anh/giong-noi-studio.jpg)
 - **Biên bản họp từ ghi âm:** bấm mẫu **Biên bản họp từ ghi âm**, chọn tệp ghi âm cuộc họp — nội dung chạy vào biên bản đúng
   mẫu Nghị định 30.
 - Trong văn bản, menu **Chèn**: **Đọc chính tả bằng micro** (Alt+\`), **Đọc to văn bản** (Ctrl+Alt+Space), **Giọng đọc của
@@ -356,9 +340,10 @@ Word như bản giấy), biến PDF scan thành **PDF tìm được chữ** — 
 
 ### AI giọng nói chạy ngay trên máy
 
-**Giọng của tôi:** thu giọng khoảng 10 giây (Chèn → *Giọng đọc của tôi…*), iBest Office đọc tài liệu bằng chính giọng bạn và xuất sách
-nói. Biên bản họp, phỏng vấn, bài giảng: thả tệp ghi âm vào là có chữ kèm mốc thời gian, bấm mốc để nghe lại khi soát. Đọc chính tả bằng
-micro, ghi âm thẳng bằng micro rồi chuyển thành chữ. **Văn bản thành giọng nói 31 thứ tiếng, 10 giọng AI**, lưu tệp âm thanh kèm
+**Giọng của tôi:** thu giọng khoảng 10 giây (trang *Văn bản thành giọng nói* → *Tạo giọng của tôi…*, hoặc trong văn bản: Chèn →
+*Giọng đọc của tôi…*), iBest Office đọc tài liệu bằng chính giọng bạn và xuất sách nói. Biên bản họp, phỏng vấn, bài giảng: thả tệp ghi
+âm vào là có chữ kèm mốc thời gian, **tách từng người nói**, bấm mốc để nghe lại khi soát. Đọc chính tả bằng
+micro, ghi âm thẳng bằng micro rồi chuyển thành chữ. **Văn bản thành giọng nói 31 thứ tiếng, 10 giọng AI** có tên và lời tả, nghe thử trước khi chọn, lưu tệp âm thanh kèm
 phụ đề. Không cần tài khoản, không gửi tệp đi đâu.
 
 ### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
