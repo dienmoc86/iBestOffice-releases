@@ -10,7 +10,9 @@
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
 >   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.8.6; bản 1.8.7 sẽ có sau, iBest Office trên Mac tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** bản 1.8.7 đã có ở nút tải Mac, thêm mục chuột phải **Chuyển sang PDF** trong Finder. Máy đã cài
+>   1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.7»* — bấm **Tải về**, thoát iBest
+>   Office rồi kéo bản mới đè vào **Applications**.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -38,7 +40,7 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows; **1.8.6** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows và Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 1.8.7:**
@@ -51,6 +53,9 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
   thanh…** nằm ngay dưới chữ.
 - 🎤 **Đọc bằng chính giọng của bạn ngay trên trang đó**: cột bên phải → **Tạo giọng của tôi…** → đọc to khoảng 10 giây là có giọng.
   Nghe thử, đổi tên, xoá giọng ngay tại chỗ; **Lưu tệp âm thanh…** bằng giọng của bạn (tiếng Việt), kèm phụ đề được.
+- 🍎 **Mac cũng có chuột phải → Chuyển sang PDF** (chip Apple): trong Finder, bấm chuột phải vào tệp Word, Excel, PowerPoint → **Tác vụ
+  nhanh** → **Chuyển sang PDF (iBest Office)**; chọn nhiều tệp một lúc được. Mục này tự có sau khi mở iBest Office từ thư mục
+  **Applications** một lần; muốn tắt thì vào **Tác vụ nhanh** → **Tùy chỉnh…**
 
 **Mới ở bản 1.8.6:**
 - 🗣️ **Văn bản thành giọng nói — 31 thứ tiếng, 10 giọng AI**: thanh bên trái → **AI giọng nói** → **Văn bản thành giọng nói** → gõ, dán
@@ -60,7 +65,7 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 - 🎙️ **Ghi âm bằng micro rồi chuyển thành chữ**: **AI giọng nói** → **Ghi âm bằng micro** (trong văn bản: **Chèn → Ghi âm bằng micro rồi
   chuyển thành văn bản…**) → nói → **Dừng ghi** → **Bắt đầu**. Ghi được thì **Tạm dừng** / **Ghi tiếp**, **Nghe lại**, **Lưu…** bản ghi .m4a.
 - 📄 **Chuột phải → Chuyển sang PDF**: trong thư mục, bấm chuột phải vào tệp Word, Excel, PowerPoint → **Chuyển sang PDF (iBest Office)**
-  (Windows 11: bấm **Hiển thị thêm tùy chọn** trước). Tệp PDF nằm cạnh tệp gốc, không ghi đè tệp có sẵn; chọn nhiều tệp một lúc được.
+  (Windows 11: bấm **Hiển thị thêm tùy chọn** trước; Mac chip Apple: có từ bản 1.8.7). Tệp PDF nằm cạnh tệp gốc, không ghi đè tệp có sẵn; chọn nhiều tệp một lúc được.
 - ✨ **Hiệu ứng như PowerPoint** (iSlide): chọn đối tượng → nút **Hiệu ứng và chuyển trang** (✨ trên thanh công cụ) → chọn kiểu xuất
   hiện, nhấn mạnh, biến mất hoặc đường chuyển động; rê chuột lên kiểu là xem thử ngay trên trang. Chỉnh hướng, thời lượng, giờ chờ,
   lặp, chạy từng chữ, kèm âm thanh; kéo để đổi thứ tự. 53 kiểu chuyển trang, có **Biến hình (Morph)**.
