@@ -10,7 +10,9 @@
 >   Tài liệu và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai cỡ chữ, sai
 >   phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.8.5; bản 1.8.6 sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** bản 1.8.6 đã có ở nút tải Mac (riêng mục chuột phải chuyển sang PDF chỉ có trên Windows). Máy
+>   đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.6»* — bấm **Tải về**, thoát
+>   iBest Office rồi kéo bản mới đè vào **Applications**.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -38,7 +40,7 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.6** (15/12/2026) cho Windows; **1.8.5** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.6** (15/12/2026) cho Windows và Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 1.8.6:**
