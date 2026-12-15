@@ -10,12 +10,14 @@
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
 >   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
+> - **Mới — máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.7, tải ở mục **Tải về**, cách cài ở
+>   mục [Cài đặt trên Linux](#cài-đặt-trên-linux).
 > - **Máy Mac chip Apple (M1 trở lên):** bản 1.8.7 đã có ở nút tải Mac, thêm mục chuột phải **Chuyển sang PDF** trong Finder. Máy đã cài
 >   1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.7»* — bấm **Tải về**, thoát iBest
 >   Office rồi kéo bản mới đè vào **Applications**.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
 
-**Bộ văn phòng miễn phí cho người Việt** trên Windows và máy Mac: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
+**Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
@@ -34,13 +36,15 @@ ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao di
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iBest Office cho Windows**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) · iBestOffice-Setup.exe · khoảng 130 MB |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac.dmg) · iBestOffice-Mac.dmg · khoảng 140 MB |
 | 🍎 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac Intel**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac-Intel.dmg) · iBestOffice-Mac-Intel.dmg · khoảng 150 MB |
+| 🐧 **Linux: Ubuntu, Linux Mint, Debian…** (64-bit) | [**⬇️ Tải iBest Office cho Linux (.deb)**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.deb) · iBestOffice-Linux.deb · khoảng 120 MB |
+| 🐧 **Linux khác: Fedora, openSUSE, Arch…** (64-bit) | [**⬇️ Tải bản AppImage**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.AppImage) · iBestOffice-Linux.AppImage · khoảng 150 MB |
 
 **Máy Mac của bạn dùng chip gì?** Bấm biểu tượng quả táo (góc trên bên trái màn hình) → **Giới thiệu về máy Mac này**: dòng **Chip** ghi *Apple M…* là chip
 Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows và Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows, Mac chip Apple và Linux; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 1.8.7:**
@@ -99,7 +103,8 @@ lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bản trong mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, hoặc máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên; ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
+**Máy cần có:** Windows 10 hoặc 11 bản 64-bit, máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên, hoặc máy Linux 64-bit
+(Ubuntu 22.04, Linux Mint 21, Debian 12 trở lên hoặc tương đương); ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
 AI ~80 MB; văn bản thành giọng nói 31 thứ tiếng ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB.
 
@@ -125,6 +130,26 @@ Cài iBest Office **không giành quyền mở tệp** của Microsoft Office: b
 
 Trên Mac, phím tắt dùng **Cmd** thay cho Ctrl (Cmd+S lưu, Cmd+N tài liệu mới, Cmd+W đóng cửa sổ). Máy Mac có mã máy riêng nên cần key
 kích hoạt riêng — cách nhận key như dưới đây.
+
+### Cài đặt trên Linux
+
+**Ubuntu, Linux Mint, Debian, Zorin OS, Pop!_OS…** — tệp `iBestOffice-Linux.deb`:
+
+1. Tải `iBestOffice-Linux.deb` ở mục **Tải về**.
+2. Bấm đúp tệp vừa tải → **Cài đặt** (Ubuntu: *App Center*; Linux Mint: *Trình cài gói*) → nhập mật khẩu máy. Không bấm đúp được thì
+   mở **Terminal** ở thư mục Tải về rồi gõ: `sudo apt install ./iBestOffice-Linux.deb`
+3. Mở **iBest Office** trong menu ứng dụng (gõ *iBest* hoặc *văn bản* để tìm). Tệp `.docx` `.xlsx` `.pptx` `.pdf`: chuột phải →
+   **Mở bằng → iBest Office**.
+
+**Các bản Linux khác** (Fedora, openSUSE, Arch…) — tệp `iBestOffice-Linux.AppImage`, không cần cài:
+
+1. Tải `iBestOffice-Linux.AppImage`.
+2. Chuột phải tệp → **Thuộc tính** → **Quyền** → đánh dấu **Cho phép chạy tệp như chương trình** (hoặc trong Terminal:
+   `chmod +x iBestOffice-Linux.AppImage`).
+3. Bấm đúp tệp để mở iBest Office.
+
+Máy Linux có mã máy riêng nên cần key kích hoạt riêng — cách nhận key như dưới đây. Gỡ bản `.deb`: `sudo apt remove ibest-office`
+(kích hoạt, giọng đã tạo và cài đặt trong `~/.config/iBest Office` vẫn giữ). Mục chuột phải **Chuyển sang PDF** và **Đặt làm mặc định…** chưa có trên Linux.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
@@ -161,6 +186,13 @@ cấp cho máy khác"*: gửi cho bot mã máy đang hiện trên màn Kích ho�
 
 Bản 1.7.3 trở về trước không tự báo: tải `iBestOffice-Mac.dmg` mới ở mục Tải về rồi kéo đè vào **Applications** như trên (một lần,
 từ đó về sau iBest Office tự báo).
+
+**Linux** — iBest Office tự kiểm bản mới vài tiếng một lần (khi có mạng):
+
+1. Phía dưới cửa sổ hiện *«Có bản mới iBest Office …»*. Bấm **Có gì mới** để xem bản mới sửa những gì.
+2. Bấm **Tải về**: trình duyệt tải đúng loại bạn đang dùng (`iBestOffice-Linux.deb` hoặc `iBestOffice-Linux.AppImage`).
+3. Tải xong: thoát iBest Office. Bản `.deb`: bấm đúp tệp vừa tải để cài đè (hoặc `sudo apt install ./iBestOffice-Linux.deb`). Bản
+   AppImage: cho phép chạy tệp mới như lúc cài rồi dùng tệp mới thay tệp cũ.
 
 Cập nhật không mất gì: tài liệu, bản sao lưu và kích hoạt được giữ nguyên, không cần key mới.
 
