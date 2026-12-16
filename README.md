@@ -1,17 +1,18 @@
 # iBest Office
 
-> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.9**: **sửa chữ và ảnh có sẵn ngay trong tệp PDF** — bấm vào đoạn chữ rồi gõ như trong
-> Word, thay ảnh, tìm và thay cả tệp. Xem cách dùng ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf).
+> 📢 **Thông báo 16/12/2026 — đã có bản 1.9.0**: **chuyển PDF sang Word giữ được công thức toán** — đề toán, giáo án soạn bằng
+> MathType hay Equation chuyển về Word đủ dấu, bấm đúp vào công thức là sửa. Xem cách dùng ở mục
+> [Chuyển PDF sang Word](#chuyển-pdf-sang-word).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.9 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.0 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
 >   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.9, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.0, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac:** nút tải hiện cho bản 1.8.7 (chip Apple) và 1.8.3 (chip Intel); bản 1.8.9 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac:** nút tải hiện cho bản 1.8.7 (chip Apple) và 1.8.3 (chip Intel); bản 1.9.0 cho Mac sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -40,8 +41,20 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.9** (16/12/2026) cho Windows và Linux; **1.8.7** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.0** (16/12/2026) cho Windows và Linux; **1.8.7** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.0:**
+- 🧮 **Chuyển PDF sang Word giữ được công thức toán**: tệp soạn bằng Word với MathType hoặc Equation rồi xuất PDF nay chuyển về Word đủ
+  dấu + − =, phân số, căn, số mũ, hệ phương trình, tích phân, vectơ… Mỗi công thức là công thức Word thật: bấm đúp vào là sửa được, lưu
+  ra tệp `.docx` vẫn là công thức. Trước đây các dấu này bị mất hoặc thành mảnh ảnh vụn.
+- 📐 **Đúng hàng lối hơn**: các ý a) b) c) xếp ngang giữ nguyên một hàng, thẳng cột, không bị kẻ thành bảng; «Bài 1.», «Câu 2.», «Dạng 3…»
+  xuống dòng riêng, không dính vào đoạn trước.
+- 🛠️ Sửa lỗi **Đọc to**: bấm **Dừng** lúc giọng còn đang nạp thì dừng hẳn, không tự đọc sau đó; bấm đọc lại ngay thì không còn bị hai giọng
+  chồng lên nhau. Bỏ «Giọng AI tiếng Việt (nữ)» đời đầu vì trong bản cài giọng này tải xong không chạy được; thay bằng 10 giọng AI
+  Lan, Mai, Vy, Hà, Thu, Minh, Hùng, Khoa, Bảo, Sơn.
+- Công thức nào iBest Office đọc không chắc thì giữ nguyên hình trong bản Word, không đoán. Chưa đọc được công thức trong PDF soạn bằng
+  LaTeX và công thức trong bản scan.
 
 **Mới ở bản 1.8.9:**
 - ✏️ **Sửa chữ có sẵn trong tệp PDF**: mở tệp PDF → bấm **Sửa chữ, ảnh** (hoặc **Ctrl+E**) → bấm vào đoạn chữ rồi gõ như trong Word.
@@ -120,8 +133,8 @@ Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bả
 
 **Máy cần có:** Windows 10 hoặc 11 bản 64-bit, máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên, hoặc máy Linux 64-bit
 (Ubuntu 22.04, Linux Mint 21, Debian 12 trở lên hoặc tương đương); ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
-đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); giọng đọc
-AI ~80 MB; văn bản thành giọng nói 31 thứ tiếng ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB.
+đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); văn bản
+thành giọng nói 31 thứ tiếng, đọc to bằng giọng AI ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB.
 
 ### Cài đặt trên Windows
 
@@ -359,6 +372,17 @@ Cần biết trước:
 - Tệp có chữ ký số: sửa xong thì chữ ký không còn hiệu lực, iBest Office hỏi lại trước khi sửa.
 - Tệp khoá quyền sửa: iBest Office hỏi mật khẩu của người tạo tệp.
 
+### Chuyển PDF sang Word
+
+1. Ở trang chủ, bấm **PDF** ở cột bên trái → thẻ **PDF sang Word** → chọn tệp PDF. Đang mở sẵn tệp PDF thì bấm nút **Sang Word** trên
+   thanh công cụ.
+2. Muốn chuyển vài trang thì gõ số trang (ví dụ `1-3, 5`), để trống là chuyển cả tệp. Bấm **Chuyển**.
+3. Bản Word mở ra ngay. **Có công thức toán** thì bấm đúp vào công thức để sửa (hộp iMath, gõ như MathType).
+4. Bấm **Ctrl+S** để lưu thành tệp Word `.docx`.
+
+Nên soát lại một lượt so với bản PDF, nhất là các công thức dài. Công thức nào iBest Office đọc không chắc thì để nguyên hình, muốn sửa thì
+xoá hình rồi gõ lại bằng **Chèn** → **Công thức toán (iMath)…**.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -413,7 +437,7 @@ hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường 
 **Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
 PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
-sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
+sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh, **công thức toán** — cách làm ở mục [Chuyển PDF sang Word](#chuyển-pdf-sang-word)), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
 Word như bản giấy), biến PDF scan thành **PDF tìm được chữ** — tất cả chạy ngay trên máy.
 
 ### AI giọng nói chạy ngay trên máy
