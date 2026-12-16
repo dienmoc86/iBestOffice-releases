@@ -1,21 +1,17 @@
 # iBest Office
 
-> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.7**: **tách người nói** khi chuyển ghi âm cuộc họp thành văn bản («Người nói 1»,
-> «Người nói 2»… rồi đổi thành tên thật), trang **văn bản thành giọng nói làm mới** — menu chọn giọng có tên, lời tả, nghe thử từng giọng —
-> và đọc **bằng chính giọng của bạn** ngay trên trang đó.
+> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.8**: **tệp Word có đầu trang, chân trang mở ra đúng như Word** — chữ căn bên phải không còn rớt
+> xuống dòng, số trang giữ đúng cỡ chữ và màu, logo không còn biến mất, đầu thư cao ở trang đầu không còn đẩy chữ các trang sau xuống.
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.7 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.8 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
 >   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Mới — máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.7, tải ở mục **Tải về**, cách cài ở
->   mục [Cài đặt trên Linux](#cài-đặt-trên-linux).
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.8.7 đã có ở nút tải Mac, thêm mục chuột phải **Chuyển sang PDF** trong Finder. Máy đã cài
->   1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.8.7»* — bấm **Tải về**, thoát iBest
->   Office rồi kéo bản mới đè vào **Applications**.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.8, tải ở mục **Tải về**, cách cài ở
+>   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
+> - **Máy Mac:** nút tải hiện cho bản 1.8.7 (chip Apple) và 1.8.3 (chip Intel); bản 1.8.8 cho Mac sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -44,8 +40,16 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.7** (16/12/2026) cho Windows, Mac chip Apple và Linux; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.8** (16/12/2026) cho Windows và Linux; **1.8.7** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.8:**
+- 🛠️ **Sửa lỗi mở tệp Word có đầu trang, chân trang** (theo báo lỗi của người dùng):
+  - Chữ căn bên phải ở đầu trang, chân trang (số văn bản, số trang…) nằm cùng dòng như Word, không rớt xuống dòng dưới.
+  - Số trang giữ đúng cỡ chữ, màu, chữ đậm của tệp gốc; hiện đúng kiểu «- 1 -», số La Mã, số trang của từng phần.
+  - Trang đầu có đầu thư cao (logo, tên công ty, địa chỉ) thì chỉ trang đó lùi chữ xuống, các trang sau vẫn đúng lề.
+  - Logo không còn biến mất khi đầu trang có kèm đối tượng nhúng hoặc ảnh hỏng; lưu lại vẫn đủ như bản gốc.
+  - Ảnh đầu thư rộng bằng cả tờ giấy hiện đúng cỡ. In và xuất PDF giống hệt trên màn hình.
 
 **Mới ở bản 1.8.7:**
 - 👥 **Tách người nói** khi chuyển ghi âm thành văn bản: chọn tệp ghi âm cuộc họp, phỏng vấn → ở ô **Tách người nói** chọn **Tự nhận số
