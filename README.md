@@ -1,22 +1,22 @@
 # iBest Office
 
-> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.8**: **tệp Word có đầu trang, chân trang mở ra đúng như Word** — chữ căn bên phải không còn rớt
-> xuống dòng, số trang giữ đúng cỡ chữ và màu, logo không còn biến mất, đầu thư cao ở trang đầu không còn đẩy chữ các trang sau xuống.
+> 📢 **Thông báo 16/12/2026 — đã có bản 1.8.9**: **sửa chữ và ảnh có sẵn ngay trong tệp PDF** — bấm vào đoạn chữ rồi gõ như trong
+> Word, thay ảnh, tìm và thay cả tệp. Xem cách dùng ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.8 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.8.9 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
 >   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.8, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.8.9, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac:** nút tải hiện cho bản 1.8.7 (chip Apple) và 1.8.3 (chip Intel); bản 1.8.8 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac:** nút tải hiện cho bản 1.8.7 (chip Apple) và 1.8.3 (chip Intel); bản 1.8.9 cho Mac sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
-Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, sửa, chuyển PDF
+Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, chuyển PDF
 sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
 ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
@@ -40,8 +40,19 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.8.8** (16/12/2026) cho Windows và Linux; **1.8.7** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.8.9** (16/12/2026) cho Windows và Linux; **1.8.7** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.8.9:**
+- ✏️ **Sửa chữ có sẵn trong tệp PDF**: mở tệp PDF → bấm **Sửa chữ, ảnh** (hoặc **Ctrl+E**) → bấm vào đoạn chữ rồi gõ như trong Word.
+  Đoạn dài thêm hay ngắn lại thì phần bên dưới tự lùi xuống, dồn lên theo. Chữ cũ rời hẳn khỏi tệp, chữ mới tìm và chép được.
+- 🖼️ **Sửa ảnh trong PDF**: bấm vào ảnh để dời, đổi cỡ, xoay, thay bằng ảnh khác, xoá; thêm ảnh mới vào trang.
+- 🔁 **Tìm và thay chữ trong cả tệp PDF** một lần: **Ctrl+H**.
+- 🛠️ Sửa lỗi iPDF:
+  - Tệp PDF chỉ khoá quyền sửa (ai cũng xem được) nay mở xem ngay, không đòi mật khẩu lúc mở; khi bấm sửa mới hỏi mật khẩu của
+    người tạo tệp.
+  - Tệp PDF lưu trữ (PDF/A) và một số tệp có cấu trúc lạ nay xoay trang, điền biểu mẫu, lưu lại được.
+- Chưa làm được: sửa thẳng chữ trên trang scan (chữ là ảnh chụp), chữ viết dọc.
 
 **Mới ở bản 1.8.8:**
 - 🛠️ **Sửa lỗi mở tệp Word có đầu trang, chân trang** (theo báo lỗi của người dùng):
@@ -323,6 +334,31 @@ Thiệp đã làm tự lưu ở mục **Thiệp của bạn** trên trang Thiệ
 - Trong văn bản, menu **Chèn**: **Đọc chính tả bằng micro** (Alt+\`), **Đọc to văn bản** (Ctrl+Alt+Space), **Giọng đọc của
   tôi…** — thu giọng khoảng 10 giây, AI đọc tài liệu bằng chính giọng bạn, xuất sách nói.
 
+### Sửa chữ, ảnh trong PDF
+
+![iPDF: bấm «Sửa chữ, ảnh», bấm vào đoạn chữ rồi gõ ngay trên trang PDF](anh/ipdf-sua-chu.jpg)
+
+**Sửa chữ:**
+
+1. Mở tệp PDF (bấm **Mở tệp**, hoặc kéo tệp thả vào cửa sổ iBest Office).
+2. Bấm nút **Sửa chữ, ảnh** trên thanh công cụ (hoặc **Ctrl+E**). Các đoạn chữ hiện khung nét đứt.
+3. Bấm vào đoạn cần sửa rồi gõ, xoá như trong Word. Bôi đen chữ rồi chọn phông, cỡ, màu, **đậm**, *nghiêng*, gạch chân ở hàng nút
+   phía trên. Nhấn giữ đoạn chữ rồi kéo để dời chỗ.
+4. Bấm ra ngoài đoạn là xong đoạn đó. Để dấu tích ở **Tự dồn phần dưới** thì đoạn dài thêm, phần bên dưới tự lùi xuống.
+5. Sửa hết thì bấm **Xong**, rồi bấm **Lưu**. Lỡ tay thì bấm **Ctrl+Z**.
+
+**Sửa ảnh:** vẫn ở chế độ **Sửa chữ, ảnh**, bấm vào ảnh → kéo để dời, kéo góc để đổi cỡ, hoặc bấm nút xoay, thay ảnh, xoá ở hàng nút phía
+trên. Thêm mới thì bấm **Thêm chữ** hoặc **Thêm ảnh**.
+
+**Thay một chữ ở mọi trang:** bấm **Ctrl+H** (hoặc **Chỉnh sửa** → **Tìm và thay thế…**) → gõ chữ cần tìm, chữ thay vào → **Thay tất cả**.
+
+Cần biết trước:
+
+- Trang scan thì chữ là ảnh chụp, không sửa thẳng được: bấm **Thêm chữ** để gõ lên trang, hoặc chuyển sang Word bằng **Chuyển đổi** →
+  **Nhận dạng chữ trang scan → Word**.
+- Tệp có chữ ký số: sửa xong thì chữ ký không còn hiệu lực, iBest Office hỏi lại trước khi sửa.
+- Tệp khoá quyền sửa: iBest Office hỏi mật khẩu của người tạo tệp.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -374,6 +410,7 @@ hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường 
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
+**Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
 PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
 sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
@@ -410,6 +447,8 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Ctrl+P** | In, có xem trước từng trang |
 | **Ctrl+Z** | Hoàn tác |
 | **F5** | Trình chiếu (iSlide, iPDF) |
+| **Ctrl+E** | Sửa chữ, ảnh có sẵn trong tệp PDF (iPDF) |
+| **Ctrl+H** | Tìm và thay thế (iPDF: thay trong cả tệp) |
 | **Alt+=** | Gõ công thức toán iMath (iDoc) |
 | **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
 | **Ctrl+D** | Hộp Phông chữ (iDoc) |
