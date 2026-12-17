@@ -1,19 +1,17 @@
 # iBest Office
 
-> 📢 **Thông báo 16/12/2026 — đã có bản 1.9.0**: **chuyển PDF sang Word giữ được công thức toán** — đề toán, giáo án soạn bằng
-> MathType hay Equation chuyển về Word đủ dấu, bấm đúp vào công thức là sửa. Xem cách dùng ở mục
-> [Chuyển PDF sang Word](#chuyển-pdf-sang-word).
+> 📢 **Thông báo 17/12/2026 — đã có bản 1.9.1**: iBest Office **báo trước tệp nguy hiểm** (tệp có macro đáng ngờ, chương trình giả
+> dạng tài liệu, virus USB giấu thư mục) và **xuất bài trình chiếu thành video**, có giọng AI đọc lời giảng. Xem cách dùng ở mục
+> [Kiểm tra tệp nguy hiểm](#kiểm-tra-tệp-nguy-hiểm) và [Xuất bài trình chiếu thành video](#xuất-bài-trình-chiếu-thành-video).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.0 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.1 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
->   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới. Ai còn dùng bản 1.8.4 nên cập nhật ngay (bản mới đã sửa lỗi sai
->   cỡ chữ, sai phông ở một số tệp Word của bản 1.8.4).
+>   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.0, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.1, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.9.0 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
->   iBest Office hiện *«Có bản mới iBest Office 1.9.0»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.1 cho Mac sẽ có sau, iBest Office tự báo khi có.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
@@ -22,7 +20,8 @@ Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, chuyển PDF
 sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
-ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung).
+ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
+USB giấu thư mục — iBest Office không bao giờ chạy macro.
 
 ![Trang chủ iBest Office](anh/trang-chu.jpg)
 
@@ -43,8 +42,35 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.0** (16/12/2026) cho Windows, Linux và Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.1** (17/12/2026) cho Windows và Linux; **1.9.0** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.1:**
+- 🛡️ **Báo trước tệp nguy hiểm**: tệp nhận qua Zalo, email, USB hay tải trên mạng, mở ra mà có macro đáng ngờ, chương trình nhúng bên
+  trong hay lệnh mở chương trình khác thì phía trên tài liệu hiện thanh **đỏ** (nguy hiểm) hoặc **vàng** (cần để ý). Bấm **Xem chi tiết**
+  để biết tệp làm được gì, **Lưu bản sạch…** để có bản không còn macro. Chương trình giả dạng tài liệu (ví dụ `Hoá đơn.pdf.exe`, tệp
+  `.exe` đổi tên thành `.docx`) thì không mở. iBest Office **không bao giờ chạy macro**.
+- 🔍 **Trang Kiểm tra tệp**: thanh bên trái → **Kiểm tra tệp** → kéo tệp lạ thả vào; bản cài trên máy soi được cả **USB**, thư mục
+  **Tải xuống**, tệp nhận từ **Zalo**, **Telegram**, và hiện lại thư mục bị virus USB giấu. Cách dùng ở mục
+  [Kiểm tra tệp nguy hiểm](#kiểm-tra-tệp-nguy-hiểm).
+- 💾 **Giữ nguyên macro khi lưu** tệp `.docm`, `.xlsm`, `.pptm`: sửa trong iBest Office rồi gửi lại, macro vẫn dùng được trong Microsoft
+  Office.
+- 🎬 **Xuất bài trình chiếu thành video MP4** (iSlide): **Trình chiếu → Xuất thành video…** Có đủ hiệu ứng, chuyển trang, video và nhạc
+  trong bài; đánh dấu **Đọc lời ghi chú của từng trang thành tiếng** thì giọng AI đọc lời giảng, lưu kèm phụ đề `.srt`. Chọn được từ cỡ
+  nhẹ gửi Zalo tới 4K. Cách dùng ở mục [Xuất bài trình chiếu thành video](#xuất-bài-trình-chiếu-thành-video).
+- ✏️ **Bút khi trình chiếu** (iSlide): hàng nút ở góc dưới bên trái màn chiếu có bút vẽ (**Ctrl+P**), bút dạ quang (**Ctrl+I**), tẩy
+  (**Ctrl+E**), đèn laser (**Ctrl+L**), phóng to một vùng; chiếu xong chọn giữ nét vẽ trên trang hay bỏ. **Trình chiếu → Tập dượt, bấm
+  giờ từng trang** để bài tự chuyển trang đúng giờ.
+- 🖨️ **In bản phát tay** (iSlide): **Tệp → In…** → ô **Nội dung in**: 2, 3 (có dòng ghi chép), 4, 6, 9 trang chiếu một tờ, trang ghi
+  chú, dàn ý.
+- 🧩 **Sơ đồ như SmartArt** trong iDoc, iSheet, iSlide: **Chèn → Sơ đồ…** → chọn danh sách, quy trình, chu trình, cây tổ chức, kim tự
+  tháp… → gõ chữ theo dàn ý, hình tự xếp. SmartArt có sẵn trong tệp Word, PowerPoint mở ra sửa được.
+- 📈 **Biểu đồ nhỏ trong ô (Sparkline)** (iSheet): chọn vùng số → nút **Chèn biểu đồ** → **Biểu đồ nhỏ trong ô**: đường, cột, thắng / thua.
+- 📝 **Thêm công cụ như Word** (iDoc): trong bảng có **Sắp xếp…** và **Công thức (cộng, trung bình…)…** (menu **Bảng**); **Chèn → Chữ cái
+  đầu to…**; **Định dạng → Gõ tắt, tự sửa khi gõ…**; **Xem lại → Đếm từ…**
+- 📑 **iPDF**: **Xem → Mục lục** mở mục lục bên trái — thêm mục, đổi tên, xếp lại, tự tạo từ các đề mục; bấm được liên kết trong tệp.
+- 📂 **Mở được thêm** tệp `.rtf` (WordPad), `.odt`, `.ods`, `.odp` (LibreOffice, OpenOffice).
+- 🛠️ Sửa: bản cài không lưu được phụ đề `.srt` (Văn bản thành giọng nói) và ảnh `.gif`, `.svg`, `.webp`, `.bmp`.
 
 **Mới ở bản 1.9.0:**
 - 🧮 **Chuyển PDF sang Word giữ được công thức toán**: tệp soạn bằng Word với MathType hoặc Equation rồi xuất PDF nay chuyển về Word đủ
@@ -240,6 +266,7 @@ Mở iBest Office là thấy **trang chủ** như ảnh ở đầu trang. Bên t
 | **Văn bản hành chính** | Mẫu công văn, quyết định, tờ trình… đúng thể thức Nghị định 30 |
 | **Thiệp mời** | 43 mẫu thiệp mời, giấy mời, thiệp chúc mừng — in đẹp, lưu PDF, tải ảnh gửi Zalo |
 | **AI giọng nói** | Chuyển ghi âm (tệp hoặc micro) thành văn bản, văn bản thành giọng nói 31 thứ tiếng, đọc chính tả, đọc to, Giọng của tôi |
+| **Kiểm tra tệp** | Soi tệp lạ, USB, thư mục tải về trước khi mở: macro đáng ngờ, chương trình giả dạng tài liệu, thư mục bị virus giấu |
 | **Cài đặt** | Ngôn ngữ, giao diện sáng / tối, mở tệp Office mặc định, bản sao lưu, nhật ký lỗi |
 | **Hướng dẫn** | Mở trang hướng dẫn này |
 | **Mời cà phê** | Ủng hộ tác giả (quét mã QR chuyển khoản) |
@@ -266,7 +293,7 @@ Chọn một trong ba cách:
 - Trong iBest Office bấm **Mở tệp** (góc trên bên phải) → chọn tệp → **Mở**.
 - **Kéo thả** tệp vào cửa sổ iBest Office.
 
-Mở được `.docx` `.xlsx` `.pptx` `.pdf` `.csv`, cả `.doc` `.xls` `.ppt` đời cũ. Mở xong, tệp nằm sẵn trong **Tài liệu của tôi** để lần sau mở
+Mở được `.docx` `.xlsx` `.pptx` `.pdf` `.csv`, cả `.doc` `.xls` `.ppt` đời cũ, `.rtf` và `.odt` `.ods` `.odp` (LibreOffice). Mở xong, tệp nằm sẵn trong **Tài liệu của tôi** để lần sau mở
 lại nhanh.
 
 ### 4. Lưu tài liệu vào máy
@@ -385,6 +412,51 @@ Cần biết trước:
 Nên soát lại một lượt so với bản PDF, nhất là các công thức dài. Công thức nào iBest Office đọc không chắc thì để nguyên hình, muốn sửa thì
 xoá hình rồi gõ lại bằng **Chèn** → **Công thức toán (iMath)…**.
 
+### Kiểm tra tệp nguy hiểm
+
+![Kiểm tra tệp: kéo tệp lạ thả vào, mỗi tệp một dòng đỏ / vàng / xanh](anh/kiem-tra-tep.jpg)
+
+Tệp nhận qua Zalo, email, USB hay tải trên mạng có thể mang macro độc, hoặc là chương trình giả dạng tài liệu. iBest Office soi giúp
+trước khi bạn mở.
+
+**Khi mở tệp:** iBest Office tự xem bên trong tệp. Có điều đáng ngờ thì phía trên tài liệu hiện thanh **đỏ** (nguy hiểm) hoặc **vàng**
+(cần để ý):
+
+1. Bấm **Xem chi tiết** để biết tệp làm được gì (ví dụ macro tự chạy khi mở tệp, chạy chương trình khác trên máy) và xem mã lệnh.
+2. Bấm **Lưu bản sạch…** để có bản không còn macro: gửi đi hay mở bằng chương trình khác đều yên tâm. Bản cài trên Windows có thêm nút
+   **Quét bằng Windows Defender**.
+3. Không quen người gửi thì đừng mở tệp đó bằng chương trình khác rồi bấm **Enable Content** (Bật nội dung).
+
+![Mở tệp Word có macro: thanh đỏ phía trên, hộp «Tệp này đáng ngờ» nói rõ macro làm gì](anh/canh-bao-macro.jpg)
+
+iBest Office **không bao giờ chạy macro**, nên xem tệp trong iBest Office là an toàn. Chương trình giả dạng tài liệu (ví dụ
+`Hoá đơn.pdf.exe`, hay tệp `.exe` đổi tên thành `.docx`) thì iBest Office không mở và báo rõ.
+
+**Soi trước khi mở:** bấm **Kiểm tra tệp** ở thanh bên trái → kéo tệp thả vào khung, hoặc bấm **Chọn tệp…** (chọn nhiều tệp một lúc
+được). Mỗi tệp một dòng: đỏ, vàng là có điều cần chú ý — bấm **Chi tiết** để xem; xanh là chưa thấy dấu hiệu lạ.
+
+**Soi cả USB, cả thư mục** (bản cài trên máy): ở trang **Kiểm tra tệp**, mục **Hoặc kiểm tra cả một chỗ**, bấm **USB**, **Thư mục Tải
+xuống**, **Tệp nhận từ Zalo**, **Tệp nhận từ Telegram**, **Màn hình nền** hoặc **Thư mục khác…** Virus USB hay giấu thư mục thật rồi
+đặt lối tắt giả vào chỗ đó; gặp thì iBest Office báo **Có thư mục bị giấu** → bấm **Hiện lại các thư mục này**, dữ liệu vẫn còn nguyên.
+
+iBest Office chỉ tìm các dấu hiệu hay gặp, không thay được phần mềm diệt virus. Nghi ngờ thì hỏi lại người gửi trước khi mở.
+
+### Xuất bài trình chiếu thành video
+
+![Xuất bài trình chiếu thành video: chọn trang, độ nét, giây mỗi trang, giọng AI đọc ghi chú](anh/xuat-video.jpg)
+
+1. Mở bài trình chiếu → menu **Trình chiếu** → **Xuất thành video…** (hoặc **Tệp** → **Xuất** → **Video (.mp4)…**).
+2. Chọn **Trang chiếu** (cả bài, các trang đang chọn hay trang đang xem), **Độ nét** (Full HD để chiếu, đăng YouTube; **Nhẹ nhất, gửi
+   Zalo** cho tệp nhỏ) và số giây **Mỗi trang hiện**. Bài đã tập dượt thì đánh dấu **Dùng giờ đã đặt cho từng trang**.
+3. Muốn có lời giảng: gõ lời giảng vào ô ghi chú dưới mỗi trang chiếu, rồi trong hộp này đánh dấu **Đọc lời ghi chú của từng trang
+   thành tiếng**, chọn **Giọng đọc**, **Tốc độ đọc**. Gõ `[bấm]` trong ghi chú ở chỗ muốn hiệu ứng kế tiếp chạy. Đánh dấu **Lưu kèm phụ
+   đề (.srt) của lời đọc** để có thêm tệp phụ đề.
+4. Bấm **Xuất video** → chọn chỗ lưu. Trong lúc quay có hình xem trước và thời gian còn lại; bấm **Dừng** nếu muốn thôi.
+5. Xong, hộp **Đã xuất video** có trình phát để xem lại; bấm **Mở thư mục** để tới tệp vừa lưu.
+
+Trang có lời đọc dài đúng bằng lời đọc; nhạc nền trong bài tự nhỏ lại khi có lời. Giọng AI tải một lần khoảng 400 MB ở lần dùng đầu
+(dùng chung với **Văn bản thành giọng nói**).
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -413,7 +485,7 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 ### iDoc — soạn văn bản như Word
 
 Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang và cuối văn bản, trộn thư, bảng (tự lặp hàng
-tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
+tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp, **sơ đồ như SmartArt**, sắp xếp và tính tổng trong bảng. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
 trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Phông chữ…*, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
 **dán từ Word, Excel giữ nguyên định dạng**;
 dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
@@ -422,7 +494,7 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 ### iSheet — bảng tính như Excel
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
-tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
+tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
 lập in, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
@@ -430,13 +502,14 @@ lập in, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tí
 ### iSlide — trình chiếu như PowerPoint
 
 6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
-hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình.
+hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình, **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
+bài thành video MP4** có giọng AI đọc lời giảng.
 
 ![iSlide trình chiếu](anh/islide.jpg)
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
-**Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
+**Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, mục lục bên trái sửa được, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
 PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
 sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh, **công thức toán** — cách làm ở mục [Chuyển PDF sang Word](#chuyển-pdf-sang-word)), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
@@ -452,13 +525,15 @@ phụ đề. Không cần tài khoản, không gửi tệp đi đâu.
 
 ### Mở và lưu thẳng tệp Office — giữ nguyên định dạng
 
-Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` `.ppt` đời cũ (kể cả chữ TCVN3 cũ). **Ctrl+S** lưu thẳng vào tệp,
+Bấm đúp tệp `.docx` `.xlsx` `.pptx` `.csv` để mở, mở được cả `.doc` `.xls` `.ppt` đời cũ (kể cả chữ TCVN3 cũ), `.rtf`, `.odt` `.ods` `.odp`. Tệp có macro
+(`.docm` `.xlsm` `.pptm`) lưu lại vẫn giữ macro. **Ctrl+S** lưu thẳng vào tệp,
 **F12** lưu thành tệp khác, xuất PDF. Mở và lưu được tệp có mật khẩu. Đã kiểm trên 470 tệp Word, Excel, PowerPoint thật: phông chữ,
 giãn dòng, bảng, viền ô, mã định dạng số… giữ như bản gốc; gặp nội dung chưa giữ được thì báo trước khi lưu đè.
 
 ### An toàn dữ liệu
 
-Bản gốc tự sao lưu 30 ngày trước khi ghi đè. Ghi tệp an toàn, mất điện giữa chừng không hỏng tệp cũ. Ứng dụng bị tắt ngang thì lần mở
+**Báo trước tệp nguy hiểm** (tệp có macro đáng ngờ, chương trình giả dạng tài liệu) và không bao giờ chạy macro — xem mục
+[Kiểm tra tệp nguy hiểm](#kiểm-tra-tệp-nguy-hiểm). Bản gốc tự sao lưu 30 ngày trước khi ghi đè. Ghi tệp an toàn, mất điện giữa chừng không hỏng tệp cũ. Ứng dụng bị tắt ngang thì lần mở
 sau vẫn lấy lại phần chưa lưu.
 
 ## Phím tắt và mẹo
