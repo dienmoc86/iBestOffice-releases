@@ -12,7 +12,8 @@
 > - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.1, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
 > - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.1 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.8.3; bản mới sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** đã có bản 1.9.1, tải ở nút tải Mac Intel. Máy đã cài thì trong vài giờ iBest Office tự báo — bấm
+>   **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -42,7 +43,7 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.1** (17/12/2026) cho Windows và Linux; **1.9.0** cho Mac chip Apple; **1.8.3** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.1** (17/12/2026) cho Windows, Linux và Mac chip Intel; **1.9.0** cho Mac chip Apple. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 1.9.1:**
