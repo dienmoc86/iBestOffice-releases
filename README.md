@@ -1,18 +1,18 @@
 # iBest Office
 
-> 📢 **Thông báo 18/12/2026 — đã có bản 1.9.2**: iBest Office **quét giấy tờ bằng máy ảnh thành PDF, Word** — chụp bằng webcam hoặc
-> chọn ảnh chụp có sẵn, tự tìm mép giấy và nắn thẳng, giữ màu dấu đỏ, chữ ký mực xanh; chụp **thẻ CCCD hai mặt** lên một trang A4.
-> Xem cách dùng ở mục [Quét tài liệu bằng máy ảnh](#quét-tài-liệu-bằng-máy-ảnh).
+> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.3**: iDoc có thêm **trích dẫn và danh mục tài liệu tham khảo** (kiểu Việt Nam cho luận văn,
+> APA, IEEE…), **bảng chỉ mục** cuối sách, **đánh số dòng** và **khoá chỉnh sửa có mật khẩu** — như Word. Xem cách dùng ở mục
+> [Tài liệu tham khảo, chỉ mục, số dòng, khoá chỉnh sửa](#tài-liệu-tham-khảo-chỉ-mục-số-dòng-khoá-chỉnh-sửa).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.2 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.3 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.2, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.3, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.3 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.3 cho Mac sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -42,8 +42,21 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.2** (18/12/2026) cho Windows và Linux; **1.9.1** cho Mac chip Intel; **1.9.0** cho Mac chip Apple. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.3** (19/12/2026) cho Windows và Linux; **1.9.1** cho Mac chip Intel; **1.9.0** cho Mac chip Apple. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.3:**
+- 📚 **Trích dẫn và danh mục tài liệu tham khảo** như Word: **Tham khảo** → **Chèn trích dẫn**. Thêm nguồn là sách, bài báo, luận văn,
+  trang web, văn bản luật; chọn kiểu **Việt Nam** (theo cách trình bày luận văn, luận án), APA, IEEE, Harvard, MLA, Chicago. Thêm, bớt
+  trích dẫn hay đổi kiểu thì số và danh mục tự cập nhật. Nhập nguồn từ Google Scholar, Zotero, EndNote. Mở bằng Word vẫn quản lý tiếp được.
+- 🔒 **Hạn chế chỉnh sửa**: **Xem lại** → **Hạn chế chỉnh sửa…** — khoá văn bản chỉ cho đọc, chỉ cho điền biểu mẫu, chỉ cho bình luận,
+  hoặc sửa thì phải hiện vết thay đổi. Đặt mật khẩu được; mở bằng Word cũng phải đúng mật khẩu mới gỡ khoá.
+- 🔤 **Bảng chỉ mục** cuối sách: bôi đen chữ, bấm **Alt+Shift+X** để đánh dấu mục; **Tham khảo** → **Chèn bảng chỉ mục…** — hai cột,
+  xếp đúng vần tiếng Việt (A, Ă, Â, B… Đ), số trang tự cập nhật.
+- 🔢 **Đánh số dòng**: **Bố cục** → **Số dòng** — liên tục, bắt đầu lại mỗi trang hoặc mỗi phần, hiện số cách 5 dòng, bỏ số ở đoạn chọn.
+  In và xuất PDF đều có số dòng; tiện cho văn bản pháp lý, đề thi, bài văn cần chỉ ra dòng.
+
+Cách dùng ở mục [Tài liệu tham khảo, chỉ mục, số dòng, khoá chỉnh sửa](#tài-liệu-tham-khảo-chỉ-mục-số-dòng-khoá-chỉnh-sửa).
 
 **Mới ở bản 1.9.2:**
 - 📷 **Quét tài liệu bằng máy ảnh**: thẻ **Quét tài liệu** ở trang chủ → đưa tờ giấy trước webcam, hoặc bấm **Ảnh có sẵn** để chọn ảnh
@@ -494,6 +507,46 @@ iBest Office chỉ tìm các dấu hiệu hay gặp, không thay được phần
 Trang có lời đọc dài đúng bằng lời đọc; nhạc nền trong bài tự nhỏ lại khi có lời. Giọng AI tải một lần khoảng 400 MB ở lần dùng đầu
 (dùng chung với **Văn bản thành giọng nói**).
 
+### Tài liệu tham khảo, chỉ mục, số dòng, khoá chỉnh sửa
+
+![Trích dẫn [1], [2], [3] trong bài và danh mục tài liệu tham khảo kiểu Việt Nam](anh/trich-dan.jpg)
+
+**Trích dẫn và danh mục tài liệu tham khảo**
+
+1. Mở văn bản → menu **Tham khảo** → **Quản lý nguồn…** → **Thêm nguồn mới…**. Chọn loại (sách, bài tạp chí, luận văn, trang web…),
+   gõ tác giả (nhiều người cách nhau bằng dấu chấm phẩy), tên tài liệu, năm, nhà xuất bản. Ô **Xem trước** cho thấy nguồn sẽ hiện thế nào.
+   Đã có nguồn trong Google Scholar, Zotero, EndNote: bấm **Nhập BibTeX, RIS…** rồi dán vào.
+2. Đặt con trỏ ở cuối câu cần trích → **Tham khảo** → **Chèn trích dẫn** → chọn nguồn. Muốn ghi số trang: bấm chuột phải vào
+   trích dẫn → **Sửa trích dẫn…**.
+3. Đặt con trỏ ở cuối bài → **Tham khảo** → **Chèn danh mục tài liệu tham khảo**.
+4. Đổi kiểu trình bày: **Tham khảo** → **Kiểu trích dẫn** → **Việt Nam**, APA, IEEE, Harvard, MLA hay Chicago. Số trích dẫn và danh mục
+   tự sắp lại.
+
+**Bảng chỉ mục cuối sách**
+
+1. Bôi đen từ cần đưa vào chỉ mục → bấm **Alt+Shift+X** (hoặc **Tham khảo** → **Đánh dấu mục chỉ mục…**). Gõ thêm **Mục con** nếu cần,
+   rồi bấm **Đánh dấu** — hoặc **Đánh dấu tất cả** để đánh mọi chỗ có từ đó.
+2. Đặt con trỏ ở cuối văn bản → **Tham khảo** → **Chèn bảng chỉ mục…** → chọn số cột, dấu dẫn → **Chèn**.
+3. Đánh dấu thêm thì bảng tự cập nhật; bấm chuột phải vào bảng → **Cập nhật bảng chỉ mục** khi cần.
+
+**Đánh số dòng**
+
+![Bố cục → Số dòng: số nhỏ ở lề trái từng dòng, như Word](anh/so-dong.jpg)
+
+1. Menu **Bố cục** → **Số dòng** → **Liên tục**, **Bắt đầu lại mỗi trang** hoặc **Bắt đầu lại mỗi phần**.
+2. Đoạn không cần số (tên văn bản, chữ ký…): bấm vào đoạn đó → **Bố cục** → **Số dòng** → **Bỏ số dòng ở đoạn này**.
+3. Muốn hiện số cách 5 dòng, bắt đầu từ số khác hay đặt số xa chữ hơn: **Bố cục** → **Số dòng** → **Tuỳ chọn đánh số dòng…**.
+4. Tắt: **Bố cục** → **Số dòng** → **Không**.
+
+**Hạn chế chỉnh sửa (khoá văn bản)**
+
+1. Menu **Xem lại** → **Hạn chế chỉnh sửa…**.
+2. Chọn **Chỉ đọc**, **Chỉ điền biểu mẫu**, **Chỉ bình luận** hoặc **Sửa có theo dõi**. Muốn người khác không tự gỡ được: gõ mật khẩu
+   hai lần (phân biệt chữ hoa, chữ thường). Bấm **Bắt đầu bảo vệ**.
+3. Gỡ khoá: bấm **Ngừng bảo vệ** trên dải báo phía trên trang, gõ đúng mật khẩu.
+
+Lưu thành tệp Word thì trích dẫn, danh mục, chỉ mục, số dòng và khoá chỉnh sửa vẫn giữ nguyên khi mở bằng Microsoft Word.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -521,9 +574,9 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 
 ### iDoc — soạn văn bản như Word
 
-Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang và cuối văn bản, trộn thư, bảng (tự lặp hàng
+Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang và cuối văn bản, **trích dẫn và danh mục tài liệu tham khảo**, **bảng chỉ mục**, **đánh số dòng**, trộn thư, bảng (tự lặp hàng
 tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp, **sơ đồ như SmartArt**, sắp xếp và tính tổng trong bảng. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
-trả lời — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Phông chữ…*, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
+trả lời, **khoá chỉnh sửa có mật khẩu** — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Phông chữ…*, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
 **dán từ Word, Excel giữ nguyên định dạng**;
 dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
