@@ -1,25 +1,24 @@
 # iBest Office
 
-> 📢 **Thông báo 17/12/2026 — đã có bản 1.9.1**: iBest Office **báo trước tệp nguy hiểm** (tệp có macro đáng ngờ, chương trình giả
-> dạng tài liệu, virus USB giấu thư mục) và **xuất bài trình chiếu thành video**, có giọng AI đọc lời giảng. Xem cách dùng ở mục
-> [Kiểm tra tệp nguy hiểm](#kiểm-tra-tệp-nguy-hiểm) và [Xuất bài trình chiếu thành video](#xuất-bài-trình-chiếu-thành-video).
+> 📢 **Thông báo 18/12/2026 — đã có bản 1.9.2**: iBest Office **quét giấy tờ bằng máy ảnh thành PDF, Word** — chụp bằng webcam hoặc
+> chọn ảnh chụp có sẵn, tự tìm mép giấy và nắn thẳng, giữ màu dấu đỏ, chữ ký mực xanh; chụp **thẻ CCCD hai mặt** lên một trang A4.
+> Xem cách dùng ở mục [Quét tài liệu bằng máy ảnh](#quét-tài-liệu-bằng-máy-ảnh).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.1 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.2 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.1, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.2, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.1 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** đã có bản 1.9.1, tải ở nút tải Mac Intel. Máy đã cài thì trong vài giờ iBest Office tự báo — bấm
->   **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.0; bản 1.9.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
-Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, chuyển PDF
-sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
+Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **quét giấy tờ bằng máy ảnh**,
+chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
 ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
 USB giấu thư mục — iBest Office không bao giờ chạy macro.
@@ -43,8 +42,21 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.1** (17/12/2026) cho Windows, Linux và Mac chip Intel; **1.9.0** cho Mac chip Apple. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.2** (18/12/2026) cho Windows và Linux; **1.9.1** cho Mac chip Intel; **1.9.0** cho Mac chip Apple. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.2:**
+- 📷 **Quét tài liệu bằng máy ảnh**: thẻ **Quét tài liệu** ở trang chủ → đưa tờ giấy trước webcam, hoặc bấm **Ảnh có sẵn** để chọn ảnh
+  chụp bằng điện thoại (ảnh gửi qua Zalo cũng được). iBest Office tự tìm mép tờ giấy, nắn thẳng trang chụp xiên; kéo bốn góc để chỉnh
+  lại. Bật **Tự chụp** thì máy tự bấm khi thấy đủ tờ giấy và đứng yên. Cách dùng ở mục
+  [Quét tài liệu bằng máy ảnh](#quét-tài-liệu-bằng-máy-ảnh).
+- ✨ **Bốn kiểu làm rõ trang**: **Rõ nét** làm nền trắng, chữ đậm mà vẫn giữ màu dấu đỏ, chữ ký mực xanh; **Ảnh gốc**, **Xám**,
+  **Đen trắng**. Xoay, xoá, kéo đổi chỗ từng trang. Lưu thành **PDF** (đánh dấu **Nhận dạng chữ** để tìm và chép được chữ tiếng Việt)
+  hoặc **chuyển thẳng sang Word**.
+- 🪪 **Chụp thẻ CCCD**: chọn **Thẻ CCCD**, chụp mặt trước rồi mặt sau — hai mặt tự xếp lên một trang A4 đúng cỡ thật, in ra nộp hồ sơ
+  được ngay.
+- 💡 **Màn hình không tự tắt** giữa chừng khi đang trình chiếu, đọc to, ghi âm hay quét tài liệu. Máy có **màn hình cảm ứng**: chụm hai
+  ngón để phóng to, thu nhỏ trong iDoc, iSheet, iSlide.
 
 **Mới ở bản 1.9.1:**
 - 🛡️ **Báo trước tệp nguy hiểm**: tệp nhận qua Zalo, email, USB hay tải trên mạng, mở ra mà có macro đáng ngờ, chương trình nhúng bên
@@ -413,6 +425,30 @@ Cần biết trước:
 Nên soát lại một lượt so với bản PDF, nhất là các công thức dài. Công thức nào iBest Office đọc không chắc thì để nguyên hình, muốn sửa thì
 xoá hình rồi gõ lại bằng **Chèn** → **Công thức toán (iMath)…**.
 
+### Quét tài liệu bằng máy ảnh
+
+![Quét tài liệu: iBest Office tự tìm mép tờ giấy, viền xanh bám theo tờ giấy](anh/quet-tai-lieu.jpg)
+
+1. Ở trang chủ, bấm thẻ **Quét tài liệu** (hoặc **PDF** ở cột bên trái → **Quét tài liệu**). Máy Mac lần đầu hỏi quyền dùng máy
+   ảnh: bấm **Cho phép**.
+2. Đặt tờ giấy trên mặt bàn tối màu, đưa trước máy ảnh. Viền xanh bám theo mép tờ giấy là iBest Office đã thấy trang. Bấm **nút tròn**
+   để chụp; bật **Tự chụp** (góc trên bên phải) thì máy tự chụp khi tờ giấy đứng yên. Chụp tiếp các trang sau.
+   Không có webcam: bấm **Ảnh có sẵn** (góc dưới bên trái) → chọn ảnh chụp giấy tờ, chọn nhiều ảnh một lúc được.
+3. Bấm vào chồng ảnh vừa chụp để xem **danh sách trang**: kéo để đổi chỗ, bấm vào trang để sửa.
+4. **Sửa trang**: kéo bốn chấm tròn vào đúng bốn góc tờ giấy (có kính lúp giúp đặt chính xác), **Xoay trái / Xoay phải**, chọn kiểu
+   **Rõ nét** (nên dùng — giữ màu dấu đỏ, chữ ký xanh), **Ảnh gốc**, **Xám** hay **Đen trắng**. Bấm **Xong**.
+5. Đặt tên tệp ở ô phía trên, rồi bấm **Lưu PDF** (đánh dấu **Nhận dạng chữ** để PDF tìm và chép được chữ) hoặc **Sang Word** để có
+   bản Word sửa được.
+
+![Sửa trang: kéo bốn góc, chọn kiểu Rõ nét, Ảnh gốc, Xám, Đen trắng](anh/quet-sua-trang.jpg)
+
+**Thẻ CCCD, bằng lái xe:** chọn **Thẻ CCCD** ở phía trên → đặt thẻ vừa khung → chụp **mặt trước** rồi **mặt sau**. Hai mặt tự
+xếp lên một trang A4 đúng cỡ thật, in ra không bị phóng to hay thu nhỏ.
+
+Ảnh chụp chỉ nằm trên máy của bạn, không gửi đi đâu. Nhận dạng chữ cũng chạy ngay trên máy. Máy báo **Chưa được dùng máy ảnh**:
+làm theo lời chỉ dẫn hiện ngay trên màn hình (Windows: **Cài đặt** → **Quyền riêng tư và bảo mật** → **Máy ảnh** → bật quyền cho ứng
+dụng trên máy tính) rồi bấm **Thử lại**.
+
 ### Kiểm tra tệp nguy hiểm
 
 ![Kiểm tra tệp: kéo tệp lạ thả vào, mỗi tệp một dòng đỏ / vàng / xanh](anh/kiem-tra-tep.jpg)
@@ -510,6 +546,7 @@ bài thành video MP4** có giọng AI đọc lời giảng.
 
 ### iPDF — xem, sửa, chuyển đổi PDF
 
+**Quét giấy tờ, thẻ CCCD bằng máy ảnh** thành PDF, Word (cách làm ở mục [Quét tài liệu bằng máy ảnh](#quét-tài-liệu-bằng-máy-ảnh)).
 **Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, mục lục bên trái sửa được, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
 PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word

@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư — iBest Office
 
-Cập nhật: 17/12/2026
+Cập nhật: 18/12/2026
 
 iBest Office là bộ ứng dụng văn phòng (văn bản, bảng tính, trình chiếu, PDF) chạy ngay trên máy của bạn: máy tính
 Windows, Mac, Linux và điện thoại Android, iPhone.
@@ -20,6 +20,12 @@ không đọc mã nhận dạng của máy (IMEI, Android ID, mã quảng cáo�
 
 Micro chỉ dùng khi bạn bấm «Ghi âm bằng micro» để chuyển giọng nói thành chữ. Âm thanh được xử lý ngay trên máy và không
 gửi đi đâu.
+
+## Máy ảnh
+
+Máy ảnh chỉ dùng khi bạn mở «Quét tài liệu» để chụp giấy tờ thành PDF. Việc tìm mép giấy, nắn phẳng, làm rõ chữ và nhận
+dạng chữ đều chạy ngay trên máy; ảnh chụp không gửi đi đâu. Ảnh chỉ được lưu khi bạn lưu thành PDF trong ứng dụng hoặc tự
+chọn «Gửi đi», «Lưu vào điện thoại».
 
 ## Kết nối mạng
 
@@ -53,7 +59,7 @@ iBest Group — https://ibestgroup.vn
 
 # Privacy Policy — iBest Office (English)
 
-Updated: December 17, 2026
+Updated: December 18, 2026
 
 iBest Office is an office suite (documents, spreadsheets, presentations, PDF) that runs entirely on your device.
 
@@ -63,6 +69,8 @@ iBest Office is an office suite (documents, spreadsheets, presentations, PDF) th
   (IMEI, Android ID, advertising ID…).
 - **Microphone.** The microphone is used only when you tap "Record with microphone" for speech-to-text. Audio is processed
   on the device and never sent anywhere.
+- **Camera.** The camera is used only when you open "Scan document" to turn paper documents into PDF. Edge detection,
+  flattening, cleanup and text recognition all run on the device; photos are never sent anywhere.
 - **Network.** The app goes online only to: download AI models from huggingface.co and unpkg.com, one way, when you turn
   on AI features; open links you tap; and show web images that are already part of a document you open.
 - **Sharing.** Files go only to the app or folder you choose in "Send", "Save to phone" or "Open with another app".
