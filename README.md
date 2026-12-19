@@ -1,21 +1,20 @@
 # iBest Office
 
-> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.4**: iSheet có **Bộ giải (Solver)** tìm phương án tốt nhất như Excel và **xem ngắt trang** —
-> kéo đường xanh để chia trang in; **kiểm tra chính tả bắt cả cụm từ hay viết nhầm** («xử dụng» → «sử dụng»), có hộp **Chính tả (F7)**
-> trong iSheet, iSlide. Xem cách dùng ở mục
+> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.5**: iBest Office có **logo mới «iB»** — trang văn bản DOC có chấm đỏ mang micro làm chữ i,
+> hai khối XLS và PDF là hai bụng chữ B. Bản 1.9.4 ngay trước đó có **Bộ giải (Solver)**, **xem ngắt trang** trong iSheet và **kiểm tra
+> chính tả bắt cả cụm từ hay viết nhầm** — xem cách dùng ở mục
 > [Bộ giải, xem ngắt trang, chính tả theo ngữ cảnh](#bộ-giải-xem-ngắt-trang-chính-tả-theo-ngữ-cảnh).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.4 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.5 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.4, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.5, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.9.4 đã có ở nút tải Mac, kèm biểu tượng iBest Office mới. Máy đã cài 1.7.4 trở lên:
->   trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Có bản mới iBest Office 1.9.4»* — bấm **Tải về**, thoát iBest Office rồi kéo
->   bản mới đè vào **Applications**.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.4 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.4 (đã có logo mới); bản 1.9.5 cho Mac sẽ có sau, iBest Office
+>   tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.5 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -45,8 +44,14 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.4** (19/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.5** (19/12/2026) cho Windows và Linux; **1.9.4** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.5:**
+- 🎨 **Logo mới «iB»**: trang văn bản DOC có chấm đỏ mang micro làm chữ i, hai khối bảng tính XLS và PDF là hai bụng chữ B — trên biểu
+  tượng ngoài màn hình, thanh tác vụ, trang chủ và bộ cài. Biểu tượng nhỏ cũng nét, không nhoè.
+- 💌 **Thiệp mời trên điện thoại, máy tính bảng**: thiệp hiện ở trên, chạm vào chữ nào sửa chữ đó, vừa gõ vừa thấy thiệp; giữ ngón tay
+  rồi kéo mới dời chữ, chạm nhẹ chỉ để sửa.
 
 **Mới ở bản 1.9.4:**
 - 🎯 **Bộ giải (Solver)** (iSheet) như Excel: **Dữ liệu** → **Bộ giải (Solver)…** — đặt ô mục tiêu lớn nhất, nhỏ nhất hoặc bằng một số,
