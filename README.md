@@ -1,19 +1,19 @@
 # iBest Office
 
-> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.3**: iDoc có thêm **trích dẫn và danh mục tài liệu tham khảo** (kiểu Việt Nam cho luận văn,
-> APA, IEEE…), **bảng chỉ mục** cuối sách, **đánh số dòng** và **khoá chỉnh sửa có mật khẩu** — như Word. Xem cách dùng ở mục
-> [Tài liệu tham khảo, chỉ mục, số dòng, khoá chỉnh sửa](#tài-liệu-tham-khảo-chỉ-mục-số-dòng-khoá-chỉnh-sửa).
+> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.4**: iSheet có **Bộ giải (Solver)** tìm phương án tốt nhất như Excel và **xem ngắt trang** —
+> kéo đường xanh để chia trang in; **kiểm tra chính tả bắt cả cụm từ hay viết nhầm** («xử dụng» → «sử dụng»), có hộp **Chính tả (F7)**
+> trong iSheet, iSlide. Xem cách dùng ở mục
+> [Bộ giải, xem ngắt trang, chính tả theo ngữ cảnh](#bộ-giải-xem-ngắt-trang-chính-tả-theo-ngữ-cảnh).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.3 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.4 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.3, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.4, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.9.3 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
->   iBest Office hiện *«Có bản mới iBest Office 1.9.3»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.3 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.3; bản 1.9.4 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.4 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -43,8 +43,24 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.3** (19/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.4** (19/12/2026) cho Windows và Linux; **1.9.3** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.4:**
+- 🎯 **Bộ giải (Solver)** (iSheet) như Excel: **Dữ liệu** → **Bộ giải (Solver)…** — đặt ô mục tiêu lớn nhất, nhỏ nhất hoặc bằng một số,
+  chọn các ô được đổi, thêm ràng buộc (≤, =, ≥, số nguyên, 0/1). Ba cách giải: **Simplex** cho bài tuyến tính, **GRG** cho bài phi tuyến,
+  thử nhiều điểm xuất phát. Có báo cáo kết quả, báo cáo độ nhạy; lưu lời giải thành kịch bản để so các phương án. Mô hình lưu trong tệp
+  Excel, mở bằng Excel vẫn giải tiếp được.
+- 📄 **Xem ngắt trang** (iSheet): **Xem** → **Xem ngắt trang**, hoặc nút cạnh thanh thu phóng ở góc dưới bên phải. Phần ngoài vùng in tô
+  xám, mỗi trang ghi «Trang 1, Trang 2…». Kéo đường xanh để dời chỗ sang trang, kéo mép ngoài để đổi vùng in; trang dài quá khổ giấy thì
+  tự giảm tỉ lệ in cho vừa, như Excel. Lưu vào tệp Excel, mở lại vẫn ở chế độ này.
+- 🔤 **Chính tả theo ngữ cảnh**: bắt 283 lỗi hay gặp mà từng chữ vẫn đúng — «xử dụng» → «sử dụng», «chia sẽ» → «chia sẻ», «nỗ nực» →
+  «nỗ lực», «quang trọng» → «quan trọng»… Trong iDoc gạch đôi màu xanh như Word; bấm chuột phải để sửa.
+- ✅ **Hộp Chính tả (F7)** trong iSheet, iSlide như Excel, PowerPoint: lần lượt qua từng ô chữ, khung chữ, bảng, ghi chú — **Bỏ qua**,
+  **Thay đổi**, **Thay đổi tất cả**, **Thêm vào từ điển**.
+- 🛠️ Sửa: thêm trang tính mới rồi bấm **Ctrl+Z** bị báo lỗi; chữ «quốc», «quắp» bị gạch đỏ nhầm.
+
+Cách dùng ở mục [Bộ giải, xem ngắt trang, chính tả theo ngữ cảnh](#bộ-giải-xem-ngắt-trang-chính-tả-theo-ngữ-cảnh).
 
 **Mới ở bản 1.9.3:**
 - 📚 **Trích dẫn và danh mục tài liệu tham khảo** như Word: **Tham khảo** → **Chèn trích dẫn**. Thêm nguồn là sách, bài báo, luận văn,
@@ -548,6 +564,46 @@ Trang có lời đọc dài đúng bằng lời đọc; nhạc nền trong bài 
 
 Lưu thành tệp Word thì trích dẫn, danh mục, chỉ mục, số dòng và khoá chỉnh sửa vẫn giữ nguyên khi mở bằng Microsoft Word.
 
+### Bộ giải, xem ngắt trang, chính tả theo ngữ cảnh
+
+![Bộ giải: tìm số bàn, ghế, tủ cần làm để lãi nhiều nhất mà không dùng quá số gỗ, giờ công, giờ sơn có sẵn](anh/bo-giai.jpg)
+
+**Bộ giải (Solver) — tìm phương án tốt nhất**
+
+Ví dụ: xưởng làm bàn, ghế, tủ; mỗi thứ lãi khác nhau, tốn gỗ, giờ công, giờ sơn khác nhau. Làm mỗi thứ bao nhiêu chiếc thì lãi nhiều nhất?
+
+1. Gõ bảng như hình: hàng **Số lượng** để số 0 — đây là các ô Bộ giải sẽ điền. Ô **Tổng lãi** là công thức tính từ số lượng, ví dụ
+   `=SUMPRODUCT(B4:D4,B5:D5)`. Mỗi nguồn lực có ô **Dùng hết** (công thức) và ô **Có sẵn**.
+2. Bấm vào ô Tổng lãi → menu **Dữ liệu** → **Bộ giải (Solver)…**. Ô **Đặt mục tiêu** đã điền sẵn; chọn **Lớn nhất**.
+3. Bấm vào ô **Bằng cách đổi các ô biến** rồi kéo chọn các ô Số lượng trên bảng.
+4. Bấm **Thêm…** cho từng điều kiện: «Dùng hết **<=** Có sẵn»; số lượng là **số nguyên**…
+5. Bấm **Giải**. Bộ giải điền số vào bảng và báo kết quả: chọn **Giữ lời giải** hoặc **Trả lại giá trị cũ**. Đánh dấu **Báo cáo kết quả**,
+   **Báo cáo độ nhạy** để có thêm trang báo cáo.
+
+Bài có nhân, chia giữa các ô biến (ví dụ giá × số lượng khi giá cũng đổi) thì chọn **Phương pháp giải** là **GRG phi tuyến**.
+
+**Xem ngắt trang**
+
+![Xem ngắt trang: ngoài vùng in tô xám, giữa mỗi trang ghi «Trang 1, Trang 2…», đường xanh là chỗ sang trang](anh/xem-ngat-trang.jpg)
+
+1. Mở bảng tính → menu **Xem** → **Xem ngắt trang** (hoặc nút thứ hai cạnh thanh thu phóng, góc dưới bên phải).
+2. Đường xanh gạch là chỗ iBest Office tự chia trang; đường xanh liền là chỗ bạn tự đặt. Rê chuột lên đường đến khi con trỏ đổi hình
+   thì kéo để dời; kéo ra khỏi vùng in để bỏ.
+3. Kéo đường viền ngoài cùng để đổi vùng in — chỉ phần nền trắng được in.
+4. Bấm chuột phải vào một ô → **Ngắt trang tại ô…** để thêm chỗ sang trang. Chọn một vùng rồi chuột phải → **Chỉ in vùng đang chọn**.
+5. Về như cũ: **Xem** → **Thường** (hoặc nút đầu tiên cạnh thanh thu phóng).
+
+**Chính tả theo ngữ cảnh, hộp Chính tả (F7)**
+
+![iDoc: cụm từ viết nhầm gạch đôi màu xanh, bấm chuột phải để chọn cách viết đúng](anh/chinh-ta.jpg)
+
+- iDoc kiểm tra ngay khi gõ: từ sai gạch **lượn sóng đỏ**; cụm từ hay viết nhầm (chữ nào cũng đúng nhưng ghép lại sai, như «xử dụng»,
+  «chia sẽ») gạch **đôi màu xanh**. Bấm chuột phải vào chỗ gạch → chọn cách viết đúng, hoặc **Bỏ qua cụm từ này**.
+- iSheet, iSlide: bấm **F7** (hoặc **Xem lại** → **Chính tả…** trong iSheet, **Chỉnh sửa** → **Chính tả…** trong iSlide). Hộp
+  **Chính tả tiếng Việt** đưa tới từng chỗ sai và hiện cả câu chứa nó: chọn gợi ý → **Thay đổi** (hoặc **Thay đổi tất cả**); **Bỏ qua**,
+  **Bỏ qua tất cả**; **Thêm vào từ điển** cho tên riêng, từ chuyên ngành.
+- iSheet: chọn sẵn nhiều ô rồi mới bấm F7 thì chỉ kiểm trong vùng đó.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -576,7 +632,7 @@ Bấm **Cài đặt** (dưới cùng thanh bên trái):
 ### iDoc — soạn văn bản như Word
 
 Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và chân trang, mục lục tự động, đánh số trang, chú thích cuối trang và cuối văn bản, **trích dẫn và danh mục tài liệu tham khảo**, **bảng chỉ mục**, **đánh số dòng**, trộn thư, bảng (tự lặp hàng
-tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp, **sơ đồ như SmartArt**, sắp xếp và tính tổng trong bảng. Kiểm tra chính tả tiếng Việt. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
+tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp, **sơ đồ như SmartArt**, sắp xếp và tính tổng trong bảng. Kiểm tra chính tả tiếng Việt, **bắt cả cụm từ hay viết nhầm**. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
 trả lời, **khoá chỉnh sửa có mật khẩu** — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Phông chữ…*, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
 **dán từ Word, Excel giữ nguyên định dạng**;
 dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
@@ -585,8 +641,8 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 ### iSheet — bảng tính như Excel
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
-tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
-lập in, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
+tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **Bộ giải (Solver)**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
+lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
 
@@ -643,6 +699,7 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Ctrl+E** | Sửa chữ, ảnh có sẵn trong tệp PDF (iPDF) |
 | **Ctrl+H** | Tìm và thay thế (iPDF: thay trong cả tệp) |
 | **Alt+=** | Gõ công thức toán iMath (iDoc) |
+| **F7** | Kiểm tra chính tả (iSheet, iSlide: mở hộp Chính tả; iDoc: tới lỗi tiếp theo) |
 | **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
 | **Ctrl+D** | Hộp Phông chữ (iDoc) |
 | **Ctrl+Shift+8** | Hiện / ẩn dấu định dạng ¶ (iDoc) |
