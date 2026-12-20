@@ -1,24 +1,25 @@
 # iBest Office
 
-> 📢 **Thông báo 20/12/2026 — đã có bản 1.9.6**: **biểu đồ như Excel 2016** — thêm **thác nước, phễu, dạng cây, nắng chiếu, tần suất,
-> Pareto, hộp và râu**, **bong bóng**, **cổ phiếu** (vẽ nến, có khối lượng) và **biểu đồ 3D**, dùng được trong iSheet, iDoc, iSlide; lưu
-> vào tệp Excel, Word, PowerPoint rồi mở bằng Microsoft Office vẫn sửa tiếp được. Xem cách dùng ở mục
-> [Biểu đồ mới: thác nước, Pareto, cổ phiếu, 3D](#biểu-đồ-mới-thác-nước-pareto-cổ-phiếu-3d).
+> 📢 **Thông báo 21/12/2026 — đã có bản 1.9.7**: **bảng tổng hợp (PivotTable) như Excel** — **nhóm số theo khoảng**, nhóm ngày theo
+> tuần, **nhóm tự đặt** (gộp vài tỉnh thành «Miền Bắc»), **trường tính toán** (= Doanh thu − Chi phí), đủ 15 kiểu **«Hiển thị giá trị»**
+> (% tổng, chênh lệch, cộng dồn, xếp hạng…), **biểu đồ tổng hợp** và **bộ lọc nút bấm (Slicer)**. Lưu vào tệp Excel rồi mở bằng Microsoft
+> Excel vẫn dùng tiếp được. Xem cách dùng ở mục
+> [Bảng tổng hợp: nhóm, trường tính toán, biểu đồ, bộ lọc nút bấm](#bảng-tổng-hợp-nhóm-trường-tính-toán-biểu-đồ-bộ-lọc-nút-bấm).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.6 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.7 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.6, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.7, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.6 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.6 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.7 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.7 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
-Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **quét giấy tờ bằng máy ảnh**,
+Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable, Slicer), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **quét giấy tờ bằng máy ảnh**,
 chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
 ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
@@ -43,8 +44,22 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.6** (20/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.7** (21/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.7:**
+- 🗂️ **Nhóm trong bảng tổng hợp** như Excel: **nhóm số theo khoảng** (0–99, 100–199…), nhóm ngày theo **tuần** hoặc theo số ngày, chọn vài
+  mục rồi **Nhóm** để gộp thành nhóm tự đặt tên (ví dụ Hà Nội, Hải Phòng, Quảng Ninh → «Miền Bắc»); đổi tên, rã nhóm lúc nào cũng được.
+- 🧮 **Trường tính toán**: gõ công thức bằng tên cột, ví dụ `= Doanh thu - Chi phí` — tính trên số tổng như Excel.
+- 📐 Đủ 15 kiểu **«Hiển thị giá trị»**: % của tổng cộng, % tổng hàng / cột, % của nhóm cha, % so với một mục, chênh lệch và % chênh lệch
+  (so với mục trước hoặc một mục chọn sẵn), cộng dồn, xếp hạng, chỉ số.
+- 📊 **Biểu đồ tổng hợp (PivotChart)**: một nút bấm là có biểu đồ của bảng; đổi trường, lọc, nhóm thì biểu đồ vẽ lại theo.
+- 🔘 **Bộ lọc nút bấm (Slicer)**: mỗi cột một khung nút — bấm là lọc, giữ Ctrl để chọn thêm, mục hết số liệu hiện mờ; lọc được cả cột không
+  nằm trên bảng.
+- 📂 Lưu vào tệp **.xlsx** là PivotTable, PivotChart, Slicer thật — mở bằng Excel vẫn dùng tiếp được; tệp Excel có những thứ này nay mở ra
+  sửa tiếp được trong iSheet (trước đây chỉ giữ số đã tính).
+
+Cách dùng ở mục [Bảng tổng hợp: nhóm, trường tính toán, biểu đồ, bộ lọc nút bấm](#bảng-tổng-hợp-nhóm-trường-tính-toán-biểu-đồ-bộ-lọc-nút-bấm).
 
 **Mới ở bản 1.9.6:**
 - 📊 **Bảy kiểu biểu đồ mới như Excel 2016**: **thác nước**, **phễu**, **dạng cây**, **nắng chiếu**, **tần suất** (histogram), **Pareto**,
@@ -660,6 +675,63 @@ Bài có nhân, chia giữa các ô biến (ví dụ giá × số lượng khi g
 Lưu vào tệp Excel, Word, PowerPoint rồi mở bằng Microsoft Office vẫn sửa tiếp được: bảy kiểu mới cần Office 2016 trở lên (Word, PowerPoint
 cũ hơn hiện ảnh của biểu đồ, Excel cũ hơn báo cần bản mới); bong bóng, cổ phiếu, 3D mở được từ Office 2007.
 
+### Bảng tổng hợp: nhóm, trường tính toán, biểu đồ, bộ lọc nút bấm
+
+![iSheet: bảng tổng hợp doanh thu theo vùng có trường tính toán «Lợi nhuận», biểu đồ tổng hợp và hai bộ lọc nút bấm Mặt hàng, Tỉnh](anh/tong-hop-bo-loc.jpg)
+
+**Tạo bảng tổng hợp** (như PivotTable của Excel)
+
+1. Gõ hoặc dán bảng số liệu, hàng đầu là tên cột. Bấm vào một ô trong bảng.
+2. Menu **Dữ liệu** → **Tạo bảng tổng hợp…** → chọn chỗ đặt bảng (**Trang tính mới** hoặc trang đang mở) → **Tạo bảng**.
+3. Ngăn **Trường của bảng tổng hợp** hiện bên phải: đánh dấu tên cột, hoặc kéo tên cột vào ô **Hàng**, **Cột**, **Giá trị**, **Bộ lọc**.
+   Lỡ đóng ngăn thì bấm chuột phải vào bảng → **Hiện danh sách trường**.
+
+**Nhóm dữ liệu**
+
+- **Nhóm số theo khoảng** (tuổi, điểm, số tiền…): trong ngăn bên phải, bấm mũi tên ▾ cạnh trường số ở ô **Hàng** → **Nhóm theo khoảng…**
+  → gõ **Bắt đầu từ**, **Kết thúc ở**, **Mỗi nhóm rộng** (ví dụ 100 thì thành 0–99, 100–199…) → **Nhóm**.
+- **Nhóm ngày**: ▾ cạnh trường ngày → **Nhóm ngày theo** → tháng, quý, năm… hoặc **Tuần (7 ngày)**, **Số ngày…**.
+- **Nhóm tự đặt**: trên bảng, giữ **Ctrl** rồi bấm chọn vài nhãn (ví dụ Hà Nội, Hải Phòng) → chuột phải → **Nhóm 2 mục đã chọn** (hoặc
+  bấm **Shift + Alt + →**). Các mục đó gộp thành «Nhóm1», bảng có thêm một trường mới (ví dụ «Tỉnh2») chứa các nhóm. Đổi tên nhóm: bấm ▾
+  cạnh trường nhóm ở ngăn bên phải → **Sửa các nhóm…**. Muốn rã: chọn nhãn của nhóm → chuột phải → **Bỏ nhóm** (hoặc **Shift + Alt + ←**).
+
+**Trường tính toán**
+
+1. Bấm **Trường tính toán…** ở ngăn bên phải.
+2. Gõ **Tên trường** (ví dụ *Lợi nhuận*) và công thức bằng tên cột, ví dụ `= Doanh thu - Chi phí` (bấm tên cột ở dưới để chèn cho nhanh) →
+   **Thêm**.
+3. Số được tính trên tổng như Excel: lợi nhuận của một miền = tổng doanh thu − tổng chi phí của miền đó. Muốn sửa công thức: ▾ cạnh trường →
+   **Sửa công thức…**.
+
+**Hiển thị giá trị** (phần trăm, chênh lệch, xếp hạng…)
+
+![Ngăn danh sách trường: thực đơn «Hiển thị giá trị» có 15 kiểu như Excel](anh/tong-hop-hien-thi.jpg)
+
+- Bấm ▾ cạnh trường ở ô **Giá trị** → **Hiển thị giá trị** → chọn **% của tổng cộng**, **% của tổng hàng**, **% của tổng cột**, **% của
+  nhóm cha**, **Chênh lệch so với…**, **Cộng dồn theo…**, **Xếp hạng lớn → nhỏ…**, **Chỉ số**…
+- Kiểu có dấu «…» hỏi thêm trường gốc và mục gốc — ví dụ **Chênh lệch so với…** với mục gốc **(mục trước)** để xem từng tháng tăng hay
+  giảm so với tháng trước.
+
+**Biểu đồ tổng hợp**
+
+- Bấm **Biểu đồ tổng hợp** ở ngăn bên phải (hoặc chuột phải vào bảng → **Chèn biểu đồ tổng hợp**). Biểu đồ vẽ theo đúng bảng: đổi trường,
+  lọc, nhóm thì biểu đồ đổi theo.
+- Bấm đúp vào biểu đồ để đổi kiểu, màu, tiêu đề. Dùng được cột, thanh, đường, miền, tròn, vành khuyên, mạng nhện — như Excel.
+
+**Bộ lọc nút bấm (Slicer)**
+
+1. Bấm vào bảng tổng hợp → **Bộ lọc nút bấm…** ở ngăn bên phải (hoặc menu **Chèn** → **Bộ lọc nút bấm (slicer)…**).
+2. Đánh dấu các cột muốn lọc → **Chèn**. Mỗi cột thành một khung nút, kéo đặt đâu cũng được. Lọc được cả cột không nằm trên bảng.
+3. Bấm một nút: bảng (và biểu đồ) chỉ còn mục đó. Giữ **Ctrl** rồi bấm để chọn thêm hoặc bỏ bớt, hoặc bật nút **Chọn nhiều mục** ở đầu
+   khung để khỏi giữ Ctrl. Nút **Bỏ lọc** trả lại tất cả. Bấm nhầm thì **Ctrl + Z**.
+4. Mục không còn số liệu hiện **mờ** và xếp xuống cuối — ví dụ chọn Vở, Bút thì Quảng Ninh (chỉ bán cặp sách) mờ đi.
+5. Chuột phải vào khung: **Số cột nút**, **Cài đặt bộ lọc…** (đổi tiêu đề), **Xoá bộ lọc nút bấm**. Xoá khung thì bảng vẫn giữ phần đang
+   lọc, giống Excel.
+
+Lưu thành tệp **.xlsx**: bảng tổng hợp, biểu đồ tổng hợp, bộ lọc nút bấm đều là của Excel thật — mở bằng Excel 2010 trở lên dùng tiếp được
+(Excel 2007 thấy khung chữ thay cho bộ lọc nút bấm). Chưa làm được: bộ lọc nút bấm cho cột đang nhóm theo ngày hoặc theo khoảng số, bộ lọc
+nút bấm của bảng thường (Table), dòng thời gian (timeline).
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -697,7 +769,7 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 ### iSheet — bảng tính như Excel
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
-tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **Bộ giải (Solver)**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, **17 kiểu biểu đồ** (cả thác nước, Pareto, hộp và râu, cổ phiếu, 3D), thiết
+tổng hợp **PivotTable** kéo thả (nhóm theo khoảng, nhóm tự đặt, **trường tính toán**, % tổng, xếp hạng, **biểu đồ tổng hợp**, **bộ lọc nút bấm Slicer**), **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **Bộ giải (Solver)**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, **17 kiểu biểu đồ** (cả thác nước, Pareto, hộp và râu, cổ phiếu, 3D), thiết
 lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
