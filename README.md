@@ -1,20 +1,19 @@
 # iBest Office
 
-> 📢 **Thông báo 19/12/2026 — đã có bản 1.9.5**: iBest Office có **logo mới «iB»** — trang văn bản DOC có chấm đỏ mang micro làm chữ i,
-> hai khối XLS và PDF là hai bụng chữ B. Bản 1.9.4 ngay trước đó có **Bộ giải (Solver)**, **xem ngắt trang** trong iSheet và **kiểm tra
-> chính tả bắt cả cụm từ hay viết nhầm** — xem cách dùng ở mục
-> [Bộ giải, xem ngắt trang, chính tả theo ngữ cảnh](#bộ-giải-xem-ngắt-trang-chính-tả-theo-ngữ-cảnh).
+> 📢 **Thông báo 20/12/2026 — đã có bản 1.9.6**: **biểu đồ như Excel 2016** — thêm **thác nước, phễu, dạng cây, nắng chiếu, tần suất,
+> Pareto, hộp và râu**, **bong bóng**, **cổ phiếu** (vẽ nến, có khối lượng) và **biểu đồ 3D**, dùng được trong iSheet, iDoc, iSlide; lưu
+> vào tệp Excel, Word, PowerPoint rồi mở bằng Microsoft Office vẫn sửa tiếp được. Xem cách dùng ở mục
+> [Biểu đồ mới: thác nước, Pareto, cổ phiếu, 3D](#biểu-đồ-mới-thác-nước-pareto-cổ-phiếu-3d).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.5 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.6 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.5, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.6, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 1.9.5 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
->   iBest Office hiện *«Có bản mới iBest Office 1.9.5»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.5 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.6 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.6 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -44,8 +43,21 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.5** (19/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.6** (20/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.6:**
+- 📊 **Bảy kiểu biểu đồ mới như Excel 2016**: **thác nước**, **phễu**, **dạng cây**, **nắng chiếu**, **tần suất** (histogram), **Pareto**,
+  **hộp và râu** — chèn, sửa được trong iSheet, iDoc, iSlide. Tần suất tự chia khoảng như Excel; hộp và râu có trung bình, điểm ngoại lai.
+  Lưu ra tệp là biểu đồ thật của Office: mở bằng Excel, Word, PowerPoint 2016 trở lên vẫn sửa tiếp được.
+- 🫧 **Biểu đồ bong bóng**: mỗi điểm thêm cột **Kích thước**, bong bóng to nhỏ theo số; có thanh chỉnh cỡ bong bóng.
+- 📈 **Biểu đồ cổ phiếu** như Excel: giá cao, thấp, đóng cửa; có giá mở cửa thì vẽ **nến** (ngày tăng thân rỗng, ngày giảm tô đậm, đổi màu
+  được); có **khối lượng** giao dịch thì cột khối lượng nằm mờ phía sau, giá đọc ở trục bên phải.
+- 🧊 **Biểu đồ 3D**: cột, thanh, đường, miền, tròn 3D, cột 3D xếp lớp; kéo thanh **Góc nhìn từ trên xuống**, **Góc xoay ngang** để xoay.
+  iSheet có sẵn **Cột 3D**, **Tròn 3D** ở nút chèn biểu đồ.
+- 📂 Tệp Excel, Word, PowerPoint có biểu đồ 3D, cổ phiếu, bong bóng nay mở ra thấy đúng hình và sửa được (trước đây chỉ giữ nguyên trong tệp).
+
+Cách dùng ở mục [Biểu đồ mới: thác nước, Pareto, cổ phiếu, 3D](#biểu-đồ-mới-thác-nước-pareto-cổ-phiếu-3d).
 
 **Mới ở bản 1.9.5:**
 - 🎨 **Logo mới «iB»**: trang văn bản DOC có chấm đỏ mang micro làm chữ i, hai khối bảng tính XLS và PDF là hai bụng chữ B — trên biểu
@@ -611,6 +623,43 @@ Bài có nhân, chia giữa các ô biến (ví dụ giá × số lượng khi g
   **Bỏ qua tất cả**; **Thêm vào từ điển** cho tên riêng, từ chuyên ngành.
 - iSheet: chọn sẵn nhiều ô rồi mới bấm F7 thì chỉ kiểm trong vùng đó.
 
+### Biểu đồ mới: thác nước, Pareto, cổ phiếu, 3D
+
+![Hộp Chèn biểu đồ: hàng trên là 17 kiểu biểu đồ, bảng số liệu bên trái, hình xem trước bên phải](anh/bieu-do-chon-kieu.jpg)
+
+**Trong iDoc, iSlide**
+
+1. Menu **Chèn** → **Biểu đồ…**.
+2. Bấm vào kiểu muốn dùng ở hàng trên cùng: **Thác nước**, **Phễu**, **Dạng cây**, **Nắng chiếu**, **Tần suất**, **Pareto**, **Hộp và râu**,
+   **Bong bóng**, **Cổ phiếu**… Kiểu nào cũng có sẵn số liệu mẫu để xem hình ra sao.
+3. Muốn hình 3D: chọn **Cột đứng** (hoặc **Thanh ngang**, **Đường**, **Miền**, **Tròn**) rồi chọn ở ô ngay dưới hàng kiểu, ví dụ
+   **Cột 3D cạnh nhau**, **Cột 3D xếp lớp**, **Tròn 3D**. Thẻ **Hiển thị** có thanh **Góc nhìn từ trên xuống**, **Góc xoay ngang** để xoay hình.
+4. Gõ số liệu của bạn vào bảng bên trái (hoặc chép bảng trong Excel rồi bấm **Dán cả bảng**). Hình bên phải đổi theo ngay.
+5. Bấm **Chèn biểu đồ**. Muốn sửa lại: bấm đúp vào biểu đồ.
+
+**Trong iSheet**
+
+![iSheet: biểu đồ cổ phiếu có khối lượng (nến trắng là ngày tăng, nến đen là ngày giảm) và biểu đồ Pareto lý do khách phàn nàn](anh/bieu-do-isheet.jpg)
+
+1. Gõ bảng số liệu, hàng đầu là tên cột. Kéo chọn cả bảng.
+2. Bấm nút **Chèn biểu đồ từ vùng đang chọn** trên thanh công cụ (hoặc menu **Chèn** → **Biểu đồ**) rồi chọn kiểu. Có sẵn **Cột 3D**,
+   **Tròn 3D**; các kiểu 3D khác chọn trong hộp sửa.
+3. Biểu đồ đi theo ô: sửa số trong bảng thì hình đổi theo. Bấm đúp vào biểu đồ để sửa tiêu đề, màu, kiểu.
+
+**Bảng số liệu cho từng kiểu**
+
+- **Cổ phiếu**: các cột theo thứ tự **Ngày**, (**Khối lượng**), (**Mở cửa**), **Cao nhất**, **Thấp nhất**, **Đóng cửa**. Có cột Mở cửa thì
+  vẽ nến: thân trắng là ngày tăng, thân đen là ngày giảm (đổi màu ở thẻ **Chuỗi và màu**).
+- **Bong bóng**: cột đầu là số trục ngang; sau đó từng cặp cột: số trục đứng rồi **cỡ bong bóng**.
+- **Tần suất**, **hộp và râu**: chỉ cần một cột số (điểm thi, cân nặng…) — iBest Office tự chia khoảng, tự tính trung vị, tứ phân vị.
+- **Pareto**: một cột tên (lý do, lỗi…) và một cột số lần — tự xếp từ nhiều đến ít; đường cam là phần trăm cộng dồn.
+- **Thác nước**: số dương là tăng, số âm là giảm. Ở thẻ **Chuỗi và màu**, đánh dấu **Cột tổng** cho các mục như Đầu kỳ, Cuối kỳ để cột
+  đó đứng từ 0.
+- **Dạng cây**, **nắng chiếu**: các cột chữ ở đầu là các cấp nhóm (ví dụ Miền → Tỉnh), cột cuối là số.
+
+Lưu vào tệp Excel, Word, PowerPoint rồi mở bằng Microsoft Office vẫn sửa tiếp được: bảy kiểu mới cần Office 2016 trở lên (Word, PowerPoint
+cũ hơn hiện ảnh của biểu đồ, Excel cũ hơn báo cần bản mới); bong bóng, cổ phiếu, 3D mở được từ Office 2007.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -648,7 +697,7 @@ báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 ### iSheet — bảng tính như Excel
 
 428 hàm (SUMIFS, XLOOKUP, FILTER, LET, LAMBDA, thống kê, tài chính PMT, NPV, IRR…, cả DOCSO đọc số thành chữ cho hoá đơn), bảng
-tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **Bộ giải (Solver)**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, biểu đồ, thiết
+tổng hợp **PivotTable** kéo thả, **tổng phụ**, **nhóm hàng / cột** thu gọn được, xoay chữ trong ô, lọc dữ liệu và **lọc nâng cao**, **bảng dữ liệu What-If**, **kịch bản**, **Bộ giải (Solver)**, **biểu đồ nhỏ trong ô (Sparkline)**, sơ đồ, định dạng có điều kiện, danh sách thả xuống, **gõ nhanh tự hoàn thành**, ẩn hàng / cột, tên vùng, **17 kiểu biểu đồ** (cả thác nước, Pareto, hộp và râu, cổ phiếu, 3D), thiết
 lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nhỏ bằng Ctrl + lăn chuột. Mượt với sổ tính hàng chục nghìn dòng.
 
 ![iSheet bảng tính](anh/isheet.jpg)
