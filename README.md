@@ -1,20 +1,19 @@
 # iBest Office
 
-> 📢 **Thông báo 21/12/2026 — đã có bản 1.9.7**: **bảng tổng hợp (PivotTable) như Excel** — **nhóm số theo khoảng**, nhóm ngày theo
-> tuần, **nhóm tự đặt** (gộp vài tỉnh thành «Miền Bắc»), **trường tính toán** (= Doanh thu − Chi phí), đủ 15 kiểu **«Hiển thị giá trị»**
-> (% tổng, chênh lệch, cộng dồn, xếp hạng…), **biểu đồ tổng hợp** và **bộ lọc nút bấm (Slicer)**. Lưu vào tệp Excel rồi mở bằng Microsoft
-> Excel vẫn dùng tiếp được. Xem cách dùng ở mục
-> [Bảng tổng hợp: nhóm, trường tính toán, biểu đồ, bộ lọc nút bấm](#bảng-tổng-hợp-nhóm-trường-tính-toán-biểu-đồ-bộ-lọc-nút-bấm).
+> 📢 **Thông báo 21/12/2026 — đã có bản 1.9.8**: **trình chiếu ra tivi, máy chiếu như PowerPoint** — cắm tivi, bấm **Windows + P** →
+> **Mở rộng**, bấm **Trình chiếu** là trang chiếu hiện trên tivi, còn laptop hiện **cửa sổ người thuyết trình** (trang kế tiếp, ghi chú,
+> đồng hồ, bút vẽ). Có nút **Đổi màn hình**; rút dây tivi giữa chừng thì chiếu tiếp trên laptop. Xem cách dùng ở mục
+> [Trình chiếu ra tivi, máy chiếu](#trình-chiếu-ra-tivi-máy-chiếu).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.7 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.8 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.7, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.8, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.7 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.7 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.8 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.8 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -44,8 +43,18 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.7** (21/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.8** (21/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.8:**
+- 📺 **Trình chiếu ra tivi, máy chiếu** như PowerPoint: cắm tivi kiểu **Mở rộng** (Windows + P) rồi bấm **Trình chiếu** — trang chiếu lên
+  tivi, laptop hiện cửa sổ người thuyết trình (trang đang chiếu, trang kế tiếp, ghi chú, đồng hồ, bút vẽ). Chiếu xong cửa sổ về đúng chỗ
+  cũ. Trước đây trang chiếu hiện trên laptop, tivi chỉ thấy màn hình nền.
+- 🔁 Nút **Đổi màn hình** khi trang chiếu lên nhầm bên; rút dây tivi giữa chừng thì chiếu tiếp trên laptop; menu **Trình chiếu** →
+  **Chiếu trên màn hình** để chọn hẳn màn hình nào.
+- ✏️ Đang cầm bút vẽ khi chiếu, **Esc** chỉ cất bút (trước đây thoát luôn buổi chiếu); bấm **Esc** lần nữa mới thoát.
+
+Cách dùng ở mục [Trình chiếu ra tivi, máy chiếu](#trình-chiếu-ra-tivi-máy-chiếu).
 
 **Mới ở bản 1.9.7:**
 - 🗂️ **Nhóm trong bảng tổng hợp** như Excel: **nhóm số theo khoảng** (0–99, 100–199…), nhóm ngày theo **tuần** hoặc theo số ngày, chọn vài
@@ -732,6 +741,32 @@ Lưu thành tệp **.xlsx**: bảng tổng hợp, biểu đồ tổng hợp, b�
 (Excel 2007 thấy khung chữ thay cho bộ lọc nút bấm). Chưa làm được: bộ lọc nút bấm cho cột đang nhóm theo ngày hoặc theo khoảng số, bộ lọc
 nút bấm của bảng thường (Table), dòng thời gian (timeline).
 
+### Trình chiếu ra tivi, máy chiếu
+
+![iSlide: menu Trình chiếu → Chiếu trên màn hình, có Tự động, Màn hình 1 (màn hình chính) và Màn hình 2 là tivi phòng họp](anh/trinh-chieu-man-hinh.jpg)
+
+1. Cắm dây HDMI từ máy tính vào tivi (hoặc máy chiếu). Trên điều khiển tivi chọn đúng cổng HDMI vừa cắm.
+2. Trên máy tính bấm phím **Windows + P** → chọn **Mở rộng**. (Chọn **Nhân bản** thì tivi và laptop hiện y hệt nhau — vẫn chiếu được,
+   nhưng không có cửa sổ người thuyết trình riêng.)
+3. Mở bài trình chiếu trong iBest Office → bấm nút **Trình chiếu** (hoặc phím **F5**). Trang chiếu hiện toàn màn hình trên tivi, laptop
+   hiện **cửa sổ người thuyết trình**.
+4. Cửa sổ người thuyết trình có trang đang chiếu, trang tiếp theo, ghi chú của bạn, đồng hồ; nút **‹ Trước**, **Sau ›**, **Bút**,
+   **Laser**, **Màn hình đen**. Phím mũi tên, dấu cách vẫn dùng như thường.
+5. Trang chiếu lên nhầm bên (hiện trên laptop thay vì tivi): bấm **Đổi màn hình**.
+6. Chiếu xong bấm **Kết thúc** (hoặc phím **Esc**): cửa sổ iBest Office trở lại laptop như cũ.
+
+![Cửa sổ người thuyết trình trên laptop: trang đang chiếu, trang tiếp theo, ghi chú, đồng hồ, nút Đổi màn hình](anh/nguoi-thuyet-trinh.jpg)
+
+- Muốn chọn hẳn màn hình nào: menu **Trình chiếu** → **Chiếu trên màn hình** → chọn màn hình đó. Để **Tự động** thì iBest Office tự tìm
+  tivi, máy chiếu. Menu ghi *«Mới thấy một màn hình»* nghĩa là máy chưa nhận tivi hoặc đang để **Nhân bản**: bấm lại **Windows + P** →
+  **Mở rộng**.
+- Không muốn cửa sổ người thuyết trình: bấm menu **Trình chiếu** → bỏ dấu ở **Cửa sổ người thuyết trình khi có hai màn hình**.
+- Rút dây tivi giữa chừng thì trang chiếu tự về laptop, buổi chiếu không bị tắt.
+- **Tập dượt, bấm giờ từng trang** vẫn chiếu ngay trên laptop (để tập một mình).
+- Đang cầm bút vẽ, bấm **Esc** lần đầu chỉ cất bút; bấm lần nữa mới thoát.
+- Máy Mac: cắm tivi rồi vào **Cài đặt hệ thống** → **Màn hình**, để tivi làm màn hình mở rộng (không chọn phản chiếu). Bản Mac có cách
+  chiếu này từ bản Mac 1.9.8.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -777,7 +812,7 @@ lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nh
 ### iSlide — trình chiếu như PowerPoint
 
 6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
-hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. Trình chiếu toàn màn hình kèm cửa sổ người thuyết trình, **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
+hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. **Trình chiếu ra tivi, máy chiếu** (trang chiếu lên tivi, cửa sổ người thuyết trình ở lại laptop), **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
 bài thành video MP4** có giọng AI đọc lời giảng.
 
 ![iSlide trình chiếu](anh/islide.jpg)
