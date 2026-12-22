@@ -1,19 +1,19 @@
 # iBest Office
 
-> 📢 **Thông báo 22/12/2026 — đã có bản 1.9.9**: **chữ nghệ thuật trong trình chiếu, như WordArt của PowerPoint** — bấm nút chữ
-> **A** (hoặc **Chèn** → **Chữ nghệ thuật…**), chọn một trong 15 kiểu có sẵn rồi gõ chữ: chữ chuyển màu vàng, bạc, cầu vồng, chữ viền,
-> chữ rỗng, bóng đổ, hào quang. Tự chỉnh **Tô chữ**, **Viền chữ**, **Hiệu ứng chữ**; tệp PowerPoint có chữ nghệ thuật nay mở ra hiện
-> đúng. Xem cách dùng ở mục [Chữ nghệ thuật trong trình chiếu](#chữ-nghệ-thuật-trong-trình-chiếu).
+> 📢 **Thông báo 22/12/2026 — đã có bản 2.0.0**: **chữ uốn cong như WordArt của PowerPoint** — chọn khung chữ → menu
+> **Định dạng** → **Chữ uốn cong…**, chọn một trong 40 kiểu: vòng cung, vòng tròn, sóng, phồng, thắt, tam giác, ống tròn, nghiêng…
+> Chữ vẫn giữ màu, chuyển màu, viền, bóng; tệp PowerPoint có chữ uốn cong nay mở ra hiện đúng hình dạng. Xem cách dùng ở mục
+> [Chữ uốn cong](#chữ-uốn-cong).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.9 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.0 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.9, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.0, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.9 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.9 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 2.0.0 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.0 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -43,8 +43,20 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.9** (22/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **2.0.0** (22/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 2.0.0:**
+- 🌈 **Chữ uốn cong** như WordArt của PowerPoint: chọn khung chữ → **Định dạng** → **Chữ uốn cong…** (hoặc nút **Chữ uốn cong…** trong
+  bảng Chữ nghệ thuật, hay bấm chuột phải), chọn một trong 40 kiểu — 4 kiểu chạy theo đường (vòng cung lên, vòng cung xuống, vòng tròn,
+  nút tròn) và 36 kiểu uốn (sóng, phồng, thắt, tam giác, mũi nhọn, ống tròn, nhỏ dần, nghiêng, bậc thang…).
+- ✍️ Chữ uốn vẫn giữ màu, chuyển màu, viền, bóng, hào quang. Bấm đúp để sửa: chữ hiện thẳng cho dễ gõ, sửa xong tự uốn lại. Trình chiếu,
+  in, xuất PDF đều hiện chữ uốn; chổi định dạng chép được cả kiểu uốn.
+- 📂 Tệp PowerPoint có chữ uốn cong nay mở ra hiện đúng hình dạng, lưu lại vẫn giữ (trước đây chữ hiện thẳng và mất kiểu uốn khi lưu);
+  chữ nghệ thuật trong tệp **.ppt** đời cũ cũng uốn theo.
+- 📱 Ứng dụng trên điện thoại màn hẹp (cả máy gập): trang chủ thấy đủ 6 ô tạo tài liệu, phủ hết bề ngang màn hình.
+
+Cách dùng ở mục [Chữ uốn cong](#chữ-uốn-cong).
 
 **Mới ở bản 1.9.9:**
 - 🅰️ **Chữ nghệ thuật** như WordArt của PowerPoint: nút chữ **A** trên thanh công cụ hoặc **Chèn** → **Chữ nghệ thuật…**, chọn một trong
@@ -798,8 +810,31 @@ Phía dưới bảng kiểu có các nút chỉnh riêng:
 - **Chổi định dạng** chép cả kiểu chữ nghệ thuật sang chữ khác.
 - Lưu thành tệp **.pptx** là chữ nghệ thuật thật của PowerPoint: mở bằng PowerPoint vẫn sửa tiếp được. Khi trình chiếu, in, xuất PDF hay
   xuất video, chữ hiện đúng như lúc soạn.
-- Chưa làm được: chữ uốn cong (cong vòm, gợn sóng…), chữ nổi 3D, phản chiếu chữ. Tệp có những kiểu này thì chữ vẫn hiện và sửa được,
-  nhưng thẳng và phẳng.
+- Chữ uốn cong (vòng cung, gợn sóng…): xem mục [Chữ uốn cong](#chữ-uốn-cong) ngay dưới đây.
+- Chưa làm được: chữ nổi 3D, phản chiếu chữ. Tệp có những kiểu này thì chữ vẫn hiện và sửa được, nhưng phẳng.
+
+### Chữ uốn cong
+
+![iSlide: trang có ba dòng chữ nghệ thuật đã uốn — vòng cung lên, sóng, phồng — và bảng «Chữ uốn cong» với 40 kiểu](anh/chu-uon-cong.jpg)
+
+1. Bấm chọn khung chữ muốn uốn (chữ nghệ thuật hay chữ thường đều được; cả chữ trong hình tròn, hình chữ nhật…).
+2. Bấm menu **Định dạng** → **Chữ uốn cong…** (hoặc bấm nút chữ **A** → **Chữ uốn cong…**, hay bấm chuột phải vào khung chữ).
+3. Bấm chọn một kiểu trong bảng — mỗi ô vẽ sẵn chữ «abcde» theo đúng kiểu đó, kiểu đang dùng có viền cam:
+   - **Theo đường**: chữ chạy theo vòng cung lên, vòng cung xuống, vòng tròn, nút tròn (dòng đầu ở cung trên, dòng cuối ở cung dưới).
+     Chọn kiểu này thì khung tự cao lên cho đủ vòng.
+   - **Uốn cong**: chữ kéo đầy khung rồi uốn theo hình — sóng, phồng, thắt, tam giác, mũi nhọn, ống tròn, nhỏ dần, nghiêng, bậc thang…
+4. Kéo các góc khung để chữ dài ra, cao lên hay dẹt lại: chữ uốn co giãn theo khung.
+5. Muốn chữ thẳng lại: mở lại bảng → bấm **Không uốn** ở đầu bảng.
+
+![Trang có ba dòng chữ uốn: «Chào mừng năm học mới» theo vòng cung, «Tổng kết cuối năm» gợn sóng, «Lớp 9A — Trường THCS» phồng giữa](anh/chu-uon-cong-trang.jpg)
+
+- Sửa chữ: bấm đúp vào khung — chữ hiện thẳng cho dễ gõ; bấm ra ngoài là chữ uốn lại theo chữ mới.
+- Chữ có hai dòng trở lên thì mỗi dòng một dải, xếp chồng trong khung.
+- **Chổi định dạng** chép cả kiểu uốn sang khung khác.
+- Lưu thành tệp **.pptx** là chữ uốn thật của PowerPoint (Hiệu ứng chữ → Biến đổi): mở bằng PowerPoint vẫn đổi được kiểu. Khi trình
+  chiếu, in, xuất PDF hay xuất video, chữ hiện đúng như lúc soạn.
+- Chưa làm được: kéo tay chỉnh vàng trên trang để đổi độ cong như PowerPoint (tệp đã chỉnh sẵn độ cong thì vẫn hiện theo), chữ dọc
+  uốn cong; lưu ra tệp .odp thì chữ thẳng lại.
 
 ### 9. Cài đặt
 
@@ -845,7 +880,7 @@ lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nh
 
 ### iSlide — trình chiếu như PowerPoint
 
-6 bố cục, 6 chủ đề, hộp chữ, **chữ nghệ thuật như WordArt**, hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
+6 bố cục, 6 chủ đề, hộp chữ, **chữ nghệ thuật như WordArt** (cả **chữ uốn cong** 40 kiểu), hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
 hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. **Trình chiếu ra tivi, máy chiếu** (trang chiếu lên tivi, cửa sổ người thuyết trình ở lại laptop), **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
 bài thành video MP4** có giọng AI đọc lời giảng.
 
