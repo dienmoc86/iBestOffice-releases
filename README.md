@@ -1,19 +1,19 @@
 # iBest Office
 
-> 📢 **Thông báo 21/12/2026 — đã có bản 1.9.8**: **trình chiếu ra tivi, máy chiếu như PowerPoint** — cắm tivi, bấm **Windows + P** →
-> **Mở rộng**, bấm **Trình chiếu** là trang chiếu hiện trên tivi, còn laptop hiện **cửa sổ người thuyết trình** (trang kế tiếp, ghi chú,
-> đồng hồ, bút vẽ). Có nút **Đổi màn hình**; rút dây tivi giữa chừng thì chiếu tiếp trên laptop. Xem cách dùng ở mục
-> [Trình chiếu ra tivi, máy chiếu](#trình-chiếu-ra-tivi-máy-chiếu).
+> 📢 **Thông báo 22/12/2026 — đã có bản 1.9.9**: **chữ nghệ thuật trong trình chiếu, như WordArt của PowerPoint** — bấm nút chữ
+> **A** (hoặc **Chèn** → **Chữ nghệ thuật…**), chọn một trong 15 kiểu có sẵn rồi gõ chữ: chữ chuyển màu vàng, bạc, cầu vồng, chữ viền,
+> chữ rỗng, bóng đổ, hào quang. Tự chỉnh **Tô chữ**, **Viền chữ**, **Hiệu ứng chữ**; tệp PowerPoint có chữ nghệ thuật nay mở ra hiện
+> đúng. Xem cách dùng ở mục [Chữ nghệ thuật trong trình chiếu](#chữ-nghệ-thuật-trong-trình-chiếu).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.8 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 1.9.9 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.8, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 1.9.9, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.8 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.8 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 1.9.9 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 1.9.9 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -43,8 +43,18 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **1.9.8** (21/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **1.9.9** (22/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 1.9.9:**
+- 🅰️ **Chữ nghệ thuật** như WordArt của PowerPoint: nút chữ **A** trên thanh công cụ hoặc **Chèn** → **Chữ nghệ thuật…**, chọn một trong
+  15 kiểu có sẵn (chuyển màu vàng, bạc, cầu vồng, viền trắng, chữ rỗng, đổ bóng, hào quang…) rồi gõ chữ. Kiểu theo màu của chủ đề đang dùng.
+- 🎨 Tự chỉnh từng phần: **Tô chữ** (một màu, chuyển màu, hoặc không tô thành chữ rỗng), **Viền chữ** (màu, 9 cỡ nét từ 0,25 đến 6 pt),
+  **Hiệu ứng chữ** (bóng đổ, hào quang). Bôi đen vài chữ là chỉ đổi mấy chữ đó; chổi định dạng chép được cả kiểu chữ nghệ thuật.
+- 📂 Tệp PowerPoint có chữ viền, chữ chuyển màu, bóng chữ, chữ phát sáng nay mở ra hiện đúng, sửa tiếp được, lưu lại vẫn giữ nguyên
+  (trước đây hiện thành chữ thường). Tệp **.ppt** đời cũ giữ bóng chữ, tệp **.odp** giữ chữ viền.
+
+Cách dùng ở mục [Chữ nghệ thuật trong trình chiếu](#chữ-nghệ-thuật-trong-trình-chiếu).
 
 **Mới ở bản 1.9.8:**
 - 📺 **Trình chiếu ra tivi, máy chiếu** như PowerPoint: cắm tivi kiểu **Mở rộng** (Windows + P) rồi bấm **Trình chiếu** — trang chiếu lên
@@ -767,6 +777,30 @@ nút bấm của bảng thường (Table), dòng thời gian (timeline).
 - Máy Mac: cắm tivi rồi vào **Cài đặt hệ thống** → **Màn hình**, để tivi làm màn hình mở rộng (không chọn phản chiếu). Bản Mac có cách
   chiếu này từ bản Mac 1.9.8.
 
+### Chữ nghệ thuật trong trình chiếu
+
+![iSlide: bảng 15 kiểu chữ nghệ thuật mở trên trang có ba dòng chữ: chuyển màu vàng viền nâu, màu cam đổ bóng, chữ rỗng viền xanh](anh/chu-nghe-thuat.jpg)
+
+1. Mở bài trình chiếu → bấm menu **Chèn** → **Chữ nghệ thuật…** (hoặc bấm nút chữ **A** trên thanh công cụ, ngay cạnh nút màu chữ).
+2. Bấm chọn một kiểu trong bảng. Trên trang hiện khung chữ *«Gõ chữ của bạn vào đây»* đã bôi đen sẵn: gõ luôn chữ của bạn.
+3. Bấm ra ngoài là xong. Kéo khung để dời chỗ; đổi phông, cỡ chữ, căn lề như chữ thường.
+4. Muốn đổi kiểu: bấm chọn khung chữ (hoặc bấm đúp rồi bôi đen vài chữ) → bấm nút **A** → chọn kiểu khác. Kiểu đang dùng có viền cam.
+
+Phía dưới bảng kiểu có các nút chỉnh riêng:
+- **Tô chữ…**: chọn một màu; **Chuyển màu…** để chữ chuyển từ màu này sang màu khác; **Không tô (chữ rỗng)** để chữ chỉ còn viền.
+- **Viền chữ…**: màu viền và độ dày từ 0,25 đến 6 pt; **Không viền** để bỏ viền.
+- **Hiệu ứng chữ…**: **Bóng đổ** và **Hào quang** — chọn màu, kéo thanh để chỉnh độ mờ, độ xa, độ rộng.
+- **Bỏ chữ nghệ thuật**: chữ trở lại một màu bình thường.
+
+![Ô «Viền chữ»: bảng màu, nút Không viền và chín độ dày nét từ 0,25 đến 6 pt](anh/vien-chu.jpg)
+
+- Cũng mở được bằng menu **Định dạng** → **Chữ nghệ thuật…**, hoặc bấm chuột phải vào khung chữ.
+- **Chổi định dạng** chép cả kiểu chữ nghệ thuật sang chữ khác.
+- Lưu thành tệp **.pptx** là chữ nghệ thuật thật của PowerPoint: mở bằng PowerPoint vẫn sửa tiếp được. Khi trình chiếu, in, xuất PDF hay
+  xuất video, chữ hiện đúng như lúc soạn.
+- Chưa làm được: chữ uốn cong (cong vòm, gợn sóng…), chữ nổi 3D, phản chiếu chữ. Tệp có những kiểu này thì chữ vẫn hiện và sửa được,
+  nhưng thẳng và phẳng.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -811,7 +845,7 @@ lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nh
 
 ### iSlide — trình chiếu như PowerPoint
 
-6 bố cục, 6 chủ đề, hộp chữ, hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
+6 bố cục, 6 chủ đề, hộp chữ, **chữ nghệ thuật như WordArt**, hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
 hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. **Trình chiếu ra tivi, máy chiếu** (trang chiếu lên tivi, cửa sổ người thuyết trình ở lại laptop), **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
 bài thành video MP4** có giọng AI đọc lời giảng.
 
