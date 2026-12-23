@@ -1,25 +1,26 @@
 # iBest Office
 
-> 📢 **Thông báo 22/12/2026 — đã có bản 2.0.0**: **chữ uốn cong như WordArt của PowerPoint** — chọn khung chữ → menu
-> **Định dạng** → **Chữ uốn cong…**, chọn một trong 40 kiểu: vòng cung, vòng tròn, sóng, phồng, thắt, tam giác, ống tròn, nghiêng…
-> Chữ vẫn giữ màu, chuyển màu, viền, bóng; tệp PowerPoint có chữ uốn cong nay mở ra hiện đúng hình dạng. Xem cách dùng ở mục
-> [Chữ uốn cong](#chữ-uốn-cong).
+> 📢 **Thông báo 23/12/2026 — đã có bản 2.0.1**: **Trợ lý AI chạy ngay trên máy** — như Copilot nhưng miễn phí, không cần tài
+> khoản, chữ của bạn không gửi đi đâu. Bấm nút **Trợ lý AI** trên thanh công cụ (hoặc **Alt+I**) trong iDoc, iSheet, iSlide, iPDF:
+> viết giúp thông báo, công văn; viết lại, tóm tắt, dịch; gõ lời mô tả là ra công thức bảng tính; gõ một chủ đề là có cả bài trình
+> chiếu; hỏi đáp về nội dung tệp PDF. Xem cách dùng ở mục [Trợ lý AI](#trợ-lý-ai).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.0 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.1 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.0, tải ở mục **Tải về**, cách cài ở
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.1, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 2.0.0 cho Mac sẽ có sau, iBest Office tự báo khi có.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.0 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 1.9.5; bản 2.0.1 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.1 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable, Slicer), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **quét giấy tờ bằng máy ảnh**,
-chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
+chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan), **Trợ lý AI chạy ngay trên máy** như Copilot (viết giúp, tóm tắt, dịch,
+viết công thức, soạn bài trình chiếu, hỏi đáp về tệp PDF) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
 ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
 USB giấu thư mục — iBest Office không bao giờ chạy macro.
@@ -43,8 +44,23 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **2.0.0** (22/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **2.0.1** (23/12/2026) cho Windows và Linux; **1.9.5** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 2.0.1:**
+- 🤖 **Trợ lý AI chạy ngay trên máy** — miễn phí, không cần tài khoản, chữ của bạn không gửi đi đâu: nút **Trợ lý AI** trên thanh công
+  cụ (hoặc **Alt+I**, menu **Trợ lý AI**, bấm chuột phải) trong cả iDoc, iSheet, iSlide, iPDF.
+- 📝 **iDoc**: viết giúp thông báo, công văn, kế hoạch, giấy mời, đơn…; viết tiếp từ chỗ con trỏ; bôi đen một đoạn để viết lại trang
+  trọng hơn, ngắn gọn hơn, sửa lỗi chính tả, tóm tắt, dịch; hỏi đáp về văn bản đang mở.
+- 📊 **iSheet**: gõ lời mô tả (vd. *điểm trung bình môn Toán của lớp 9A*) là ra công thức, **tính thử ngay tại ô** trước khi điền;
+  công thức viết nhầm cột, nhầm điều kiện thì tự sửa và ghi rõ đã sửa gì. Tạo bảng theo mô tả, nhận xét số liệu, giải thích công thức.
+- 🖥️ **iSlide**: gõ một chủ đề là có cả bài — xem và sửa dàn ý trước khi tạo, chọn số trang, chủ đề màu, kèm lời thuyết trình trong
+  ô ghi chú; viết lời thuyết trình cho từng trang, dịch cả bài mà giữ nguyên bố cục.
+- 📄 **iPDF**: tóm tắt cả tệp, hỏi đáp về nội dung (tệp không nói tới thì trả lời là không có, không bịa), bôi đen để giải thích, dịch;
+  mở kết quả thành văn bản để sửa tiếp.
+- 💾 Lần đầu dùng tải mô hình AI một lần (bản **Thông minh** ~1,4 GB); cần card đồ hoạ hỗ trợ DirectX 12 — máy vài năm gần đây đều có.
+
+Cách dùng ở mục [Trợ lý AI](#trợ-lý-ai).
 
 **Mới ở bản 2.0.0:**
 - 🌈 **Chữ uốn cong** như WordArt của PowerPoint: chọn khung chữ → **Định dạng** → **Chữ uốn cong…** (hoặc nút **Chữ uốn cong…** trong
@@ -270,7 +286,8 @@ Các bản trước và mọi thay đổi chi tiết: ghi chú của từng bả
 **Máy cần có:** Windows 10 hoặc 11 bản 64-bit, máy Mac (chip Apple hay chip Intel) chạy macOS 12 trở lên, hoặc máy Linux 64-bit
 (Ubuntu 22.04, Linux Mint 21, Debian 12 trở lên hoặc tương đương); ổ đĩa còn trống khoảng 500 MB. Tính năng AI (không bắt buộc) tải mô hình ở lần dùng
 đầu: chuyển ghi âm thành văn bản bản Nhẹ ~250 MB (mọi máy) hoặc bản Chính xác ~1,6 GB (cần card đồ hoạ hỗ trợ DirectX 12); văn bản
-thành giọng nói 31 thứ tiếng, đọc to bằng giọng AI ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB.
+thành giọng nói 31 thứ tiếng, đọc to bằng giọng AI ~400 MB; Giọng của tôi ~330 MB; tách người nói ~28 MB; Trợ lý AI bản Nhẹ ~600 MB,
+Thông minh ~1,4 GB (mặc định), Chuyên sâu ~2,8 GB (cần card đồ hoạ hỗ trợ DirectX 12).
 
 ### Cài đặt trên Windows
 
@@ -836,6 +853,86 @@ Phía dưới bảng kiểu có các nút chỉnh riêng:
 - Chưa làm được: kéo tay chỉnh vàng trên trang để đổi độ cong như PowerPoint (tệp đã chỉnh sẵn độ cong thì vẫn hiện theo), chữ dọc
   uốn cong; lưu ra tệp .odp thì chữ thẳng lại.
 
+### Trợ lý AI
+
+Trợ lý AI chạy ngay trên máy bằng card đồ hoạ — miễn phí, không cần tài khoản, **chữ của bạn không gửi đi đâu**. Có trong iDoc,
+iSheet, iSlide và iPDF.
+
+- **Mở ngăn Trợ lý AI:** bấm nút **Trợ lý AI** ở góc phải thanh công cụ, hoặc bấm **Alt+I**, hoặc menu **Trợ lý AI**. Ngăn hiện bên
+  phải; bấm lại (hoặc **Alt+I**) để đóng.
+- **Lần đầu dùng:** iBest Office hỏi trước khi tải mô hình AI (một lần, cần mạng), cho xem dung lượng và điều khoản của mô hình →
+  bấm **Tải và dùng**, chờ tải xong. Từ lần sau mở ra là dùng được ngay, không cần mạng.
+
+**iDoc — viết giúp, viết lại, tóm tắt, dịch**
+
+![iDoc: nhờ Trợ lý AI viết thông báo mời phụ huynh họp lớp, bấm «Chèn vào văn bản» là thông báo vào trang](anh/tro-ly-ai-van-ban.jpg)
+
+1. Gõ yêu cầu vào ô dưới cùng của ngăn, vd. *Viết thông báo mời phụ huynh lớp 9A họp lúc 8 giờ sáng Chủ nhật 28/12/2026 tại phòng
+   học lớp 9A để tổng kết học kỳ I* → **Enter**. Hoặc bấm một gợi ý có sẵn (Thông báo, Công văn, Kế hoạch, Giấy mời, Đơn xin…) rồi
+   gõ tiếp.
+2. Đọc lại câu trả lời rồi bấm **Chèn vào văn bản** (chèn thành đoạn mới ở chỗ con trỏ). Chưa ưng thì bấm **Viết lại** để có bản khác.
+3. Bôi đen một đoạn: ngăn hiện các việc nhanh — **Trang trọng hơn**, **Ngắn gọn hơn**, **Sửa lỗi**, **Tóm tắt**, **Dịch ▾**,
+   **Thêm ▾** (dễ hiểu hơn, thân thiện hơn, chuyển thành bảng…). Xong bấm **Thay chỗ đang chọn** để thay đoạn cũ. Cũng làm được bằng
+   chuột phải → **Trợ lý AI**.
+4. Hỏi về văn bản đang mở: đánh dấu **Dựa vào văn bản này** rồi gõ câu hỏi. Menu **Trợ lý AI** có thêm **Viết tiếp từ chỗ con trỏ**,
+   **Tóm tắt**, **Liệt kê ý chính**, **Dịch sang ▸** cả văn bản.
+
+**iSheet — viết công thức theo lời mô tả**
+
+![iSheet: gõ «điểm trung bình môn Toán của lớp 9A», Trợ lý AI viết công thức, tự sửa vùng điều kiện cho đúng cột, tính thử ra 7.5 rồi điền vào ô](anh/tro-ly-ai-bang-tinh.jpg)
+
+1. Bấm vào ô cần công thức (vd. ô cạnh dòng chữ *TB Toán lớp 9A*).
+2. Menu **Trợ lý AI** → **Viết công thức theo mô tả…** (hoặc chuột phải → **Trợ lý AI** → **Viết công thức cho ô này…**).
+3. Gõ phép tính bằng lời, vd. *điểm trung bình môn Toán của lớp 9A* → **Enter**.
+4. Trợ lý AI viết công thức và **tính thử ngay tại ô** (vd. *Kết quả tính thử ở ô G2: 7.5*). Đúng thì bấm **Điền vào ô G2**.
+
+- Công thức viết nhầm cột, nhầm điều kiện thì máy tự sửa và ghi rõ *«Đã chỉnh…»*; công thức ra lỗi (#VALUE!, #DIV/0!…) thì máy tự
+  nhờ viết lại — nút **Điền vào ô** trên thẻ lỗi để màu xám cho khỏi bấm nhầm.
+- Cũng trong menu **Trợ lý AI**: **Tạo bảng theo mô tả…** (vd. *bảng chấm công tháng 1 cho 10 nhân viên*), **Nhận xét nhanh dữ liệu**,
+  **Giải thích công thức ô đang chọn**, **Hỏi về dữ liệu…**.
+
+**iSlide — soạn cả bài trình chiếu**
+
+![iSlide: hộp «Tạo bài trình chiếu bằng Trợ lý AI» — chủ đề, người nghe, số trang, chủ đề màu, dàn ý sửa được trước khi tạo](anh/tro-ly-ai-dan-y.jpg)
+
+1. Menu **Chèn** → **Bài trình chiếu bằng Trợ lý AI…** (hoặc nút **Tạo bài trình chiếu** trong ngăn Trợ lý AI).
+2. Gõ **Chủ đề**, **Người nghe**; chọn **Số trang**, **Ngôn ngữ**, **Chủ đề màu**. Muốn dựa vào bài có sẵn (giáo án, báo cáo…) thì
+   bấm **Dựa vào nội dung có sẵn** rồi dán chữ vào.
+3. Bấm **Lập dàn ý** — dàn ý hiện ra để đọc và sửa thoải mái (mỗi dòng «# …» là một trang, «- …» là một ý, «Ghi chú: …» là lời
+   thuyết trình). Chưa ưng thì bấm **Viết dàn ý khác**.
+4. Bấm **Tạo các trang chiếu**: các trang có tiêu đề, các ý và lời thuyết trình trong ô ghi chú dưới trang.
+
+![Bài trình chiếu «An toàn giao thông khi đi học» do Trợ lý AI soạn: 7 trang, chủ đề màu Biển sâu, lời thuyết trình dưới trang](anh/tro-ly-ai-trinh-chieu.jpg)
+
+- Menu **Trợ lý AI** có thêm **Viết lời thuyết trình cho trang này** / **cho các trang chưa có**, **Dịch trang này sang ▸** /
+  **Dịch cả bài sang ▸** (giữ nguyên bố cục, hoàn tác một bước), **Tóm tắt cả bài**.
+- Hai ảnh trên chụp với mô hình **Chuyên sâu** — soạn bài hay và đúng ý hơn mô hình mặc định (đổi mô hình: xem cuối mục này).
+
+**iPDF — tóm tắt, hỏi đáp về tệp PDF**
+
+![iPDF: Trợ lý AI tóm tắt quy chế thi 3 trang và trả lời câu hỏi «Học sinh đến muộn bao lâu thì không được vào thi?»](anh/tro-ly-ai-pdf.jpg)
+
+1. Mở tệp PDF → bấm **Trợ lý AI** (hoặc **Alt+I**).
+2. Bấm **Tóm tắt tệp PDF** hay **Liệt kê ý chính**; hoặc gõ câu hỏi, vd. *Học sinh đến muộn bao lâu thì không được vào thi?* — Trợ lý
+   AI trả lời theo nội dung tệp; tệp không nói tới thì trả lời là không có, không bịa.
+3. Bôi đen một đoạn trong tệp → chuột phải → **Trợ lý AI** → **Giải thích chỗ đang chọn** hoặc **Dịch chỗ đang chọn sang ▸**.
+4. Bấm **Mở thành văn bản** dưới câu trả lời để đưa bản tóm tắt, bản dịch sang iDoc sửa tiếp.
+
+- Tệp PDF là ảnh quét (không có chữ): iBest Office hỏi để nhận dạng chữ trước rồi mới tóm tắt, trả lời.
+
+**Chọn mô hình:** bấm **⋯** ở đầu ngăn → **Đổi mô hình…**
+
+| Mô hình | Tải một lần | Hợp với |
+|---|---|---|
+| **Nhẹ** | ~600 MB | Máy cấu hình thấp: viết ngắn, tóm tắt (hay sai khi viết công thức, soạn bài dài) |
+| **Thông minh** (mặc định) | ~1,4 GB | Hầu hết máy tính |
+| **Chuyên sâu** | ~2,8 GB | Máy có card đồ hoạ khá, nhiều bộ nhớ: viết hay và đúng ý nhất, công thức chính xác hơn |
+
+- Cần card đồ hoạ hỗ trợ DirectX 12 (máy vài năm gần đây đều có). Máy không chạy được thì ngăn Trợ lý AI tự báo và chỉ cách thử.
+- **AI có thể viết sai** — luôn đọc lại trước khi dùng, nhất là số liệu, ngày tháng, tên riêng.
+- Không dùng nữa: **⋯** → **Xoá mô hình đã tải khỏi máy…** để lấy lại chỗ trống trên ổ đĩa.
+- Chưa làm được: đọc hiểu ảnh, biểu đồ trong tài liệu; tìm thông tin trên mạng.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -895,6 +992,13 @@ PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp,
 sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh, **công thức toán** — cách làm ở mục [Chuyển PDF sang Word](#chuyển-pdf-sang-word)), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
 Word như bản giấy), biến PDF scan thành **PDF tìm được chữ** — tất cả chạy ngay trên máy.
 
+### Trợ lý AI chạy ngay trên máy
+
+Như Copilot nhưng miễn phí, không cần tài khoản, chữ không gửi đi đâu (cách dùng ở mục [Trợ lý AI](#trợ-lý-ai)). **iDoc**: viết giúp
+thông báo, công văn, kế hoạch, giấy mời…; viết lại trang trọng hơn, ngắn gọn hơn, sửa lỗi chính tả; tóm tắt, dịch; hỏi đáp về văn bản.
+**iSheet**: gõ lời mô tả là ra công thức, tính thử ngay tại ô, tự sửa khi viết nhầm; tạo bảng, nhận xét số liệu. **iSlide**: gõ một chủ
+đề là có cả bài trình chiếu kèm lời thuyết trình, dịch cả bài giữ nguyên bố cục. **iPDF**: tóm tắt, hỏi đáp, giải thích, dịch tệp PDF.
+
 ### AI giọng nói chạy ngay trên máy
 
 **Giọng của tôi:** thu giọng khoảng 10 giây (trang *Văn bản thành giọng nói* → *Tạo giọng của tôi…*, hoặc trong văn bản: Chèn →
@@ -931,6 +1035,7 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **Ctrl+E** | Sửa chữ, ảnh có sẵn trong tệp PDF (iPDF) |
 | **Ctrl+H** | Tìm và thay thế (iPDF: thay trong cả tệp) |
 | **Alt+=** | Gõ công thức toán iMath (iDoc) |
+| **Alt+I** | Mở / đóng ngăn Trợ lý AI (iDoc, iSheet, iSlide, iPDF) |
 | **F7** | Kiểm tra chính tả (iSheet, iSlide: mở hộp Chính tả; iDoc: tới lỗi tiếp theo) |
 | **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
 | **Ctrl+D** | Hộp Phông chữ (iDoc) |
