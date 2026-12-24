@@ -1,25 +1,25 @@
 # iBest Office
 
-> 📢 **Thông báo 23/12/2026 — đã có bản 2.0.1**: **Trợ lý AI chạy ngay trên máy** — như Copilot nhưng miễn phí, không cần tài
-> khoản, chữ của bạn không gửi đi đâu. Bấm nút **Trợ lý AI** trên thanh công cụ (hoặc **Alt+I**) trong iDoc, iSheet, iSlide, iPDF:
-> viết giúp thông báo, công văn; viết lại, tóm tắt, dịch; gõ lời mô tả là ra công thức bảng tính; gõ một chủ đề là có cả bài trình
-> chiếu; hỏi đáp về nội dung tệp PDF. Xem cách dùng ở mục [Trợ lý AI](#trợ-lý-ai).
+> 📢 **Thông báo 24/12/2026 — đã có bản 2.0.2**: **Ký số PDF bằng USB token** ngay trong iPDF (VNPT-CA, Viettel-CA, BKAV-CA,
+> FPT-CA, MISA-CA…): gõ mã PIN là ký, có tem thời gian; **ký nhiều tệp một lượt**, ký vào ô chữ ký có sẵn, chữ ký kiểm được lâu dài
+> (LTV). Mở tệp PDF nhận được là biết chữ ký còn hiệu lực hay tệp đã bị sửa sau khi ký. Mở tệp như Word, Excel: không đẻ thêm cửa
+> sổ trống. Xem cách dùng ở mục [Ký số PDF bằng USB token](#ký-số-pdf-bằng-usb-token).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.1 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.2 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.1, tải ở mục **Tải về**, cách cài ở
->   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 2.0.1 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
->   iBest Office hiện *«Có bản mới iBest Office 2.0.1»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.1 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.2, tải ở mục **Tải về**, cách cài ở
+>   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ. Bản Linux kiểm được chữ ký số,
+>   chưa ký được bằng USB token.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 2.0.1; bản 2.0.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.2 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
 
-Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable, Slicer), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **quét giấy tờ bằng máy ảnh**,
+Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable, Slicer), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **ký số bằng USB token**, **quét giấy tờ bằng máy ảnh**,
 chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan), **Trợ lý AI chạy ngay trên máy** như Copilot (viết giúp, tóm tắt, dịch,
 viết công thức, soạn bài trình chiếu, hỏi đáp về tệp PDF) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
 **đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
@@ -45,8 +45,29 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **2.0.1** (23/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **2.0.2** (24/12/2026) cho Windows và Linux; **2.0.1** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 2.0.2:**
+- ✍️ **Ký số PDF bằng USB token** (VNPT-CA, Viettel-CA, BKAV-CA, FPT-CA, MISA-CA, Ban Cơ yếu Chính phủ…) ngay trong iPDF: nút **Ký số**
+  → chọn chứng thư → kéo ô chữ ký tới chỗ ký → gõ mã PIN. Hình chữ ký: ảnh chữ ký tay + thông tin người ký, con dấu của cơ quan theo
+  Nghị định 30, chỉ thông tin, hoặc ký ẩn. Có tem thời gian của máy chủ; nhiều người ký nối tiếp, chữ ký trước vẫn còn hiệu lực. Dùng
+  được cả tệp chứng thư `.pfx` / `.p12`.
+- ⏳ **Chữ ký kiểm được lâu dài (LTV):** ký xong, iBest Office xin nhà cung cấp chứng thư xác nhận chứng thư chưa bị thu hồi rồi ghi kèm
+  vào tệp — nhiều năm sau, khi chứng thư đã hết hạn, vẫn kiểm được chữ ký (theo chuẩn PAdES LTV, chuẩn Adobe Reader cũng dùng).
+  Chứng thư đã bị thu hồi thì không ký.
+- 📚 **Ký số nhiều tệp một lượt** (bảng điểm các lớp, hợp đồng, hoá đơn…): chọn các tệp hoặc cả thư mục → chữ ký tự đặt ngay dưới
+  dòng «HIỆU TRƯỞNG» (hay dòng chữ nào tuỳ chọn) hoặc ở góc trang → gõ mã PIN **một lần** cho cả lượt. Bản đã ký ghi cạnh tệp gốc.
+- 🖊️ **Ký vào ô chữ ký có sẵn** trong tệp (người soạn tạo ô ký trên Word, Acrobat…): ô trống hiện khung «Bấm để ký số», bấm vào là ký
+  luôn, hình chữ ký co vừa ô — không phải kéo đặt.
+- 🛡️ **Kiểm chữ ký số** của tệp PDF nhận được (trên mọi máy): mở tệp là có dải báo xanh / vàng / đỏ; xem ai ký, cơ quan, nhà cung cấp,
+  ký lúc nào; **tệp bị sửa sau khi ký thì báo đỏ** và mở được bản đúng như lúc ký; bản Windows kiểm nhà cung cấp và hỏi chứng thư có bị
+  thu hồi không.
+- 🔎 Tệp đã ký số: sửa chữ, thêm ghi chú, đặt mật khẩu rồi lưu thì iBest Office hỏi trước (chữ ký sẽ mất hiệu lực).
+- 🪟 **Mở tệp như Word, Excel:** văn bản mới chưa gõ gì mà mở tệp khác thì tệp vào luôn cửa sổ đó, không đẻ thêm cửa sổ trống; đang
+  phóng to hết màn hình thì cửa sổ mở thêm cũng phóng to.
+
+Cách dùng ở mục [Ký số PDF bằng USB token](#ký-số-pdf-bằng-usb-token).
 
 **Mới ở bản 2.0.1:**
 - 🤖 **Trợ lý AI chạy ngay trên máy** — miễn phí, không cần tài khoản, chữ của bạn không gửi đi đâu: nút **Trợ lý AI** trên thanh công
@@ -934,6 +955,110 @@ iSheet, iSlide và iPDF.
 - Không dùng nữa: **⋯** → **Xoá mô hình đã tải khỏi máy…** để lấy lại chỗ trống trên ổ đĩa.
 - Chưa làm được: đọc hiểu ảnh, biểu đồ trong tài liệu; tìm thông tin trên mạng.
 
+### Ký số PDF bằng USB token
+
+Ký số tệp PDF bằng **USB token** — chứng thư số của VNPT-CA, Viettel-CA, BKAV-CA, FPT-CA, MISA-CA, Ban Cơ yếu Chính phủ… — ngay trong
+iPDF, không cần mở phần mềm ký riêng. Chữ ký theo chuẩn chữ ký PDF quốc tế (PAdES), ghi thêm vào cuối tệp nên chữ ký của người ký
+trước vẫn giữ nguyên hiệu lực. Và **kiểm chữ ký số** của tệp PDF nhận được: ai ký, ký lúc nào, tệp có bị sửa sau khi ký không.
+
+**Ký một tệp PDF** (bản cho máy tính Windows)
+
+1. Cắm USB token vào máy, chờ đèn token sáng. (Máy phải cài sẵn phần mềm của token — cài một lần theo hướng dẫn của nhà cung cấp
+   chứng thư; máy đang ký được bằng phần mềm của nhà cung cấp là được.)
+2. Mở tệp PDF, kéo tới trang cần ký (thường là trang cuối) → bấm nút **Ký số** trên thanh công cụ (hoặc menu **Công cụ** → **Ký số
+   (USB token, chứng thư số)…**).
+3. Hộp **Ký số tệp PDF** hiện chứng thư trong token (có nhãn *USB token*): bấm chọn đúng người ký. Chứng thư đã hết hạn hiện mờ, không
+   chọn được. Chưa thấy chứng thư thì bấm **Tìm lại**. Có tệp chứng thư `.pfx` / `.p12` thì bấm **Dùng tệp chứng thư (.pfx, .p12)…**
+   rồi gõ mật khẩu của tệp.
+4. **Hình chữ ký trên trang** — chọn một kiểu:
+   - **Chữ ký cá nhân**: bấm **Chọn ảnh…** để thêm ảnh chữ ký tay (ký lên giấy trắng rồi chụp bằng điện thoại cũng được — để dấu
+     **Làm trong suốt nền trắng** là nền giấy biến mất);
+   - **Chữ ký của cơ quan**: ảnh con dấu + tên cơ quan + giờ ký, trình bày theo Nghị định 30;
+   - **Chỉ thông tin người ký** (không có ảnh), hoặc **Ký ẩn** (không hiện gì trên trang).
+
+   Gõ **Lý do ký**, **Nơi ký** nếu cần. Để nguyên dấu **Đóng dấu thời gian của máy chủ** (cần mạng): giờ ký được máy chủ xác nhận,
+   không phụ thuộc đồng hồ của máy. Để nguyên dấu **Giữ chữ ký kiểm được lâu dài (LTV)**: tệp mang theo xác nhận của nhà cung cấp là
+   chứng thư chưa bị thu hồi lúc ký, nên vài năm sau chứng thư hết hạn vẫn kiểm được chữ ký. Bấm **Tiếp: đặt chữ ký lên trang**.
+
+![Hộp «Ký số tệp PDF»: chọn chứng thư trong USB token, ảnh chữ ký tay, lý do, nơi ký, tem thời gian (ảnh minh hoạ dùng chứng thư thử)](anh/ky-so-chon-chung-thu.jpg)
+
+5. Ô chữ ký hiện trên trang đang xem: kéo tới chỗ ký, kéo góc dưới-phải để đổi cỡ → bấm **Ký số**.
+
+![Kéo ô chữ ký tới chỗ ký trên trang rồi bấm «Ký số»](anh/ky-so-dat-chu-ky.jpg)
+
+6. Phần mềm của token hỏi **mã PIN** → gõ mã PIN → **OK**. Ký xong, trên trang hiện chữ ký và dải báo *«Chữ ký số hợp lệ…»*.
+7. Bấm **Lưu** (Ctrl+S) để ghi chữ ký vào tệp (muốn giữ bản chưa ký thì dùng **Tệp** → **Lưu thành…** sang tên khác).
+
+![Ký xong: chữ ký hiện trên trang, dải báo «Chữ ký số hợp lệ, tệp còn nguyên như lúc ký»](anh/ky-so-da-ky.jpg)
+
+- **Nhiều người ký:** người sau mở tệp đã ký rồi ký tiếp như trên — chữ ký trước vẫn còn hiệu lực.
+- **Ký xong đừng sửa tệp** (thêm ghi chú, sửa chữ, đặt mật khẩu…): chữ ký sẽ mất hiệu lực. iBest Office hỏi lại trước khi làm.
+- Bấm **Huỷ** ở ô hỏi mã PIN thì không ký, tệp giữ nguyên. Gõ sai mã PIN nhiều lần thì token bị khoá — phải nhờ nhà cung cấp chứng
+  thư mở khoá.
+- Mất mạng lúc ký: vẫn ký được, chỉ không có tem thời gian và dữ liệu kiểm lâu dài (iBest Office báo rõ).
+- Chứng thư đã bị nhà cung cấp **thu hồi** (mất token, đổi người…): iBest Office báo ngay, không ký.
+- Bản cho máy Mac, Linux, điện thoại chưa ký được bằng USB token, nhưng kiểm chữ ký được.
+
+**Tệp có sẵn ô chữ ký**
+
+Tệp do người khác soạn có sẵn ô chữ ký trống (tạo trên Word, Adobe Acrobat, phần mềm quản lý văn bản…): mở ra là thấy khung xanh
+**«Bấm để ký số»** ở chỗ ký và dải báo *«Tệp có một ô chữ ký chưa ký»*. Bấm vào khung (hoặc nút **Ký vào ô trống** trên dải báo) →
+chọn chứng thư, hình chữ ký → **Ký số** → gõ mã PIN. Chữ ký nằm gọn trong ô, không phải kéo đặt; tệp có nhiều ô (nhiều người ký) thì
+mỗi người bấm vào đúng ô của mình.
+
+![Tệp có sẵn ô chữ ký dưới «HIỆU TRƯỞNG»: khung «Bấm để ký số» trên trang, dải báo «Tệp có một ô chữ ký chưa ký»](anh/ky-so-o-co-san.jpg)
+
+**Ký nhiều tệp một lượt** (bảng điểm các lớp, hợp đồng, hoá đơn…)
+
+1. Cắm USB token. Ở **Trang chủ** bấm thẻ **Ký số nhiều tệp** (hoặc trong iPDF: menu **Công cụ** → **Ký số nhiều tệp cùng lúc…**).
+2. Bấm **Thêm tệp…** chọn các tệp PDF, hoặc **Thêm cả thư mục…**. Chọn nhầm tệp nào thì bấm ✕ bên cạnh để bỏ.
+3. Chọn chứng thư và hình chữ ký như khi ký một tệp.
+4. **Chỗ đặt chữ ký trên trang** — chọn một cách:
+   - **Ngay dưới dòng chữ:** gõ chữ có ở chỗ ký, ví dụ `HIỆU TRƯỞNG`, `GIÁM ĐỐC`, `NGƯỜI LẬP BIỂU`. iBest Office tìm từ trang cuối
+     lên, đặt chữ ký vào khoảng trống ngay dưới dòng đó (gõ hoa hay thường, có dấu hay không dấu đều được). Tệp không có dòng chữ ấy
+     thì chữ ký đặt ở góc dưới bên phải trang cuối, có ghi rõ bên cạnh tên tệp.
+   - **Ở góc trang:** góc dưới bên phải trang cuối, hoặc góc trên bên phải trang đầu (chữ ký số của cơ quan trên văn bản kèm theo,
+     theo Nghị định 30).
+
+   Tệp nào đã có sẵn ô chữ ký trống thì chữ ký nằm vào ô đó.
+5. Bấm **Ký số các tệp** → gõ mã PIN **một lần** cho cả lượt → chờ ký xong. Mỗi tệp ghi kết quả bên cạnh; bấm **Mở** để xem bản đã ký.
+
+![Hộp «Ký số nhiều tệp PDF»: bốn tệp, chứng thư trong USB token, ảnh chữ ký tay, đặt chữ ký ngay dưới dòng «HIỆU TRƯỞNG» (ảnh minh hoạ dùng chứng thư thử)](anh/ky-so-nhieu-tep.jpg)
+
+Bản đã ký được ghi **cạnh tệp gốc**, tên thêm « (đã ký)» — ví dụ `Bảng điểm lớp 10A1 (đã ký).pdf`. Tệp gốc giữ nguyên, không bao giờ
+bị ghi đè (đã có bản cùng tên thì thêm số: « (đã ký 2)»).
+
+![Ký xong bốn tệp: ba tệp ký dưới «HIỆU TRƯỞNG», một tệp ký vào ô chữ ký có sẵn](anh/ky-so-nhieu-tep-xong.jpg)
+
+**Kiểm chữ ký số của tệp nhận được**
+
+Mở tệp PDF có chữ ký số là thấy ngay dải báo phía trên trang:
+
+- **xanh lá** — *Chữ ký số hợp lệ*: tệp còn nguyên như lúc ký, nhà cung cấp chứng thư được Windows tin cậy;
+- **xanh nhạt** — chữ ký hợp lệ, tệp còn nguyên, nhưng máy chưa xác nhận được nhà cung cấp chứng thư (cách cài chứng thư gốc ở dưới);
+- **vàng** — sau khi ký, tệp có thêm ghi chú hoặc được điền biểu mẫu;
+- **đỏ** — *Chữ ký số KHÔNG còn hiệu lực*: nội dung tệp đã bị sửa sau khi ký.
+
+Bấm **Xem chữ ký** (hoặc bấm vào ô chữ ký trên trang) để xem người ký, cơ quan, số căn cước / mã số thuế, nhà cung cấp chứng thư, giờ ký
+(theo tem thời gian của máy chủ nếu có), lý do, nơi ký. Bấm **Kiểm tra trực tuyến** để hỏi nhà cung cấp xem chứng thư có bị thu hồi
+không (cần mạng).
+
+![Hộp «Chữ ký số trong tệp»: người ký, cơ quan, nhà cung cấp, giờ ký theo tem thời gian, tệp còn nguyên (ảnh minh hoạ dùng chứng thư thử)](anh/ky-so-kiem-tra.jpg)
+
+Tệp bị sửa sau khi ký: dải đỏ, dòng **Sau khi ký** ghi rõ bị sửa gì. Bấm **Mở bản lúc ký** để xem đúng tệp như lúc người ký ký, đem so
+với bản đang có.
+
+![Tệp có người sửa «90 phút» thành «60 phút» sau khi ký: dải đỏ «Chữ ký số KHÔNG còn hiệu lực», dòng «Sau khi ký» ghi đã bị sửa nội dung trang](anh/ky-so-bi-sua.jpg)
+
+**Máy báo «chưa cài chứng thư gốc»?** Nghĩa là Windows chưa biết nhà cung cấp chứng thư đó — chữ ký vẫn đúng, chỉ chưa xác nhận được
+nhà cung cấp:
+
+- Văn bản của cơ quan nhà nước (chứng thư của Ban Cơ yếu Chính phủ): tải và cài chứng thư gốc ở trang **ca.gov.vn**.
+- Chứng thư của VNPT-CA, Viettel-CA, BKAV-CA, FPT-CA, MISA-CA…: cài phần mềm USB token của nhà cung cấp (thường cài kèm chứng thư gốc),
+  hoặc tải chứng thư gốc ở trang **rootca.gov.vn**.
+
+Cài xong, mở lại tệp.
+
 ### 9. Cài đặt
 
 ![Cài đặt: ngôn ngữ, giao diện, mở tệp mặc định, sao lưu, nhật ký lỗi](anh/cai-dat.jpg)
@@ -989,7 +1114,7 @@ bài thành video MP4** có giọng AI đọc lời giảng.
 **Quét giấy tờ, thẻ CCCD bằng máy ảnh** thành PDF, Word (cách làm ở mục [Quét tài liệu bằng máy ảnh](#quét-tài-liệu-bằng-máy-ảnh)).
 **Sửa chữ và ảnh có sẵn ngay trong tệp PDF**, mục lục bên trái sửa được, tìm và thay cả tệp (cách làm ở mục [Sửa chữ, ảnh trong PDF](#sửa-chữ-ảnh-trong-pdf)).
 **Viết, vẽ, tô sáng, ghi chú lên PDF** (menu *Viết & ghi chú*) và trình chiếu PDF có bút (F5) — hợp cho thầy cô giảng bài trên tài liệu
-PDF. **Điền biểu mẫu PDF**, **nén PDF**. Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
+PDF. **Điền biểu mẫu PDF**, **nén PDF**. **Ký số bằng USB token** (cả **ký nhiều tệp một lượt**, ký vào ô chữ ký có sẵn) và **kiểm chữ ký số** của tệp nhận được (cách làm ở mục [Ký số PDF bằng USB token](#ký-số-pdf-bằng-usb-token)). Sắp xếp, xoay, xoá, gộp, tách trang; chữ chìm (BẢN NHÁP, MẬT…), đánh số trang, chèn chữ ký / con dấu, đặt mật khẩu. **PDF sang Word
 sửa được** (giữ đoạn văn, bảng kẻ ô, ảnh, **công thức toán** — cách làm ở mục [Chuyển PDF sang Word](#chuyển-pdf-sang-word)), PDF sang Excel, PDF thành ảnh; **nhận dạng chữ tiếng Việt** cho bản scan và **ảnh chụp văn bản** (tự nắn phẳng, khử bóng, ra trang
 Word như bản giấy), biến PDF scan thành **PDF tìm được chữ** — tất cả chạy ngay trên máy.
 
