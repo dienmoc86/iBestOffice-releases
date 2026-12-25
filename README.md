@@ -18,6 +18,8 @@
 >   Bản Mac kiểm được chữ ký số, chưa ký được bằng USB token.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.2 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 > - **Điện thoại, máy tính bảng Android:** cài thử miễn phí qua CH Play — xem mục [Cài trên Android (dùng thử)](#cài-trên-android-dùng-thử).
+> - **iPhone, iPad:** [bấm vào đây để cài thử miễn phí](https://testflight.apple.com/join/5jkUcc5U) qua TestFlight của Apple — cách cài ở mục
+>   [Cài trên iPhone, iPad (dùng thử)](#cài-trên-iphone-ipad-dùng-thử).
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -43,6 +45,7 @@ USB giấu thư mục — iBest Office không bao giờ chạy macro.
 | 🐧 **Linux: Ubuntu, Linux Mint, Debian…** (64-bit) | [**⬇️ Tải iBest Office cho Linux (.deb)**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.deb) · iBestOffice-Linux.deb · khoảng 120 MB |
 | 🐧 **Linux khác: Fedora, openSUSE, Arch…** (64-bit) | [**⬇️ Tải bản AppImage**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.AppImage) · iBestOffice-Linux.AppImage · khoảng 150 MB |
 | 📱 **Android**: điện thoại, máy tính bảng (Android 8 trở lên) | [**📲 Cài thử iBest Office cho Android**](#cài-trên-android-dùng-thử) · qua CH Play, 2 bước · miễn phí, không cần key |
+| 📱 **iPhone, iPad** (iOS, iPadOS 17 trở lên) | [**📲 Cài thử iBest Office cho iPhone, iPad**](https://testflight.apple.com/join/5jkUcc5U) · qua TestFlight, 2 bước · miễn phí, không cần key · [cách cài](#cài-trên-iphone-ipad-dùng-thử) |
 
 **Máy Mac của bạn dùng chip gì?** Bấm biểu tượng quả táo (góc trên bên trái màn hình) → **Giới thiệu về máy Mac này**: dòng **Chip** ghi *Apple M…* là chip
 Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
@@ -374,6 +377,21 @@ cho tất cả mọi người — cài xong nhớ mở ứng dụng và giữ l�
   rồi mở lại link. Vẫn không được thì CH Play đang duyệt bản mới — thử lại sau vài giờ.
 - Trên điện thoại: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh; kiểm chữ ký số của tệp PDF. Ký số bằng
   USB token chỉ có trên bản Windows.
+
+### Cài trên iPhone, iPad (dùng thử)
+
+iBest Office cho iPhone, iPad chạy **iOS, iPadOS 17 trở lên** đang ở giai đoạn **dùng thử qua TestFlight** — ứng dụng của Apple để cài
+bản dùng thử: miễn phí, không cần key kích hoạt. Làm ngay trên iPhone, iPad:
+
+1. Cài ứng dụng [TestFlight](https://apps.apple.com/app/testflight/id899247664) từ App Store (đã có thì bỏ qua).
+2. Mở [link dùng thử iBest Office](https://testflight.apple.com/join/5jkUcc5U) → bấm **Chấp nhận** → **Cài đặt**.
+
+Có bản mới thì TestFlight báo và cập nhật. Mỗi bản dùng thử chạy được 90 ngày, nên nhớ cập nhật khi có bản mới.
+
+- Bấm link từ Zalo, Facebook mà không mở được TestFlight: chép link rồi mở bằng **Safari**.
+- Gặp lỗi hay chỗ khó dùng: chụp màn hình rồi chọn gửi phản hồi qua TestFlight.
+- Trên iPhone, iPad: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh. Kiểm chữ ký số của tệp PDF sẽ có ở bản
+  sau; ký số bằng USB token chỉ có trên bản Windows.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
@@ -1018,7 +1036,7 @@ trước vẫn giữ nguyên hiệu lực. Và **kiểm chữ ký số** của t
   thư mở khoá.
 - Mất mạng lúc ký: vẫn ký được, chỉ không có tem thời gian và dữ liệu kiểm lâu dài (iBest Office báo rõ).
 - Chứng thư đã bị nhà cung cấp **thu hồi** (mất token, đổi người…): iBest Office báo ngay, không ký.
-- Bản cho máy Mac, Linux, điện thoại chưa ký được bằng USB token, nhưng kiểm chữ ký được.
+- Bản cho máy Mac, Linux, điện thoại Android chưa ký được bằng USB token, nhưng kiểm chữ ký được.
 
 **Tệp có sẵn ô chữ ký**
 
