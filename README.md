@@ -390,8 +390,8 @@ Có bản mới thì TestFlight báo và cập nhật. Mỗi bản dùng thử c
 
 - Bấm link từ Zalo, Facebook mà không mở được TestFlight: chép link rồi mở bằng **Safari**.
 - Gặp lỗi hay chỗ khó dùng: chụp màn hình rồi chọn gửi phản hồi qua TestFlight.
-- Trên iPhone, iPad: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh. Kiểm chữ ký số của tệp PDF sẽ có ở bản
-  sau; ký số bằng USB token chỉ có trên bản Windows.
+- Trên iPhone, iPad: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh. Kiểm chữ ký số của tệp PDF có từ bản
+  2.0.2: Apple đang duyệt bản này, duyệt xong TestFlight tự báo. Ký số bằng USB token chỉ có trên bản Windows.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
@@ -1036,7 +1036,7 @@ trước vẫn giữ nguyên hiệu lực. Và **kiểm chữ ký số** của t
   thư mở khoá.
 - Mất mạng lúc ký: vẫn ký được, chỉ không có tem thời gian và dữ liệu kiểm lâu dài (iBest Office báo rõ).
 - Chứng thư đã bị nhà cung cấp **thu hồi** (mất token, đổi người…): iBest Office báo ngay, không ký.
-- Bản cho máy Mac, Linux, điện thoại Android chưa ký được bằng USB token, nhưng kiểm chữ ký được.
+- Bản cho máy Mac, Linux, điện thoại chưa ký được bằng USB token, nhưng kiểm chữ ký được (iPhone, iPad: từ bản 2.0.2).
 
 **Tệp có sẵn ô chữ ký**
 
