@@ -15,6 +15,7 @@
 >   chưa ký được bằng USB token.
 > - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 2.0.1; bản 2.0.2 cho Mac sẽ có sau, iBest Office tự báo khi có.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.2 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Điện thoại, máy tính bảng Android:** cài thử miễn phí qua CH Play — xem mục [Cài trên Android (dùng thử)](#cài-trên-android-dùng-thử).
 
 **Bộ văn phòng miễn phí cho người Việt** trên Windows, máy Mac và Linux: soạn văn bản, bảng tính, trình chiếu và PDF — mở và lưu thẳng tệp Word,
 Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả khi không có mạng.
@@ -39,6 +40,7 @@ USB giấu thư mục — iBest Office không bao giờ chạy macro.
 | 🍎 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iBest Office cho Mac Intel**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Mac-Intel.dmg) · iBestOffice-Mac-Intel.dmg · khoảng 150 MB |
 | 🐧 **Linux: Ubuntu, Linux Mint, Debian…** (64-bit) | [**⬇️ Tải iBest Office cho Linux (.deb)**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.deb) · iBestOffice-Linux.deb · khoảng 120 MB |
 | 🐧 **Linux khác: Fedora, openSUSE, Arch…** (64-bit) | [**⬇️ Tải bản AppImage**](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Linux.AppImage) · iBestOffice-Linux.AppImage · khoảng 150 MB |
+| 📱 **Android**: điện thoại, máy tính bảng (Android 8 trở lên) | [**📲 Cài thử iBest Office cho Android**](#cài-trên-android-dùng-thử) · qua CH Play, 2 bước · miễn phí, không cần key |
 
 **Máy Mac của bạn dùng chip gì?** Bấm biểu tượng quả táo (góc trên bên trái màn hình) → **Giới thiệu về máy Mac này**: dòng **Chip** ghi *Apple M…* là chip
 Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
@@ -353,6 +355,23 @@ kích hoạt riêng — cách nhận key như dưới đây.
 
 Máy Linux có mã máy riêng nên cần key kích hoạt riêng — cách nhận key như dưới đây. Gỡ bản `.deb`: `sudo apt remove ibest-office`
 (kích hoạt, giọng đã tạo và cài đặt trong `~/.config/iBest Office` vẫn giữ). Mục chuột phải **Chuyển sang PDF** và **Đặt làm mặc định…** chưa có trên Linux.
+
+### Cài trên Android (dùng thử)
+
+iBest Office cho điện thoại, máy tính bảng **Android 8 trở lên** đang ở giai đoạn **dùng thử trên CH Play**: miễn phí, không cần key
+kích hoạt. Cài theo 2 bước, dùng **cùng một tài khoản Gmail** ở cả hai bước (Gmail đang đăng nhập CH Play trên điện thoại):
+
+1. Mở [nhóm dùng thử iBest Office](https://groups.google.com/g/ibestoffice-thunghiem) → bấm **Tham gia nhóm** (được hỏi thì đăng nhập Gmail).
+2. Mở [trang đăng ký dùng thử](https://play.google.com/apps/testing/vn.ibestgroup.office) trên điện thoại → bấm **Trở thành người thử nghiệm** → bấm
+   **Tải xuống trên Google Play** → **Cài đặt**.
+
+Cài xong, iBest Office tự cập nhật qua CH Play như mọi ứng dụng khác. Mỗi người dùng thử giúp iBest Office sớm lên CH Play chính thức
+cho tất cả mọi người — cài xong nhớ mở ứng dụng và giữ lại trên máy ít nhất 14 ngày.
+
+- Bước 2 báo *không có quyền* hay *không tìm thấy*: kiểm tra đã vào nhóm ở bước 1 bằng đúng Gmail đang dùng trên CH Play, đợi vài phút
+  rồi mở lại link. Vẫn không được thì CH Play đang duyệt bản mới — thử lại sau vài giờ.
+- Trên điện thoại: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh; kiểm chữ ký số của tệp PDF. Ký số bằng
+  USB token chỉ có trên bản Windows.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
