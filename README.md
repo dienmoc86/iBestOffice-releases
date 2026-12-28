@@ -1,22 +1,18 @@
 # iBest Office
 
-> 📢 **Thông báo 24/12/2026 — đã có bản 2.0.2**: **Ký số PDF bằng USB token** ngay trong iPDF (VNPT-CA, Viettel-CA, BKAV-CA,
-> FPT-CA, MISA-CA…): gõ mã PIN là ký, có tem thời gian; **ký nhiều tệp một lượt**, ký vào ô chữ ký có sẵn, chữ ký kiểm được lâu dài
-> (LTV). Mở tệp PDF nhận được là biết chữ ký còn hiệu lực hay tệp đã bị sửa sau khi ký. Mở tệp như Word, Excel: không đẻ thêm cửa
-> sổ trống. Xem cách dùng ở mục [Ký số PDF bằng USB token](#ký-số-pdf-bằng-usb-token).
+> 📢 **Thông báo 29/12/2026 — đã có bản 2.0.3**: **thư viện hơn 1.300 công thức Toán, Lí, Hoá, Sinh…** có sẵn trong iDoc và iSlide: gõ vài
+> chữ không dấu là tìm ra, bấm đúp là vào bài. **Hoá học**: gõ `Fe2O3 + CO -> Fe + CO2`, bấm **Cân bằng** là tự điền hệ số. Xem cách
+> dùng ở mục [Công thức Toán, Lí, Hoá, Sinh](#công-thức-toán-lí-hoá-sinh).
 >
-> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.2 đã sẵn
+> - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.3 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
 >   [tải bộ cài mới](https://github.com/dienmoc86/iBestOffice-releases/releases/latest/download/iBestOffice-Setup.exe) rồi cài đè.
 >   Tài liệu, giọng đã tạo và kích hoạt giữ nguyên, không cần key mới.
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
-> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.2, tải ở mục **Tải về**, cách cài ở
->   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ. Bản Linux kiểm được chữ ký số,
->   chưa ký được bằng USB token.
-> - **Máy Mac chip Apple (M1 trở lên):** bản 2.0.2 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
->   iBest Office hiện *«Có bản mới iBest Office 2.0.2»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
->   Bản Mac kiểm được chữ ký số, chưa ký được bằng USB token.
-> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản 2.0.2 cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.3, tải ở mục **Tải về**, cách cài ở
+>   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
+> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 2.0.2; bản 2.0.3 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản mới cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 > - **Điện thoại, máy tính bảng Android:** cài thử miễn phí qua CH Play — xem mục [Cài trên Android (dùng thử)](#cài-trên-android-dùng-thử).
 > - **iPhone, iPad:** [bấm vào đây để cài thử miễn phí](https://testflight.apple.com/join/5jkUcc5U) qua TestFlight của Apple — cách cài ở mục
 >   [Cài trên iPhone, iPad (dùng thử)](#cài-trên-iphone-ipad-dùng-thử).
@@ -27,8 +23,8 @@ Excel, PowerPoint. Chạy ngay trên máy, kích hoạt xong dùng được cả
 Gồm **iDoc** (như Word), **iSheet** (như Excel — 428 hàm, PivotTable, Slicer), **iSlide** (như PowerPoint), **iPDF** (xem, **sửa chữ và ảnh**, **ký số bằng USB token**, **quét giấy tờ bằng máy ảnh**,
 chuyển PDF sang Word / Excel, nhận dạng chữ tiếng Việt cho bản scan), **Trợ lý AI chạy ngay trên máy** như Copilot (viết giúp, tóm tắt, dịch,
 viết công thức, soạn bài trình chiếu, hỏi đáp về tệp PDF) và **AI giọng nói chạy ngay trên máy**: thả tệp ghi âm hay ghi thẳng bằng micro là có chữ,
-**đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức toán (iMath), viết và
-ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
+**đọc văn bản bằng 10 giọng AI, 31 thứ tiếng**, đọc chính tả bằng micro — hay đọc **bằng chính giọng của bạn**. Gõ công thức (iMath) có **thư viện
+hơn 1.300 công thức Toán, Lí, Hoá, Sinh**, viết và ghi chú lên PDF, **thiệp mời, giấy mời** in đẹp (43 mẫu), giao diện 5 ngôn ngữ (Việt, Anh, Hàn, Nhật, Trung). **Báo trước tệp nguy hiểm**: tệp có macro đáng ngờ, chương trình giả dạng tài liệu, virus
 USB giấu thư mục — iBest Office không bao giờ chạy macro.
 
 ![Trang chủ iBest Office](anh/trang-chu.jpg)
@@ -52,8 +48,23 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **2.0.2** (24/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **2.0.3** (28/12/2026) cho Windows và Linux; **2.0.2** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
+
+**Mới ở bản 2.0.3:**
+- 📚 **Thư viện hơn 1.300 công thức** trong hộp gõ công thức iMath, chia theo 11 môn: Toán (tiểu học tới đại học), Xác suất – Thống kê,
+  Vật lí, Hoá học, Sinh học, Địa lí, Công nghệ – Kĩ thuật, Tin học – AI, Kinh tế – Tài chính. Bấm để đưa vào ô gõ rồi sửa tiếp, bấm đúp
+  để chèn luôn vào bài.
+- 🔎 **Tìm không cần gõ dấu:** *bac hai*, *con lac*, *pytago*, *talet*… Công thức hay dùng lưu vào **Của tôi**; công thức vừa chèn nằm ở
+  **Vừa dùng**.
+- ⚗️ **Hoá học:** gõ `Fe2O3 + CO -> Fe + CO2` là ra công thức có chỉ số, điện tích, mũi tên kèm điều kiện; bấm **Cân bằng** là tự điền
+  hệ số, chưa cân bằng được thì nói rõ vì sao.
+- 🖥️ **iSlide chèn được công thức mới:** nút **Σ** trên thanh công cụ hoặc **Alt+=**, vào đúng chỗ con trỏ hay thành một hộp chữ mới.
+- ➗ iMath có thêm mẫu (hỗn số, ma trận 3×3, gạch bỏ khi rút gọn, ký hiệu hạt nhân…) và nhiều ký hiệu.
+- 🛠️ **Sửa lỗi công thức:** ký hiệu hạt nhân, đồng vị không còn ô trống khi mở bằng Word; đạo hàm cấp hai không biến thành chữ khi sửa
+  lại; gõ tiếp sau công thức có chữ vẫn là công thức; tên hàm (sin, log…) không dính vào chữ đứng trước.
+
+Cách dùng ở mục [Công thức Toán, Lí, Hoá, Sinh](#công-thức-toán-lí-hoá-sinh).
 
 **Mới ở bản 2.0.2:**
 - ✍️ **Ký số PDF bằng USB token** (VNPT-CA, Viettel-CA, BKAV-CA, FPT-CA, MISA-CA, Ban Cơ yếu Chính phủ…) ngay trong iPDF: nút **Ký số**
@@ -914,6 +925,50 @@ Phía dưới bảng kiểu có các nút chỉnh riêng:
 - Chưa làm được: kéo tay chỉnh vàng trên trang để đổi độ cong như PowerPoint (tệp đã chỉnh sẵn độ cong thì vẫn hiện theo), chữ dọc
   uốn cong; lưu ra tệp .odp thì chữ thẳng lại.
 
+### Công thức Toán, Lí, Hoá, Sinh
+
+iDoc và iSlide có hộp gõ công thức **iMath** kèm thư viện hơn 1.300 công thức. Công thức chèn vào là công thức thật của Word, PowerPoint:
+bấm đúp vào là sửa được, lưu ra tệp `.docx`, `.pptx` vẫn là công thức.
+
+**Lấy công thức có sẵn**
+
+![Hộp «Chèn công thức» mở tab Thư viện: bên trái là các môn, bên phải là các thẻ công thức nguyên hàm, tích phân, đang chọn công thức Newton – Leibniz](anh/cong-thuc-thu-vien.jpg)
+
+1. Bấm vào chỗ cần chèn → bấm nút **Σ** trên thanh công cụ (hoặc **Alt+=**) → tab **Thư viện**. Cũng mở được bằng menu **Chèn** → **Thư
+   viện công thức Toán, Lí, Hoá, Sinh…**.
+2. Chọn môn ở cột bên trái rồi chọn nhóm (vd. **Toán THPT** → **Nguyên hàm, tích phân**), hoặc gõ tên vào ô tìm — không cần dấu, ví dụ
+   *con lac*, *bac hai*, *pytago*.
+3. **Bấm đúp** vào thẻ công thức để chèn luôn vào bài. Muốn sửa trước thì **bấm một cái**: công thức vào ô gõ bên dưới, sửa xong bấm
+   **Chèn**.
+
+![Gõ «con lac» vào ô tìm: hiện chu kì con lắc đơn và con lắc lò xo, bấm vào là công thức nằm trong ô gõ](anh/cong-thuc-tim.jpg)
+
+- Công thức hay dùng: soạn xong bấm **Lưu mẫu**, đặt tên — lần sau lấy ở mục **Của tôi**. Công thức vừa chèn nằm ở **Vừa dùng**.
+- Sửa công thức đã chèn: bấm đúp vào công thức.
+- Muốn công thức nằm riêng một dòng, căn giữa: đánh dấu **Công thức riêng dòng (căn giữa)** trước khi bấm **Chèn**.
+
+**Hoá học: gõ và cân bằng phương trình**
+
+![Tab Hoá học: gõ «Fe2O3 + CO», bấm Cân bằng thì hệ số tự điền đủ và báo «Đã cân bằng»](anh/cong-thuc-hoa-hoc.jpg)
+
+1. Bấm **Σ** → tab **Hoá học** → gõ như gõ chữ thường: `Fe2O3 + CO -> Fe + CO2`. Chỉ số, điện tích tự vào đúng chỗ.
+2. Bấm **Cân bằng**: hệ số tự điền, bên phải báo **Đã cân bằng**. Chưa cân bằng được thì báo rõ lý do (thiếu chất, gõ nhầm…).
+3. Bấm **Chèn**.
+
+- Điều kiện trên mũi tên: bấm nút có sẵn (**t°**, **xt, t°**, **đpdd**, **as**…) hoặc gõ trong ngoặc vuông: `->[t°]`. Phản ứng thuận nghịch,
+  chất khí **↑**, kết tủa **↓** cũng có nút.
+- Ion gõ dấu `^`: `SO4^2-`, `Fe^3+`. Phương trình ion cũng cân bằng được, tính cả điện tích.
+- Phản ứng có nhiều bộ hệ số cùng đúng thì iBest Office báo để bạn tự ghi hệ số.
+
+**Trong bài trình chiếu**
+
+![iSlide: trang «Định lí côsin» có công thức lấy từ thư viện, nằm trong hộp chữ kéo được](anh/cong-thuc-islide.jpg)
+
+- Đang gõ trong hộp chữ: công thức vào đúng chỗ con trỏ. Chưa bấm vào hộp nào: công thức thành một hộp chữ mới ở giữa trang, kéo tới chỗ
+  cần đặt.
+
+Một phần công thức trong thư viện lấy từ chương trình «Gõ công thức» của tác giả **Long Vũ**.
+
 ### Trợ lý AI
 
 Trợ lý AI chạy ngay trên máy bằng card đồ hoạ — miễn phí, không cần tài khoản, **chữ của bạn không gửi đi đâu**. Có trong iDoc,
@@ -1129,7 +1184,7 @@ Chia trang thật như Word, **xem nhiều trang cạnh nhau**, đầu trang và
 tiêu đề khi sang trang), ảnh có chữ bao quanh, danh sách nhiều cấp, **sơ đồ như SmartArt**, sắp xếp và tính tổng trong bảng. Kiểm tra chính tả tiếng Việt, **bắt cả cụm từ hay viết nhầm**. Theo dõi thay đổi, **so sánh hai văn bản**, bình luận có
 trả lời, **khoá chỉnh sửa có mật khẩu** — giữ nguyên khi mở và lưu tệp `.docx`. Bấm chuột phải, chổi định dạng, hộp *Phông chữ…*, hộp *Đoạn văn…*, đổi chữ hoa / thường như Word;
 **dán từ Word, Excel giữ nguyên định dạng**;
-dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức toán bằng iMath** như MathType (Alt+= hoặc Chèn → Công thức toán). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
+dùng mọi phông chữ trên máy cùng 8 phông đẹp đi kèm. **Gõ công thức bằng iMath** như MathType (Alt+=), có **thư viện hơn 1.300 công thức** 11 môn và **tự cân bằng phương trình hoá học** (cách làm ở mục [Công thức Toán, Lí, Hoá, Sinh](#công-thức-toán-lí-hoá-sinh)). Có sẵn **mẫu văn bản hành chính theo Nghị định 30** (công văn, quyết định, tờ trình,
 báo cáo, biên bản… và *biên bản họp từ ghi âm*).
 
 ### iSheet — bảng tính như Excel
@@ -1144,7 +1199,7 @@ lập in, **xem ngắt trang** kéo đường để chia trang, phóng to thu nh
 
 6 bố cục, 6 chủ đề, hộp chữ, **chữ nghệ thuật như WordArt** (cả **chữ uốn cong** 40 kiểu), hình, ảnh, bảng, **video và âm thanh**, xoay / lật / nhóm đối tượng, 53 kiểu chuyển trang (có Biến
 hình), **hiệu ứng xuất hiện / nhấn mạnh / biến mất / đường chuyển động như PowerPoint**, **bình luận ghim trên trang**, ghi chú; giữ logo trên trang cái của tệp PowerPoint. **Trình chiếu ra tivi, máy chiếu** (trang chiếu lên tivi, cửa sổ người thuyết trình ở lại laptop), **bút vẽ và đèn laser khi chiếu**, tập dượt bấm giờ, in bản phát tay. **Xuất
-bài thành video MP4** có giọng AI đọc lời giảng.
+bài thành video MP4** có giọng AI đọc lời giảng. **Chèn công thức** Toán, Lí, Hoá, Sinh từ thư viện có sẵn.
 
 ![iSlide trình chiếu](anh/islide.jpg)
 
@@ -1199,7 +1254,7 @@ Phím tắt hay dùng (trên Mac dùng **Cmd** thay cho Ctrl):
 | **F5** | Trình chiếu (iSlide, iPDF) |
 | **Ctrl+E** | Sửa chữ, ảnh có sẵn trong tệp PDF (iPDF) |
 | **Ctrl+H** | Tìm và thay thế (iPDF: thay trong cả tệp) |
-| **Alt+=** | Gõ công thức toán iMath (iDoc) |
+| **Alt+=** | Gõ công thức, mở thư viện công thức (iDoc, iSlide) |
 | **Alt+I** | Mở / đóng ngăn Trợ lý AI (iDoc, iSheet, iSlide, iPDF) |
 | **F7** | Kiểm tra chính tả (iSheet, iSlide: mở hộp Chính tả; iDoc: tới lỗi tiếp theo) |
 | **Shift+F3** | Đổi chữ hoa / thường: CHỮ HOA → Viết Hoa Đầu Mỗi Từ → chữ thường (iDoc) |
@@ -1252,4 +1307,4 @@ iBest Office là phần mềm độc lập, không liên kết với Microsoft. 
 (VinAI, giấy phép BSD-3). Giọng đọc AI chỉ tải về khi bạn bật: mô hình giọng VAIS-1000 (CC BY 4.0) và bộ phát âm
 [espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0). Giọng của tôi chỉ tải về khi bạn dùng: VieNeu-TTS và MOSS Audio Tokenizer
 (Apache-2.0). Văn bản thành giọng nói 31 thứ tiếng chỉ tải về khi bạn dùng: Supertonic 3 (Supertone, giấy phép OpenRAIL-M). Gõ công
-thức: MathLive (MIT).
+thức: MathLive (MIT); một phần công thức trong thư viện lấy từ chương trình «Gõ công thức» của tác giả Long Vũ.
