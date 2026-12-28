@@ -11,7 +11,9 @@
 > - **Chưa cài:** tải ở mục **Tải về** ngay bên dưới.
 > - **Máy Linux** (Ubuntu, Linux Mint, Debian… và các bản Linux khác, 64-bit): đã có bản 2.0.3, tải ở mục **Tải về**, cách cài ở
 >   mục [Cài đặt trên Linux](#cài-đặt-trên-linux). Máy đã cài thì iBest Office tự báo trong vài giờ.
-> - **Máy Mac chip Apple (M1 trở lên):** nút tải Mac hiện cho bản 2.0.2; bản 2.0.3 cho Mac sẽ có sau, iBest Office tự báo khi có.
+> - **Máy Mac chip Apple (M1 trở lên):** bản 2.0.3 đã có ở nút tải Mac. Máy đã cài 1.7.4 trở lên: trong vài giờ, phía dưới cửa sổ
+>   iBest Office hiện *«Có bản mới iBest Office 2.0.3»* — bấm **Tải về**, thoát iBest Office rồi kéo bản mới đè vào **Applications**.
+>   Bản Mac kiểm được chữ ký số, chưa ký được bằng USB token.
 > - **Máy Mac chip Intel:** nút tải Mac Intel hiện cho bản 1.9.1; bản mới cho Mac Intel sẽ có sau, iBest Office tự báo khi có.
 > - **Điện thoại, máy tính bảng Android:** cài thử miễn phí qua CH Play — xem mục [Cài trên Android (dùng thử)](#cài-trên-android-dùng-thử).
 > - **iPhone, iPad:** [bấm vào đây để cài thử miễn phí](https://testflight.apple.com/join/5jkUcc5U) qua TestFlight của Apple — cách cài ở mục
@@ -48,7 +50,7 @@ Apple; dòng **Bộ xử lý** ghi *Intel* là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iBestOffice-releases/releases).
 
-**Bản hiện có:** **2.0.3** (28/12/2026) cho Windows và Linux; **2.0.2** cho Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
+**Bản hiện có:** **2.0.3** (28/12/2026) cho Windows, Linux và Mac chip Apple; **1.9.1** cho Mac chip Intel. Bản Windows đã cài thì iBest Office tự báo và tự cập nhật
 lên bản mới; bản Mac (từ 1.7.4) tự báo khi có bản mới.
 
 **Mới ở bản 2.0.3:**
