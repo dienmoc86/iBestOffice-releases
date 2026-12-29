@@ -403,8 +403,9 @@ Có bản mới thì TestFlight báo và cập nhật. Mỗi bản dùng thử c
 
 - Bấm link từ Zalo, Facebook mà không mở được TestFlight: chép link rồi mở bằng **Safari**.
 - Gặp lỗi hay chỗ khó dùng: chụp màn hình rồi chọn gửi phản hồi qua TestFlight.
-- Trên iPhone, iPad: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh. Kiểm chữ ký số của tệp PDF có từ bản
-  2.0.2: Apple đang duyệt bản này, duyệt xong TestFlight tự báo. Ký số bằng USB token chỉ có trên bản Windows.
+- Trên iPhone, iPad: soạn và xem văn bản, bảng tính, trình chiếu, PDF; quét giấy tờ bằng máy ảnh; kiểm chữ ký số của tệp PDF (từ bản
+  2.0.2, đã có trên TestFlight). Thư viện công thức và cân bằng phương trình hoá học có từ bản 2.0.3: Apple đang duyệt bản này, duyệt
+  xong TestFlight tự báo. Ký số bằng USB token chỉ có trên bản Windows.
 
 ### Kích hoạt (một lần cho mỗi máy — miễn phí)
 
