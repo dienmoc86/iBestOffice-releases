@@ -2,7 +2,8 @@
 
 > 📢 **Thông báo 29/12/2026 — đã có bản 2.0.3**: **thư viện hơn 1.300 công thức Toán, Lí, Hoá, Sinh…** có sẵn trong iDoc và iSlide: gõ vài
 > chữ không dấu là tìm ra, bấm đúp là vào bài. **Hoá học**: gõ `Fe2O3 + CO -> Fe + CO2`, bấm **Cân bằng** là tự điền hệ số. Xem cách
-> dùng ở mục [Công thức Toán, Lí, Hoá, Sinh](#công-thức-toán-lí-hoá-sinh).
+> dùng ở mục [Công thức Toán, Lí, Hoá, Sinh](#công-thức-toán-lí-hoá-sinh). Một phần công thức trong thư viện lấy từ bộ gõ
+> «Gõ công thức» của tác giả **Long Vũ**.
 >
 > - **Đã cài trên Windows:** không cần làm gì — trong vài giờ, phía dưới cửa sổ iBest Office hiện *«Bản mới iBest Office 2.0.3 đã sẵn
 >   sàng»*, bấm **Cập nhật ngay** là xong. Muốn cập nhật ngay:
